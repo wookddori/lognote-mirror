@@ -3,6 +3,236 @@
   {
    "category": "hacking",
    "confirmed_date": null,
+   "confirmed_text": "외부 공격자가 12월 10일 오전 1시 22분경 시스템 운영체제 취약점을 악용해 전자신청시스템 서버에 무단 접속했고, 이후 악성 프로그램을 실행하고 데이터베이스를 조회한 정황이 확인됐다. 위원회는 11일 오후 5시 38분에 침해 사실을 인지했다. 위원회는 실제 개인정보 외부 유출은 확인되지 않았다고 밝혔다 (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-10",
+     "date_text": "12.10",
+     "label": "공격자가 전자신청시스템 서버에 무단 접속(오전 1시 22분경)"
+    },
+    {
+     "date_iso": "2026-12-11",
+     "date_text": "12.11",
+     "label": "위원회가 침해 사실 인지(오후 5시 38분), 취약점 보안 패치 완료 및 KISA 신고"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "성명·연락처·주소, 신분확인 문서 사본 등(유출 가능성)",
+   "leaked_items_text": "신청인과 신청대리인은 성명, 생년월일, 연락처, 이메일, 주소, 조정신청서에 기재된 기타 개인정보가 유출됐을 가능성이 있다. 2026년 이후 신청 사건은 주민등록증, 운전면허증, 여권, 가족관계증명서 사본 등 신분확인 문서도 포함된다. 피신청인은 성명, 생년월일, 연락처, 주소, 조정신청서 기재 기타 개인정보가 해당된다 (기사 기재)",
+   "notices": [],
+   "org_name": "언론중재위원회",
+   "reported_date": "2026-12-13",
+   "response_text": "위원회는 침해 계정과 공격 IP 대역을 차단하고 악성 파일을 격리했으며, 11일 악용된 시스템 취약점의 보안 패치를 완료하고 한국인터넷진흥원(KISA)에 신고했다. 시스템 및 접근 로그 원본을 보존하고 사고 경위와 추가 피해 여부를 조사 중이며, 실제 유출 항목과 대상자가 확정되면 추가 안내할 예정이다 (기사 기재)",
+   "scale_short": "규모 미공개",
+   "scale_text": "전체 피해 대상자 규모는 공개되지 않았다 (기사 기재)",
+   "sector": "public",
+   "sector_tags": [],
+   "slug": "2026-12-13-x8d5d3925",
+   "sources": [
+    {
+     "publisher": "www.dailysecu.com",
+     "title": "[단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210204"
+    }
+   ],
+   "target_text": "언론중재위원회 홈페이지 전자신청 메뉴로 조정신청서를 작성하거나 임시저장한 신청인과 신청대리인, 해당 신청서에 기재된 피신청인이 대상이다. 이메일·우편·구술 신청자는 제외된다 (기사 기재)",
+   "title": "언론중재위원회 전자신청시스템 해킹, 개인정보 유출 가능성",
+   "updated_at": "2026-12-13T11:01:38Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "나이스정보통신은 12월 10일 '머니플러스' 서비스를 대상으로 한 해킹 공격으로 가맹점 정보가 유출된 사실을 확인했고, 11일 추가 공격을 방어하는 과정에서 2차 정보 유출 정황을 발견했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-10",
+     "date_text": "12.10",
+     "label": "머니플러스 해킹 공격으로 가맹점 정보 유출 확인"
+    },
+    {
+     "date_iso": "2026-12-11",
+     "date_text": "12.11",
+     "label": "추가 공격 방어 과정에서 2차 정보 유출 정황 발견"
+    },
+    {
+     "date_iso": "2026-12-12",
+     "date_text": "12.12",
+     "label": "주말 비상 대응 체제 돌입, 전체 서비스 보안 전수점검 진행"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "가맹점 정보",
+   "leaked_items_text": "가맹점 정보가 유출됐으며, 2차 유출 정황이 발견됐다. 세부 유출 항목은 기사에 기재되지 않았다. (기사 기재)",
+   "notices": [],
+   "org_name": "나이스정보통신",
+   "reported_date": "2026-12-12",
+   "response_text": "금융위원회와 금융감독원에 사고를 신고했고, 머니플러스와 머니플러스 API, 단말기 출고관리, 병원 매입정산 등 일부 서비스의 외부 접속을 임시 차단했다. 주말 비상 대응 체제에 돌입해 IT본부 인력이 전체 서비스를 대상으로 보안 전수점검을 진행한다. (기사 기재)",
+   "scale_short": "피해 규모 파악 중",
+   "scale_text": "현재 접속 기록(로그)을 분석하며 추가 유출 여부와 피해 규모를 파악하고 있다. 구체적 피해 규모는 기사에 기재되지 않았다. (기사 기재)",
+   "sector": "finance",
+   "sector_tags": [],
+   "slug": "2026-12-12-xe4d54c6c",
+   "sources": [
+    {
+     "publisher": "www.etnews.com",
+     "title": "[단독]나이스 정보 통신 정보 유출 …대형 PG사 또 해킹",
+     "url": "https://www.etnews.com/20261212000034"
+    }
+   ],
+   "target_text": "전자지급결제대행(PG) 업체 나이스정보통신의 '머니플러스' 서비스 가맹점 정보 (기사 기재)",
+   "title": "나이스정보통신 '머니플러스' 해킹 가맹점 정보 유출",
+   "updated_at": "2026-12-13T11:01:37Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "NHN테코러스는 지난 6일 발생한 해킹 피해 현황을 11일 업데이트했고, 일부 고객사 및 그 고객사가 제공하는 서비스 이용자의 개인정보 유출 가능성을 파악했다. 외부 반출은 아직 확인되지 않았으나 제3자에 의한 열람 가능성을 배제할 수 없다고 한다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-06",
+     "date_text": "12.06",
+     "label": "NHN테코러스 해킹 피해 발생"
+    },
+    {
+     "date_iso": "2026-12-07",
+     "date_text": "12.07",
+     "label": "사이게임즈 '우마무스메 프리티 더비' 일본 서비스 중단 및 긴급 점검"
+    },
+    {
+     "date_iso": "2026-12-11",
+     "date_text": "12.11",
+     "label": "NHN테코러스 해킹 피해 현황 업데이트"
+    },
+    {
+     "date_iso": "2025-12-23",
+     "date_text": "12.23",
+     "label": "'우마무스메 프리티 더비' 일본 서비스 재개 목표"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": null,
+   "leaked_items_text": null,
+   "notices": [],
+   "org_name": "NHN테코러스",
+   "reported_date": "2026-12-12",
+   "response_text": "사이게임즈는 NHN테코러스가 관리하던 서버로는 빠른 재개가 어렵다고 판단해 '우마무스메 프리티 더비' 일본 서비스를 7일부터 중단하고, 23일 재개를 목표로 복구 작업과 AWS 이전을 진행 중이다. (기사 기재)",
+   "scale_short": null,
+   "scale_text": null,
+   "sector": "it",
+   "sector_tags": [],
+   "slug": "2026-12-12-x66f3d2b1",
+   "sources": [
+    {
+     "publisher": "www.newspost.kr",
+     "title": "NHN테코러스 해킹 피해에…일본 고객사 게임 '우마무스메' 앱마켓 매출...",
+     "url": "https://www.newspost.kr/news/articleView.html?idxno=228401"
+    }
+   ],
+   "target_text": "NHN테코러스의 일부 고객사 및 해당 고객사가 제공하는 서비스의 이용자 (기사 기재)",
+   "title": "NHN테코러스 해킹 피해, 일부 고객사 이용자 개인정보 유출 가능성 확인",
+   "updated_at": "2026-12-13T11:01:37Z"
+  },
+  {
+   "category": "vendor",
+   "confirmed_date": null,
+   "confirmed_text": "교육부 산하 한국교육시설안전원이 지난 10월 온라인 교육 플랫폼 운영업체 맑은소프트의 해킹으로 이용자 약 4만 명의 개인정보가 유출되는 피해를 입었다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-10-06",
+     "date_text": "10.06",
+     "label": "교육부, 산하기관 약 400곳에 긴급 보안 권고문 발송"
+    },
+    {
+     "date_iso": "2026-11-30",
+     "date_text": "11.30",
+     "label": "안전원, 교육시설 공제정보망 접근권한 일제정비"
+    }
+   ],
+   "investigating": false,
+   "leaked_items_short": "성명·소속기관·생년월일·주소·이메일·아이디·비밀번호",
+   "leaked_items_text": "유출된 개인정보에는 성명, 소속기관, 생년월일, 주소, 이메일, 아이디, 비밀번호가 포함됐다. (기사 기재)",
+   "notices": [],
+   "org_name": "한국교육시설안전원",
+   "reported_date": "2026-12-12",
+   "response_text": "교육부가 10월 6일 산하기관 약 400곳에 긴급 보안 권고문을 발송했다. 안전원은 11월 30일 교육시설 공제정보망의 접근권한 일제정비를 진행했다. 현재 공제정보망을 통한 추가 개인정보 유출이나 내부자의 개인정보 오남용 사실은 확인되지 않았다. (기사 기재)",
+   "scale_short": "이용자 약 4만 명",
+   "scale_text": "이용자 약 4만 명의 개인정보가 유출됐다. (기사 기재)",
+   "sector": "public",
+   "sector_tags": [],
+   "slug": "2026-12-12-x52f8f462",
+   "sources": [
+    {
+     "publisher": "www.dailysecu.com",
+     "title": null,
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210196"
+    }
+   ],
+   "target_text": "한국교육시설안전원 이용자 약 4만 명 (기사 기재)",
+   "title": "한국교육시설안전원, 위탁업체 맑은소프트 해킹으로 이용자 약 4만 명 개인정보 유출",
+   "updated_at": "2026-12-13T11:01:37Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "풀무원은 2026년 12월 12일 공식 홈페이지를 통해 12월 9일 오후 8시 32분경 외부의 불법적인 시스템 접근으로 고객 개인정보가 유출된 사실을 확인했다고 밝혔다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-09",
+     "date_text": "12.09",
+     "label": "외부의 불법적인 시스템 접근으로 개인정보 유출 발생(오후 8시 32분경)"
+    },
+    {
+     "date_iso": "2026-12-12",
+     "date_text": "12.12",
+     "label": "풀무원 공식 홈페이지를 통해 유출 사실 공지"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "아이디·암호화 비밀번호·이름·연락처·주소 등",
+   "leaked_items_text": "아이디, 암호화된 비밀번호, 이름, 전화번호, 이메일, 생년월일, 성별, 주소, 공동현관 비밀번호. 풀무원은 유출 가능성이 있는 항목을 모두 포함한 것이며 실제 유출 항목은 고객별로 다를 수 있다고 밝혔다. (기사 기재)",
+   "notices": [],
+   "org_name": "풀무원",
+   "reported_date": "2026-12-12",
+   "response_text": "풀무원은 침해 경로 차단, 시스템 보안 개선, 신규 서버 구성 등 긴급 보안 조치를 실시했고 시스템 접근권한 및 보안 체계 전반을 추가 점검하고 있다. 개인정보보호위원회와 한국인터넷진흥원(KISA)에 신고를 완료했으며 관계 기관 조사에 협조할 예정이다. 고객에게는 샵풀무원 계정 비밀번호 변경과 동일 비밀번호를 쓰는 다른 사이트의 비밀번호 변경을 권고했고, 이메일 또는 문자로 개별 안내할 예정이다. (기사 기재)",
+   "scale_short": "고객 57만명",
+   "scale_text": "고객 57만명 (기사 기재)",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-12-x3ae51d04",
+   "sources": [
+    {
+     "publisher": "m.skyedaily.com",
+     "title": "풀무원서 공동현관 비밀번호 등 고객 57만명 개인정보 유출",
+     "url": "https://m.skyedaily.com/news_view.html?ID=316105"
+    },
+    {
+     "publisher": "www.ytn.co.kr",
+     "title": "풀무원도 고객 개인정보 유출 ...공동현관 비밀번호까지",
+     "url": "https://www.ytn.co.kr/_ln/0102_202612121818200354"
+    },
+    {
+     "publisher": "www.asiaa.co.kr",
+     "title": "풀무원, 57만명 개인정보 유출",
+     "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=275740"
+    },
+    {
+     "publisher": "www.ytn.co.kr",
+     "title": "풀무원 고객 57만 명 정보 유출 ...9개 항목 한꺼번에 털려",
+     "url": "https://www.ytn.co.kr/_ln/0102_202612121853134990"
+    },
+    {
+     "publisher": "news.kbs.co.kr",
+     "title": "풀무원 고객 57만 명 개인정보 유출",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737119"
+    }
+   ],
+   "target_text": "풀무원 공식 온라인 쇼핑몰 샵풀무원 고객 (기사 기재)",
+   "title": "풀무원 온라인 쇼핑몰 '샵풀무원' 고객 57만명 개인정보 유출",
+   "updated_at": "2026-12-13T11:01:36Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
    "confirmed_text": "12월 7일부터 외부 공격자가 서비스 서버의 보안 취약점을 이용해 서버 설정 정보를 탈취했고, 12월 8일 오전 10시~낮 12시경 관리자 권한을 부정하게 얻어 회원 목록을 조회하는 과정에서 개인정보가 유출된 것으로 회사가 판단하고 있다. (기사 기재)",
    "events": [
     {

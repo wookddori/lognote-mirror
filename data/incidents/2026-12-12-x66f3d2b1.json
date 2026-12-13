@@ -1,0 +1,49 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "NHN테코러스는 지난 6일 발생한 해킹 피해 현황을 11일 업데이트했고, 일부 고객사 및 그 고객사가 제공하는 서비스 이용자의 개인정보 유출 가능성을 파악했다. 외부 반출은 아직 확인되지 않았으나 제3자에 의한 열람 가능성을 배제할 수 없다고 한다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-06",
+   "date_text": "12.06",
+   "label": "NHN테코러스 해킹 피해 발생"
+  },
+  {
+   "date_iso": "2026-12-07",
+   "date_text": "12.07",
+   "label": "사이게임즈 '우마무스메 프리티 더비' 일본 서비스 중단 및 긴급 점검"
+  },
+  {
+   "date_iso": "2026-12-11",
+   "date_text": "12.11",
+   "label": "NHN테코러스 해킹 피해 현황 업데이트"
+  },
+  {
+   "date_iso": "2025-12-23",
+   "date_text": "12.23",
+   "label": "'우마무스메 프리티 더비' 일본 서비스 재개 목표"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": null,
+ "leaked_items_text": null,
+ "notices": [],
+ "org_name": "NHN테코러스",
+ "reported_date": "2026-12-12",
+ "response_text": "사이게임즈는 NHN테코러스가 관리하던 서버로는 빠른 재개가 어렵다고 판단해 '우마무스메 프리티 더비' 일본 서비스를 7일부터 중단하고, 23일 재개를 목표로 복구 작업과 AWS 이전을 진행 중이다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "it",
+ "sector_tags": [],
+ "slug": "2026-12-12-x66f3d2b1",
+ "sources": [
+  {
+   "publisher": "www.newspost.kr",
+   "title": "NHN테코러스 해킹 피해에…일본 고객사 게임 '우마무스메' 앱마켓 매출...",
+   "url": "https://www.newspost.kr/news/articleView.html?idxno=228401"
+  }
+ ],
+ "target_text": "NHN테코러스의 일부 고객사 및 해당 고객사가 제공하는 서비스의 이용자 (기사 기재)",
+ "title": "NHN테코러스 해킹 피해, 일부 고객사 이용자 개인정보 유출 가능성 확인",
+ "updated_at": "2026-12-13T11:01:37Z"
+}
