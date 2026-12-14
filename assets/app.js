@@ -44,6 +44,7 @@
   var statusEl = document.getElementById('result-status');
   var countEl = document.getElementById('visible-count');
   var briefEl = document.getElementById('brief');
+  var clearBtn = document.getElementById('clear-btn');
   var listEl = document.getElementById('list');
   var stateBtn = document.getElementById('state-btn');
   var moreBtn = document.getElementById('more-btn');
@@ -178,6 +179,7 @@
       if (stateBtn) stateBtn.classList.toggle('on', !!state.s);
     }
     if (emptyEl) emptyEl.hidden = matched !== 0;
+    if (clearBtn) clearBtn.hidden = !(state.q || state.s);
     if (countEl) countEl.textContent = matched;
     // 상단 '규모가 공개된 최근 사고'는 처음 화면(조건 없음)에서만 보인다
     if (briefEl) briefEl.hidden = !!(state.q || state.s || state.sector !== 'all' || state.page > 1);
@@ -347,6 +349,32 @@
       input.focus();
     });
   });
+
+  // 대응 경과: 처음 열 때 같은 출처의 사고별 JSON 에서 전문을 불러온다(메인 HTML 용량을 줄이기 위해)
+  Array.prototype.forEach.call(document.querySelectorAll('details.resp'), function (d) {
+    d.addEventListener('toggle', function () {
+      if (!d.open || d.getAttribute('data-loaded') || !window.fetch) return;
+      d.setAttribute('data-loaded', '1');
+      var slug = d.getAttribute('data-slug');
+      var p = d.querySelector('.resp-text');
+      if (!slug || !p) return;
+      fetch('/data/incidents/' + encodeURIComponent(slug) + '.json', { credentials: 'omit' })
+        .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+        .then(function (inc) {
+          var t = String(inc.response_text || '').replace(/\s*\(기사 기재\)/g, '').trim();
+          if (!t || t === '미공개') return;
+          p.textContent = t;
+        })
+        .catch(function () { d.removeAttribute('data-loaded'); });
+    });
+  });
+
+  if (clearBtn) {
+    clearBtn.addEventListener('click', function () {
+      state.q = ''; state.s = ''; state.page = 1; input.value = '';
+      push(false); render(); input.focus();
+    });
+  }
 
   input.addEventListener('focus', loadIndex);
   input.addEventListener('input', function () {

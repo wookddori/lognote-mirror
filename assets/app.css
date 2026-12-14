@@ -431,3 +431,7 @@ body:not([data-page="list"]) .site-header .wrap { max-width: 760px; padding: 0 1
 /* 상세·소개 페이지도 같은 톤으로 */
 .detail, .prose, .empty { box-shadow: none; border: 1px solid var(--line); border-radius: 12px; }
 .site-footer { border-top: 1px solid var(--line); margin-top: 48px; }
+
+.clear-btn { margin-top: 12px; font: inherit; font-size: 13px; font-weight: 700; padding: 6px 14px; border-radius: 999px; cursor: pointer; color: var(--fg); background: var(--surface); border: 1px solid var(--line); min-height: 36px; }
+.clear-btn:hover { border-color: var(--fg); }
+.resp-text a { white-space: nowrap; font-size: 13px; }
