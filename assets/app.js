@@ -42,6 +42,8 @@
   var input = document.getElementById('q');
   var emptyEl = document.getElementById('empty');
   var statusEl = document.getElementById('result-status');
+  var countEl = document.getElementById('visible-count');
+  var briefEl = document.getElementById('brief');
   var listEl = document.getElementById('list');
   var stateBtn = document.getElementById('state-btn');
   var moreBtn = document.getElementById('more-btn');
@@ -176,6 +178,9 @@
       if (stateBtn) stateBtn.classList.toggle('on', !!state.s);
     }
     if (emptyEl) emptyEl.hidden = matched !== 0;
+    if (countEl) countEl.textContent = matched;
+    // 상단 '규모가 공개된 최근 사고'는 처음 화면(조건 없음)에서만 보인다
+    if (briefEl) briefEl.hidden = !!(state.q || state.s || state.sector !== 'all' || state.page > 1);
     if (statusEl) statusEl.textContent = matched + '건 중 ' + shown + '건 표시 (' + state.page + '/' + pages + '쪽)';
   }
 
@@ -329,6 +334,19 @@
       })
       .catch(function () { /* 인덱스 실패 시 목록 텍스트로 검색한다 */ });
   }
+
+  // 빠른 검색 태그: 누르면 검색창에 채워 바로 검색한다
+  Array.prototype.forEach.call(document.querySelectorAll('.qtag'), function (b) {
+    b.addEventListener('click', function () {
+      input.value = b.getAttribute('data-q') || '';
+      loadIndex();
+      state.q = input.value.slice(0, 100);
+      state.page = 1;
+      push(false);
+      render();
+      input.focus();
+    });
+  });
 
   input.addEventListener('focus', loadIndex);
   input.addEventListener('input', function () {
