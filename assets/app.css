@@ -436,8 +436,8 @@ body:not([data-page="list"]) .site-header .wrap { max-width: 760px; padding: 0 1
 .clear-btn:hover { border-color: var(--fg); }
 .resp-text a { white-space: nowrap; font-size: 13px; }
 
-/* ── 메인 화면 팔레트: 시빅 네이비 & 코랄 (Stitch 안1 라이트 고대비 / 다크). 목록 화면에만 적용한다. ── */
-body[data-page="list"] {
+/* ── 메인 화면 팔레트: 시빅 네이비 & 코랄 (Stitch 안1 라이트 고대비 / 다크). 모든 페이지(목록·상세·소개·정정 등)에 적용한다. ── */
+body[data-page] {
   --bg: #f4f7fb; --card: #ffffff; --fg: #0f172a; --sub: #475569; --line: #dce4ee; --surface: #eef2f7;
   --accent: #1d4ed8; --accent-bg: #dbeafe; --focus: #1d4ed8;
   --coral: #b91c1c; --coral-bg: #fee2e2; --head-bg: #ffffff; --brand-bg: #1d4ed8; --brand-fg: #ffffff;
@@ -445,7 +445,7 @@ body[data-page="list"] {
   --shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) body[data-page="list"] {
+  :root:not([data-theme="light"]) body[data-page] {
     --bg: #0a0f1d; --card: #111827; --fg: #f8fafc; --sub: #cbd5e1; --line: #243247; --surface: #1e293b;
     --accent: #93c5fd; --accent-bg: #1e3a8a; --focus: #93c5fd;
     --coral: #fda4af; --coral-bg: #4c0519; --head-bg: #0f172a; --brand-bg: #2563eb; --brand-fg: #ffffff;
@@ -453,20 +453,20 @@ body[data-page="list"] {
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
   }
 }
-:root[data-theme="dark"] body[data-page="list"] {
+:root[data-theme="dark"] body[data-page] {
   --bg: #0a0f1d; --card: #111827; --fg: #f8fafc; --sub: #cbd5e1; --line: #243247; --surface: #1e293b;
   --accent: #93c5fd; --accent-bg: #1e3a8a; --focus: #93c5fd;
   --coral: #fda4af; --coral-bg: #4c0519; --head-bg: #0f172a; --brand-bg: #2563eb; --brand-fg: #ffffff;
   --ok: #6ee7b7; --ok-bg: #064e3b; --warn: #fcd34d; --warn-bg: #451a03;
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
 }
-body[data-page="list"] .site-header { background: var(--head-bg); }
-body[data-page="list"] .brand-mark { background: var(--brand-bg); color: var(--brand-fg); }
-body[data-page="list"] .pill-hot { color: var(--coral); background: var(--coral-bg); }
-body[data-page="list"] .stat:nth-child(2) .stat-v { color: var(--coral); }
-body[data-page="list"] .stat:nth-child(3) .stat-v { color: var(--warn); }
-body[data-page="list"] .brief-head h2::before { background: var(--coral); }
-body[data-page="list"] .badge-ing, body[data-page="list"] .badge-stale { color: var(--warn); background: var(--warn-bg); }
-body[data-page="list"] .qtag:hover { color: #ffffff; background: var(--brand-bg); }
-body[data-page="list"] .tab[aria-selected="true"], body[data-page="list"] .chip[aria-pressed="true"] { color: var(--accent); }
-body[data-page="list"] .bar .tab[aria-selected="true"] { color: var(--fg); }
+body[data-page] .site-header { background: var(--head-bg); }
+body[data-page] .brand-mark { background: var(--brand-bg); color: var(--brand-fg); }
+body[data-page] .pill-hot { color: var(--coral); background: var(--coral-bg); }
+body[data-page] .stat:nth-child(2) .stat-v { color: var(--coral); }
+body[data-page] .stat:nth-child(3) .stat-v { color: var(--warn); }
+body[data-page] .brief-head h2::before { background: var(--coral); }
+body[data-page] .badge-ing, body[data-page] .badge-stale { color: var(--warn); background: var(--warn-bg); }
+body[data-page] .qtag:hover { color: #ffffff; background: var(--brand-bg); }
+body[data-page] .tab[aria-selected="true"], body[data-page] .chip[aria-pressed="true"] { color: var(--accent); }
+body[data-page] .bar .tab[aria-selected="true"] { color: var(--fg); }
