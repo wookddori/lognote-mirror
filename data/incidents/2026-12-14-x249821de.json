@@ -1,0 +1,59 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "본그룹은 지난 12일 오후 11시쯤 외부로부터 랜섬웨어 공격을 받은 사실을 확인했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-12",
+   "date_text": "12.12",
+   "label": "본그룹, 오후 11시쯤 랜섬웨어 공격 확인 및 관련 서버 차단·관계 기관 신고"
+  },
+  {
+   "date_iso": "2026-12-14",
+   "date_text": "12.14",
+   "label": "본그룹, 원인·피해 범위 조사 중이며 개인정보 유출 여부 미확인이라고 밝힘"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "개인정보 유출 여부 미확인",
+ "leaked_items_text": "고객 및 가맹점주 등의 개인정보 유출 여부는 아직 확인되지 않았다. (기사 기재)",
+ "notices": [],
+ "org_name": "본그룹",
+ "reported_date": "2026-12-14",
+ "response_text": "본그룹은 추가 피해 확산을 막기 위해 관련 서버를 모두 차단하고 관계 기관에 신고했으며, 사고 원인과 피해 범위를 조사하고 있다. (기사 기재)",
+ "scale_short": "일부 가맹점 키오스크·POS 사용 차질",
+ "scale_text": "본아이에프 일부 가맹점에서 키오스크와 POS 단말기 사용에 차질이 있었으며, 정확한 피해 범위는 조사 중이다. (기사 기재)",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-14-x249821de",
+ "sources": [
+  {
+   "publisher": "www.newslock.co.kr",
+   "title": "본그룹 랜섬웨어에 주문망 차질…본죽·본도시락 일부 매장 영향",
+   "url": "http://www.newslock.co.kr/news/articleView.html?idxno=142448"
+  },
+  {
+   "publisher": "www.sisafocus.co.kr",
+   "title": "'본죽' 본그룹, 랜섬웨어 공격에 서버 차단…주문 서비스 장애",
+   "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368929"
+  },
+  {
+   "publisher": "biz.chosun.com",
+   "title": "‘본죽’ 운영하는 본그룹, 랜섬웨어 공격받아… 일부 매장 운영 차질",
+   "url": "https://biz.chosun.com/distribution/food/2026/12/14/IF57BBHGDJCSTAPBPF4PSKEFAI/"
+  },
+  {
+   "publisher": "www.m-economynews.com",
+   "title": "본죽·본도시락 운영 본그룹, 랜섬웨어 공격...일부 매장 운영 차질",
+   "url": "https://www.m-economynews.com/news/article.html?no=74370"
+  },
+  {
+   "publisher": "www.news1.kr",
+   "title": "'본죽' 본그룹, 랜섬웨어 공격…주문 중단·일부 매장 결제 차질",
+   "url": "https://www.news1.kr/industry/distribution/6385860"
+  }
+ ],
+ "target_text": "본죽·본도시락 등을 운영하는 본그룹의 서버와 외식 프랜차이즈 사업을 담당하는 본아이에프 일부 가맹점의 키오스크 및 POS 단말기가 대상이다. (기사 기재)",
+ "title": "본그룹 랜섬웨어 공격, 일부 가맹점 키오스크·POS 사용 차질",
+ "updated_at": "2026-12-14T04:56:28Z"
+}

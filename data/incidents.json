@@ -3,6 +3,232 @@
   {
    "category": "hacking",
    "confirmed_date": null,
+   "confirmed_text": "다올투자증권은 해킹 시도를 확인하고 12월 13일부터 홈페이지와 일부 연동 서비스 운영을 중단했으며, 14일 공지를 통해 현재까지 고객정보 유출은 없다고 밝혔다 (기사 기재).",
+   "events": [
+    {
+     "date_iso": "2026-12-13",
+     "date_text": "12.13",
+     "label": "홈페이지 및 일부 연동 서비스 운영 중단 시작"
+    },
+    {
+     "date_iso": "2026-12-14",
+     "date_text": "12.14",
+     "label": "홈페이지 공지로 해킹 시도에 따른 서비스 중단과 고객정보 유출 없음 안내"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": null,
+   "leaked_items_text": null,
+   "notices": [],
+   "org_name": "다올투자증권",
+   "reported_date": "2026-12-14",
+   "response_text": "홈페이지 서비스를 복구가 완료될 때까지 중단하고, 해외 IP를 통한 모든 거래 매체 접속을 제한했다. 국내에서는 HTS와 MTS '다올 Fi'를 통한 주식 거래와 잔고·체결 내역 조회가 정상 이용 가능하다. 복구가 완료되면 세부 사항을 다시 안내할 예정이다 (기사 기재).",
+   "scale_short": null,
+   "scale_text": null,
+   "sector": "finance",
+   "sector_tags": [],
+   "slug": "2026-12-14-x7c807101",
+   "sources": [
+    {
+     "publisher": "news.tf.co.kr",
+     "title": "다올투자증권, 해킹 시도에 홈페이지 서비스 잠정 중단",
+     "url": "https://news.tf.co.kr/read/economy/2400702.htm"
+    },
+    {
+     "publisher": "news.mtn.co.kr",
+     "title": "다올투자증권, 해킹 시도 확인…홈페이지 잠정 중단",
+     "url": "https://news.mtn.co.kr/article/2026121412250444748"
+    },
+    {
+     "publisher": "www.sentv.co.kr",
+     "title": "다올투자증권 홈페이지 해킹 시도…\" 고객정보 유출 은 없어\"",
+     "url": "https://www.sentv.co.kr/article/view/sentv202612140128"
+    },
+    {
+     "publisher": "www.mt.co.kr",
+     "title": "다올투자증권 해킹 시도에 홈페이지 서비스 중단",
+     "url": "https://www.mt.co.kr/stock/2026/12/14/2026121411115874825"
+    },
+    {
+     "publisher": "www.newsis.com",
+     "title": "다올투자증권, 해킹 시도로 홈페이지 서비스 중단",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907692"
+    }
+   ],
+   "target_text": "다올투자증권 홈페이지 및 홈페이지 연동 서비스, 계좌 개설·서비스 신청 등 인증 관련 업무 (기사 기재).",
+   "title": "다올투자증권 해킹 시도로 홈페이지 서비스 중단",
+   "updated_at": "2026-12-14T04:56:28Z"
+  },
+  {
+   "category": "misconfig",
+   "confirmed_date": null,
+   "confirmed_text": "2023년 1월 고객센터 문의로 확인된 계정 오접속 1건이 있었다. 구버전 앱 로그인 과정에서 서로 다른 두 회원의 전화번호 일부 자릿수가 겹쳐 계정이 잘못 연결된 오류이며 외부 해킹은 아니라고 운영사가 밝혔다. 실제 열람 여부는 기록이 없어 확인할 수 없었고, 오접속이 시작된 정확한 시각도 특정되지 않는다고 했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": null,
+     "date_text": "2023.01",
+     "label": "고객센터 문의로 계정 오접속 확인, 같은 날 차단"
+    },
+    {
+     "date_iso": null,
+     "date_text": "2025.12.31",
+     "label": "법무팀 서면 안내에서 유출 통지 대상이 아니라고 설명"
+    },
+    {
+     "date_iso": null,
+     "date_text": "2026.06",
+     "label": "KISA 시정 유도 통지 수령"
+    },
+    {
+     "date_iso": null,
+     "date_text": "2026.07",
+     "label": "계정 오접속을 유출 사고로 대응하도록 내부 기준 변경"
+    },
+    {
+     "date_iso": null,
+     "date_text": "2026.12.10",
+     "label": "당시 상담 상대 회원에게 개별 안내"
+    },
+    {
+     "date_iso": null,
+     "date_text": "2026.12.11",
+     "label": "운영사가 뉴스S에 답변서 전달"
+    }
+   ],
+   "investigating": false,
+   "leaked_items_short": "프로필·최근 3개월 상담 대화(연락처·주소 포함)",
+   "leaked_items_text": "오접속 상태에서 강사 계정의 프로필·설정 화면과 최근 3개월치 상담 대화창에 접근할 수 있었고, 일부 대화에는 회원이 직접 적은 연락처와 주소 등이 포함되어 있었다. (기사 기재)",
+   "notices": [],
+   "org_name": "플레이스5(김과외)",
+   "reported_date": "2026-12-14",
+   "response_text": "회사는 같은 날 오접속을 차단했으나 당시에는 개인정보 유출로 보지 않아 개인정보보호위원회·KISA 신고와 회원 통지를 하지 않았다. 2026년 6월 KISA로부터 개인정보 유출 통지 및 안전조치 강화에 관한 시정 유도 통지를 받았고, 같은 해 7월 계정 오접속도 유출 사고로 대응하도록 내부 기준을 바꿨다. 2026년 12월 10일 당시 상담 상대 회원에게 개별 안내했으며, 로그인 식별 방식 변경과 본인 인증 강화 조치를 했다고 밝혔다. 감독기관에 유출 신고를 했다는 내용은 답변서에 없다. (기사 기재)",
+   "scale_short": "계정 오접속 1건(인원 미기재)",
+   "scale_text": "계정 오접속 1건이 확인되었다. 상담 대화 상대 회원의 구체적 인원 수는 기사에 기재되어 있지 않다. (기사 기재)",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-14-x6247cb8c",
+   "sources": [
+    {
+     "publisher": "news-s.kr",
+     "title": "[단독] 김과외, 남의 계정 열렸는데 \" 유출 아니다\"… 3년 만에 \"판단 부...",
+     "url": "https://news-s.kr/view.html?id=L2612121212064ba6"
+    }
+   ],
+   "target_text": "오접속된 강사 계정과 해당 계정의 상담 상대 회원(학생·학부모). (기사 기재)",
+   "title": "김과외 로그인 오류로 타 회원 계정 오접속, 상담 대화창 접근 가능",
+   "updated_at": "2026-12-14T04:56:28Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "본그룹은 지난 12일 오후 11시쯤 외부로부터 랜섬웨어 공격을 받은 사실을 확인했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-12",
+     "date_text": "12.12",
+     "label": "본그룹, 오후 11시쯤 랜섬웨어 공격 확인 및 관련 서버 차단·관계 기관 신고"
+    },
+    {
+     "date_iso": "2026-12-14",
+     "date_text": "12.14",
+     "label": "본그룹, 원인·피해 범위 조사 중이며 개인정보 유출 여부 미확인이라고 밝힘"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "개인정보 유출 여부 미확인",
+   "leaked_items_text": "고객 및 가맹점주 등의 개인정보 유출 여부는 아직 확인되지 않았다. (기사 기재)",
+   "notices": [],
+   "org_name": "본그룹",
+   "reported_date": "2026-12-14",
+   "response_text": "본그룹은 추가 피해 확산을 막기 위해 관련 서버를 모두 차단하고 관계 기관에 신고했으며, 사고 원인과 피해 범위를 조사하고 있다. (기사 기재)",
+   "scale_short": "일부 가맹점 키오스크·POS 사용 차질",
+   "scale_text": "본아이에프 일부 가맹점에서 키오스크와 POS 단말기 사용에 차질이 있었으며, 정확한 피해 범위는 조사 중이다. (기사 기재)",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-14-x249821de",
+   "sources": [
+    {
+     "publisher": "www.newslock.co.kr",
+     "title": "본그룹 랜섬웨어에 주문망 차질…본죽·본도시락 일부 매장 영향",
+     "url": "http://www.newslock.co.kr/news/articleView.html?idxno=142448"
+    },
+    {
+     "publisher": "www.sisafocus.co.kr",
+     "title": "'본죽' 본그룹, 랜섬웨어 공격에 서버 차단…주문 서비스 장애",
+     "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368929"
+    },
+    {
+     "publisher": "biz.chosun.com",
+     "title": "‘본죽’ 운영하는 본그룹, 랜섬웨어 공격받아… 일부 매장 운영 차질",
+     "url": "https://biz.chosun.com/distribution/food/2026/12/14/IF57BBHGDJCSTAPBPF4PSKEFAI/"
+    },
+    {
+     "publisher": "www.m-economynews.com",
+     "title": "본죽·본도시락 운영 본그룹, 랜섬웨어 공격...일부 매장 운영 차질",
+     "url": "https://www.m-economynews.com/news/article.html?no=74370"
+    },
+    {
+     "publisher": "www.news1.kr",
+     "title": "'본죽' 본그룹, 랜섬웨어 공격…주문 중단·일부 매장 결제 차질",
+     "url": "https://www.news1.kr/industry/distribution/6385860"
+    }
+   ],
+   "target_text": "본죽·본도시락 등을 운영하는 본그룹의 서버와 외식 프랜차이즈 사업을 담당하는 본아이에프 일부 가맹점의 키오스크 및 POS 단말기가 대상이다. (기사 기재)",
+   "title": "본그룹 랜섬웨어 공격, 일부 가맹점 키오스크·POS 사용 차질",
+   "updated_at": "2026-12-14T04:56:28Z"
+  },
+  {
+   "category": "unknown",
+   "confirmed_date": null,
+   "confirmed_text": "나무위키가 개인의 게시물 삭제 요청문을 원문 그대로 공개해 범죄 피해 사실 등 민감 정보가 노출되었다. 개인정보보호위원회는 12월 2일 피해 확인 조사에 착수했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": null,
+     "date_text": "4월",
+     "label": "나무위키, 방송미디어통신위원회 회신에서 현행 방식 유지 입장 밝힘"
+    },
+    {
+     "date_iso": "2026-11-21",
+     "date_text": "11.21",
+     "label": "한겨레, 나무위키에 이메일 발송해 삭제 요청문 28건 공유 및 비실명화 요구"
+    },
+    {
+     "date_iso": "2026-11-28",
+     "date_text": "11.28",
+     "label": "한겨레, 국내 정부기관에 피해 실태 통보"
+    },
+    {
+     "date_iso": "2026-12-02",
+     "date_text": "12.02",
+     "label": "개인정보보호위원회, 개인정보 유출 피해 확인 조사 착수"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "삭제 요청문 속 범죄 피해 사실 등 민감 정보",
+   "leaked_items_text": "삭제 요청문에 적힌 성폭력·성적 괴롭힘 피해 등 범죄 피해 사실과 각종 민감 정보가 원문 그대로 공개되었다. (기사 기재)",
+   "notices": [],
+   "org_name": "나무위키",
+   "reported_date": "2026-12-14",
+   "response_text": "한겨레는 11월 21일 나무위키에 이메일을 두 차례 보내 비실명화를 요구했으나 답을 받지 못했고, 11월 28일 국내 정부기관에 피해 실태를 알렸다. 개인정보보호위원회는 12월 2일 조사에 착수했다. 성평등가족부는 피해 사례를 법무부에 보내 성폭력처벌법 위반 여부 검토를 요청하고, 나무위키에 민감 정보 삭제 및 비식별화를 요구하는 공문을 보냈다. 방송미디어통신심의위원회는 삭제 요청문 1건을 접속 차단했고, 방송미디어통신위원회도 투명성 정책 시정을 요구하는 공문을 보냈다. 나무위키는 4월 방송미디어통신위원회에 보낸 회신에서 현행 방식을 유지하겠다고 밝혔다. (기사 기재)",
+   "scale_short": "삭제 요청문 28건 공유(전체 규모 미기재)",
+   "scale_text": "한겨레가 나무위키에 공유한 유출 피해가 심각한 삭제 요청문은 28건이다. 전체 피해 규모는 기사에 기재되지 않았다. (기사 기재)",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-14-x23a73597",
+   "sources": [
+    {
+     "publisher": "www.hani.co.kr",
+     "title": "게시물 삭제 요청서 그대로 노출한 나무위키…정부 기관 시정 요구에도...",
+     "url": "https://www.hani.co.kr/arti/society/media/1291841.html"
+    }
+   ],
+   "target_text": "나무위키에 삭제를 요청한 개인들이다. 한겨레는 이 중 피해가 심각한 삭제 요청문 28건을 나무위키에 공유했다. (기사 기재)",
+   "title": "나무위키 삭제 요청문(투명성 보고서) 공개로 범죄 피해 사실 등 민감 정보 노출",
+   "updated_at": "2026-12-14T04:56:29Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
    "confirmed_text": "외부 공격자가 12월 10일 오전 1시 22분경 시스템 운영체제 취약점을 악용해 전자신청시스템 서버에 무단 접속했고, 이후 악성 프로그램을 실행하고 데이터베이스를 조회한 정황이 확인됐다. 위원회는 11일 오후 5시 38분에 침해 사실을 인지했다. 위원회는 실제 개인정보 외부 유출은 확인되지 않았다고 밝혔다 (기사 기재)",
    "events": [
     {
