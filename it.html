@@ -42,9 +42,9 @@
   </div>
   <div class="hero-panel">
     <div class="stat-cards" id="freshness" data-last-checked="2026-12-14T22:00:00Z" data-stale-minutes="180">
-      <div class="stat"><span class="stat-k">누적 기록</span><span class="stat-v">532<small>건</small></span></div>
-      <div class="stat"><span class="stat-k">12월 등록</span><span class="stat-v">104<small>건</small></span></div>
-      <div class="stat"><span class="stat-k">조사 중</span><span class="stat-v">385<small>건</small></span></div>
+      <div class="stat"><span class="stat-k">누적 기록</span><span class="stat-v">538<small>건</small></span></div>
+      <div class="stat"><span class="stat-k">12월 등록</span><span class="stat-v">110<small>건</small></span></div>
+      <div class="stat"><span class="stat-k">조사 중</span><span class="stat-v">390<small>건</small></span></div>
     </div>
     <p class="fresh-time">
       <span class="badge badge-stale" id="stale-badge" role="status" hidden>수집 지연</span>
@@ -53,13 +53,13 @@
     <div class="search" role="search">
       <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
       <label class="sr-only" for="q">기업명 또는 키워드 검색</label>
-      <input id="q" type="search" placeholder="예: 다올투자증권, 플레이스5(김과외), 본그룹, 이메일" autocomplete="off" value="">
+      <input id="q" type="search" placeholder="예: 온라인팜, 에임비랩(마이피드), 엠로, 이메일" autocomplete="off" value="">
     </div>
     <div class="quick">
       <span class="quick-k">빠른 검색:</span>
-      <button type="button" class="qtag" data-q="다올투자증권">#다올투자증권</button>
-      <button type="button" class="qtag" data-q="플레이스5(김과외)">#플레이스5(김과외)</button>
-      <button type="button" class="qtag" data-q="본그룹">#본그룹</button>
+      <button type="button" class="qtag" data-q="온라인팜">#온라인팜</button>
+      <button type="button" class="qtag" data-q="에임비랩(마이피드)">#에임비랩(마이피드)</button>
+      <button type="button" class="qtag" data-q="엠로">#엠로</button>
       <button type="button" class="qtag" data-q="이메일">#이메일</button>
     </div>
   </div>
@@ -70,11 +70,11 @@
 <div class="bar">
   <div class="tabs">
     <div class="tabrow" role="tablist" aria-label="업권">
-<a class="tab" role="tab" id="tab-all" href="/" data-sector="all" aria-selected="false" tabindex="-1">전체 <span class="count" data-count-for="all">532</span></a>
-<a class="tab" role="tab" id="tab-service" href="/service" data-sector="service" aria-selected="false" tabindex="-1">유통·서비스 <span class="count" data-count-for="service">130</span></a>
+<a class="tab" role="tab" id="tab-all" href="/" data-sector="all" aria-selected="false" tabindex="-1">전체 <span class="count" data-count-for="all">538</span></a>
+<a class="tab" role="tab" id="tab-service" href="/service" data-sector="service" aria-selected="false" tabindex="-1">유통·서비스 <span class="count" data-count-for="service">132</span></a>
 <a class="tab" role="tab" id="tab-finance" href="/finance" data-sector="finance" aria-selected="false" tabindex="-1">금융 <span class="count" data-count-for="finance">93</span></a>
 <a class="tab" role="tab" id="tab-public" href="/public" data-sector="public" aria-selected="false" tabindex="-1">공공 <span class="count" data-count-for="public">89</span></a>
-<a class="tab" role="tab" id="tab-it" href="/it" data-sector="it" aria-selected="true" tabindex="0">IT·통신 <span class="count" data-count-for="it">54</span></a>
+<a class="tab" role="tab" id="tab-it" href="/it" data-sector="it" aria-selected="true" tabindex="0">IT·통신 <span class="count" data-count-for="it">55</span></a>
 
     </div>
     <button type="button" class="morebtn" id="more-btn" aria-expanded="false" aria-controls="more-panel"><span class="more-label">더보기</span> <span class="more-arrow" aria-hidden="true">▾</span></button>
@@ -82,28 +82,128 @@
   <div class="statefilter">
     <button type="button" class="statebtn" id="state-btn" aria-haspopup="true" aria-expanded="false" aria-controls="state-panel">상태 · <b id="state-label">모든 상태</b> <span aria-hidden="true">▾</span></button>
     <div class="chips statepanel" id="state-panel" role="group" aria-label="상태 필터" hidden>
-<button type="button" class="chip" data-state="all" data-label="모든 상태" aria-pressed="true">모든 상태 <span class="count" data-count-state="all">54</span></button>
+<button type="button" class="chip" data-state="all" data-label="모든 상태" aria-pressed="true">모든 상태 <span class="count" data-count-state="all">55</span></button>
 <button type="button" class="chip" data-state="notice" data-label="고지 있음" aria-pressed="false">고지 있음 <span class="count" data-count-state="notice">1</span></button>
-<button type="button" class="chip" data-state="ing" data-label="조사 중" aria-pressed="false">조사 중 <span class="count" data-count-state="ing">42</span></button>
+<button type="button" class="chip" data-state="ing" data-label="조사 중" aria-pressed="false">조사 중 <span class="count" data-count-state="ing">43</span></button>
 
     </div>
   </div>
 </div>
 <div class="moretabs" id="more-panel" role="tablist" aria-label="그 외 업권" hidden><a class="tab tab-more" role="tab" id="tab-education" href="/education" data-sector="education" aria-selected="false" tabindex="-1">교육 <span class="count" data-count-for="education">63</span></a>
 <a class="tab tab-more" role="tab" id="tab-leisure" href="/leisure" data-sector="leisure" aria-selected="false" tabindex="-1">엔터·레저·여행 <span class="count" data-count-for="leisure">46</span></a>
-<a class="tab tab-more" role="tab" id="tab-industry" href="/industry" data-sector="industry" aria-selected="false" tabindex="-1">제조·건설·에너지 <span class="count" data-count-for="industry">34</span></a>
-<a class="tab tab-more" role="tab" id="tab-medical" href="/medical" data-sector="medical" aria-selected="false" tabindex="-1">의료 <span class="count" data-count-for="medical">23</span></a>
+<a class="tab tab-more" role="tab" id="tab-industry" href="/industry" data-sector="industry" aria-selected="false" tabindex="-1">제조·건설·에너지 <span class="count" data-count-for="industry">35</span></a>
+<a class="tab tab-more" role="tab" id="tab-medical" href="/medical" data-sector="medical" aria-selected="false" tabindex="-1">의료 <span class="count" data-count-for="medical">25</span></a>
 </div>
 
 <noscript><p class="note">검색과 필터는 자바스크립트가 켜져 있어야 동작합니다. 업권 탭은 링크로 이동할 수 있습니다.</p></noscript>
 
-<p class="listmeta"><span>조건에 맞는 사고 <strong id="visible-count">532</strong>건</span><span class="listmeta-note">요약은 원문을 대신하지 않으며, 출처 링크에서 전문을 확인할 수 있습니다.</span></p>
+<p class="listmeta"><span>조건에 맞는 사고 <strong id="visible-count">538</strong>건</span><span class="listmeta-note">요약은 원문을 대신하지 않으며, 출처 링크에서 전문을 확인할 수 있습니다.</span></p>
 <p class="sr-only" id="result-status" aria-live="polite"></p>
 
 <div id="list" role="tabpanel" aria-labelledby="tab-it">
 <section class="month" data-month="2026-12">
-  <h2 class="month-head">2026년 12월 <span class="count" data-month-count>104</span></h2>
+  <h2 class="month-head">2026년 12월 <span class="count" data-month-count>110</span></h2>
   <ul class="rows">
+    <li class="row" data-slug="2026-12-14-xfba10bd3" data-sector="medical" data-notice="0" data-ing="1" hidden>
+      <div class="row-main">
+        <div class="row-date"><time datetime="2026-12-14">12.14</time><span class="sp sp-medical">의료</span></div>
+        <div class="row-body">
+          <a class="row-link" href="/incidents/2026-12-14-xfba10bd3">
+            <span class="row-head"><span class="org">한미약품그룹(한미약품·한미사이언스·온라인팜)</span><span class="badges"><span class="badge badge-ing">조사 중</span> <span class="badge badge-none">고지 수집 전</span></span><span class="rtype">· 외부 해킹</span></span>
+            <span class="inc-title">한미약품그룹 3개 계열사 외부 사이버 공격으로 개인정보 유출</span>
+          </a>
+          <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">주민번호</span><span class="chip-i">계좌번호</span><span class="chip-i">건강의료정보</span><span class="chip-i">입사지원서류 등</span></span></p>
+        </div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">전체 피해 인원·유출 규모 미공개</span></div>
+      </div>
+      <details class="resp" data-slug="2026-12-14-xfba10bd3">
+        <summary>대응 경과</summary>
+        <div class="resp-body">
+          <p class="resp-text">대응 내용은 상세 페이지에서 확인할 수 있습니다. <a href="/incidents/2026-12-14-xfba10bd3">상세 페이지에서 보기</a></p>
+          <p class="foot"><span>출처 5곳 (www.newsinside.kr 외)</span><span>최초 보도 12.14</span><span>유형 외부 해킹</span><a class="more-link" href="/incidents/2026-12-14-xfba10bd3">상세 보기 →</a></p>
+        </div>
+      </details>
+    </li>
+    <li class="row" data-slug="2026-12-14-xf1712af0" data-sector="medical" data-notice="0" data-ing="1" hidden>
+      <div class="row-main">
+        <div class="row-date"><time datetime="2026-12-14">12.14</time><span class="sp sp-medical">의료</span></div>
+        <div class="row-body">
+          <a class="row-link" href="/incidents/2026-12-14-xf1712af0">
+            <span class="row-head"><span class="org">온라인팜</span><span class="badges"><span class="badge badge-ing">조사 중</span> <span class="badge badge-none">고지 수집 전</span></span><span class="rtype">· 외부 해킹</span></span>
+            <span class="inc-title">외부 사이버 공격으로 고객 개인정보 유출</span>
+          </a>
+          <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">성명</span><span class="chip-i">연락처</span><span class="chip-i">이메일</span><span class="chip-i">생년월일</span><span class="chip-i">성별</span><span class="chip-i chip-more">외 1개</span></span></p>
+        </div>
+        <div class="row-scale"><span class="k">규모</span><span class="v dim">조사 중</span></div>
+      </div>
+      <details class="resp" data-slug="2026-12-14-xf1712af0">
+        <summary>대응 경과</summary>
+        <div class="resp-body">
+          <p class="resp-text">대응 내용은 상세 페이지에서 확인할 수 있습니다. <a href="/incidents/2026-12-14-xf1712af0">상세 페이지에서 보기</a></p>
+          <p class="foot"><span>출처 3곳 (www.dailypharm.com 외)</span><span>최초 보도 12.14</span><span>유형 외부 해킹</span><a class="more-link" href="/incidents/2026-12-14-xf1712af0">상세 보기 →</a></p>
+        </div>
+      </details>
+    </li>
+    <li class="row" data-slug="2026-12-14-xad31b3ad" data-sector="service" data-notice="0" data-ing="0" hidden>
+      <div class="row-main">
+        <div class="row-date"><time datetime="2026-12-14">12.14</time><span class="sp sp-service">유통·서비스</span></div>
+        <div class="row-body">
+          <a class="row-link" href="/incidents/2026-12-14-xad31b3ad">
+            <span class="row-head"><span class="org">에임비랩(마이피드)</span><span class="badges"><span class="badge badge-none">고지 수집 전</span></span><span class="rtype">· 외부 해킹</span></span>
+            <span class="inc-title">에임비랩 스마트 사료관리 플랫폼 마이피드 해킹, 회원 개인정보 5개 항목 유출</span>
+          </a>
+          <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">휴대전화번호</span><span class="chip-i">주소</span><span class="chip-i">이메일</span><span class="chip-i">서비스 아이디</span></span></p>
+        </div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">인원 미기재, 비정상 접근 약 2시간 45분</span></div>
+      </div>
+      <details class="resp" data-slug="2026-12-14-xad31b3ad">
+        <summary>대응 경과</summary>
+        <div class="resp-body">
+          <p class="resp-text">대응 내용은 상세 페이지에서 확인할 수 있습니다. <a href="/incidents/2026-12-14-xad31b3ad">상세 페이지에서 보기</a></p>
+          <p class="foot"><span>출처 1곳 (www.nbntv.co.kr)</span><span>최초 보도 12.14</span><span>유형 외부 해킹</span><a class="more-link" href="/incidents/2026-12-14-xad31b3ad">상세 보기 →</a></p>
+        </div>
+      </details>
+    </li>
+    <li class="row" data-slug="2026-12-14-x9c96c81e" data-sector="it" data-notice="0" data-ing="1">
+      <div class="row-main">
+        <div class="row-date"><time datetime="2026-12-14">12.14</time><span class="sp sp-it">IT·통신</span></div>
+        <div class="row-body">
+          <a class="row-link" href="/incidents/2026-12-14-x9c96c81e">
+            <span class="row-head"><span class="org">엠로</span><span class="badges"><span class="badge badge-ing">조사 중</span> <span class="badge badge-none">고지 수집 전</span></span><span class="rtype">· 외부 해킹</span></span>
+            <span class="inc-title">&#x27;엠로클라우드&#x27; 해킹으로 공급사 정보 유출 정황</span>
+          </a>
+          <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">공급사 정보(사업자등록번호 등)</span><span class="chip-i">SMS 조회 내역</span></span></p>
+        </div>
+        <div class="row-scale"><span class="k">규모</span><span class="v dim">조사 중</span></div>
+      </div>
+      <details class="resp" data-slug="2026-12-14-x9c96c81e">
+        <summary>대응 경과</summary>
+        <div class="resp-body">
+          <p class="resp-text">대응 내용은 상세 페이지에서 확인할 수 있습니다. <a href="/incidents/2026-12-14-x9c96c81e">상세 페이지에서 보기</a></p>
+          <p class="foot"><span>출처 1곳 (www.boannews.com)</span><span>최초 보도 12.14</span><span>유형 외부 해킹</span><a class="more-link" href="/incidents/2026-12-14-x9c96c81e">상세 보기 →</a></p>
+        </div>
+      </details>
+    </li>
+    <li class="row" data-slug="2026-12-14-x8b172377" data-sector="service" data-notice="0" data-ing="1" hidden>
+      <div class="row-main">
+        <div class="row-date"><time datetime="2026-12-14">12.14</time><span class="sp sp-service">유통·서비스</span></div>
+        <div class="row-body">
+          <a class="row-link" href="/incidents/2026-12-14-x8b172377">
+            <span class="row-head"><span class="org">스노우피크</span><span class="badges"><span class="badge badge-ing">조사 중</span> <span class="badge badge-none">고지 수집 전</span></span><span class="rtype">· 외부 해킹</span></span>
+            <span class="inc-title">일본 본사 멤버십 시스템 외부 침해 정황, 한국 회원 정보 유출 가능성 안내</span>
+          </a>
+          <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">회원번호</span><span class="chip-i">등급</span><span class="chip-i">포인트</span><span class="chip-i">거래 정보</span><span class="v dim">(유출 가능)</span></span></p>
+        </div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">비정상 API 호출 7,313건, 한국 회원 전체 안내</span></div>
+      </div>
+      <details class="resp" data-slug="2026-12-14-x8b172377">
+        <summary>대응 경과</summary>
+        <div class="resp-body">
+          <p class="resp-text">대응 내용은 상세 페이지에서 확인할 수 있습니다. <a href="/incidents/2026-12-14-x8b172377">상세 페이지에서 보기</a></p>
+          <p class="foot"><span>출처 1곳 (www.nbntv.co.kr)</span><span>최초 보도 12.14</span><span>유형 외부 해킹</span><a class="more-link" href="/incidents/2026-12-14-x8b172377">상세 보기 →</a></p>
+        </div>
+      </details>
+    </li>
     <li class="row" data-slug="2026-12-14-x7c807101" data-sector="finance" data-notice="0" data-ing="1" hidden>
       <div class="row-main">
         <div class="row-date"><time datetime="2026-12-14">12.14</time><span class="sp sp-finance">금융</span></div>
@@ -181,6 +281,26 @@
         <div class="resp-body">
           <p class="resp-text">대응 내용은 상세 페이지에서 확인할 수 있습니다. <a href="/incidents/2026-12-14-x23a73597">상세 페이지에서 보기</a></p>
           <p class="foot"><span>출처 1곳 (www.hani.co.kr)</span><span>최초 보도 12.14</span><a class="more-link" href="/incidents/2026-12-14-x23a73597">상세 보기 →</a></p>
+        </div>
+      </details>
+    </li>
+    <li class="row" data-slug="2026-12-14-x1c8b72ca" data-sector="industry" data-notice="0" data-ing="1" hidden>
+      <div class="row-main">
+        <div class="row-date"><time datetime="2026-12-14">12.14</time><span class="sp sp-industry">제조·건설·에너지</span></div>
+        <div class="row-body">
+          <a class="row-link" href="/incidents/2026-12-14-x1c8b72ca">
+            <span class="row-head"><span class="org">제주도시가스</span><span class="badges"><span class="badge badge-ing">조사 중</span> <span class="badge badge-none">고지 수집 전</span></span><span class="rtype">· 외부 해킹</span></span>
+            <span class="inc-title">랜섬웨어 감염으로 고객 개인정보 유출 가능성</span>
+          </a>
+          <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">생년월일</span><span class="chip-i">연락처</span><span class="chip-i">주소</span><span class="chip-i">자동이체 계좌번호 등</span></span></p>
+        </div>
+        <div class="row-scale"><span class="k">규모</span><span class="v dim">조사 중</span></div>
+      </div>
+      <details class="resp" data-slug="2026-12-14-x1c8b72ca">
+        <summary>대응 경과</summary>
+        <div class="resp-body">
+          <p class="resp-text">대응 내용은 상세 페이지에서 확인할 수 있습니다. <a href="/incidents/2026-12-14-x1c8b72ca">상세 페이지에서 보기</a></p>
+          <p class="foot"><span>출처 5곳 (news.kbs.co.kr 외)</span><span>최초 보도 12.14</span><span>유형 외부 해킹</span><a class="more-link" href="/incidents/2026-12-14-x1c8b72ca">상세 보기 →</a></p>
         </div>
       </details>
     </li>

@@ -3,6 +3,256 @@
   {
    "category": "hacking",
    "confirmed_date": null,
+   "confirmed_text": "한미약품, 한미사이언스, 온라인팜은 12월 10일 오전 3시경 외부 비인가자가 비정상적인 시스템 호출로 무단 접근해 개인정보가 포함된 문서가 외부로 유출된 사실을 11일 확인하고 14일 각각 사과문을 발표했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-10",
+     "date_text": "12.10",
+     "label": "오전 3시경 외부 비인가자의 무단 접근으로 개인정보 문서 유출"
+    },
+    {
+     "date_iso": "2026-12-11",
+     "date_text": "12.11",
+     "label": "한미약품그룹 3개사 개인정보 유출 사실 확인"
+    },
+    {
+     "date_iso": "2026-12-14",
+     "date_text": "12.14",
+     "label": "3개사 각각 사과문 발표"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름·주민번호·계좌번호·건강의료정보·입사지원서류 등",
+   "leaked_items_text": "한미약품은 이름, 휴대전화번호, 이메일 주소, 생년월일, 성별, 주소, 계좌번호, 주민등록번호, 면허번호, 보유 주식수, 건강 및 의료정보, 소속, 직위 등을 유출 가능 항목으로 안내했다. 한미사이언스는 주주의 주민등록번호와 보유주식 수, 의료인 고객의 의사면허번호·전문의 자격번호·근무 의료기관·연수강좌 참석 기록 등을, 온라인팜은 고객의 이름, 연락처, 세금계산서 발행용 이메일 주소, 사업장 주소, 계좌번호 등을 안내했다. 임직원의 여권번호·사진·서명과 입사지원자의 학력·경력·어학성적·자기소개서도 유출 가능 항목에 포함됐다. (기사 기재)",
+   "notices": [],
+   "org_name": "한미약품그룹(한미약품·한미사이언스·온라인팜)",
+   "reported_date": "2026-12-14",
+   "response_text": "회사들은 사고 인지 직후 공격 IP와 비인가자의 불법 로그인을 차단하고 관계기관에 신고했으며, 시스템 보안 점검과 모니터링을 강화했다. 정확한 사고 경위와 유출 범위, 추가 피해 여부를 조사 중이며 개인별 유출 항목이 확인되는 대로 개별 안내할 방침이다. 피싱·스미싱 등 2차 피해에 유의하도록 당부했다. (기사 기재)",
+   "scale_short": "전체 피해 인원·유출 규모 미공개",
+   "scale_text": "3개 회사의 전체 피해 인원과 구체적인 유출 규모는 공개되지 않았다. 주민등록번호와 면허번호 등의 암호화 여부도 기사에서 확인되지 않았다. (기사 기재)",
+   "sector": "medical",
+   "sector_tags": [],
+   "slug": "2026-12-14-xfba10bd3",
+   "sources": [
+    {
+     "publisher": "www.newsinside.kr",
+     "title": "한미약품그룹 해킹…주민번호·계좌번호·의료 정보 까지 유출 우려",
+     "url": "https://www.newsinside.kr/news/articleView.html?idxno=5071591"
+    },
+    {
+     "publisher": "dailymedi.com",
+     "title": "한미약품, 사이버 공격 받아 '고객 개인정보 ' 유출",
+     "url": "https://dailymedi.com/news/news_view.php?wr_id=943672"
+    },
+    {
+     "publisher": "www.financialpost.co.kr",
+     "title": "10일 새벽 뚫린 한미약품그룹…민감 정보 유출 에 규모 미공개·2차 피해 ...",
+     "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306781"
+    },
+    {
+     "publisher": "www.yonhapnewstv.co.kr",
+     "title": "한미약품그룹 해킹 피해…고객·주주 개인정보 유출",
+     "url": "http://www.yonhapnewstv.co.kr/news/MYH20261214225732McI"
+    },
+    {
+     "publisher": "www.medigatenews.com",
+     "title": "한미약품 개인정보 유출 …제약·바이오 업계로 번지는 사이버 보안 위협",
+     "url": "https://www.medigatenews.com/news/3480289718"
+    }
+   ],
+   "target_text": "한미약품 고객, 한미사이언스 주주 및 의료인 고객, 온라인팜 약국 전용 온라인몰 'HMP몰' 고객, 임직원, 한미약품·한미사이언스 입사지원자가 유출 가능 대상에 포함됐다. (기사 기재)",
+   "title": "한미약품그룹 3개 계열사 외부 사이버 공격으로 개인정보 유출",
+   "updated_at": "2026-12-14T22:30:07Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "온라인팜은 고객들에게 개인정보 유출 안내문을 발송하고, 외부 사이버 공격으로 세금계산서 발행을 목적으로 수집한 정보 등 고객 개인정보가 외부로 유출됐다고 밝혔다. 지난 10일 오전 3시경 외부인이 비정상적인 시스템 호출을 통해 무단으로 접근했고, 개인정보가 포함된 문서가 외부로 유출됐으며, 회사는 11일 이를 확인했다(기사 기재).",
+   "events": [
+    {
+     "date_iso": "2026-12-10",
+     "date_text": "12.10",
+     "label": "오전 3시경 외부인이 비정상적인 시스템 호출로 무단 접근, 개인정보 포함 문서 유출"
+    },
+    {
+     "date_iso": "2026-12-11",
+     "date_text": "12.11",
+     "label": "온라인팜이 유출 사실 확인"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "성명·연락처·이메일·생년월일·성별·사업장 주소",
+   "leaked_items_text": "유출 가능성이 있는 항목은 성명, 휴대전화번호, 세금계산서 발행용 이메일 주소, 생년월일, 성별, 사업장 주소이다. 회사는 정확한 유출 항목을 조사 중이며 고객별로 다를 수 있다고 밝혔다(기사 기재).",
+   "notices": [],
+   "org_name": "온라인팜",
+   "reported_date": "2026-12-14",
+   "response_text": "온라인팜은 고객에게 유출 안내문을 발송했고, 정확한 유출 항목을 조사 중이다. 온라인팜을 사칭한 피싱·스미싱 등 악용 시도에 유의하고, 의심스러운 연락은 공식 문의처로 확인할 것을 당부했다(기사 기재).",
+   "scale_short": null,
+   "scale_text": null,
+   "sector": "medical",
+   "sector_tags": [],
+   "slug": "2026-12-14-xf1712af0",
+   "sources": [
+    {
+     "publisher": "www.dailypharm.com",
+     "title": "제약·도매·약국 IT 업체까지 해킹…의약계 정보 보안 '빨간불'",
+     "url": "https://www.dailypharm.com/user/news/345717?REFERER=NP"
+    },
+    {
+     "publisher": "www.kpanews.co.kr",
+     "title": "세금계산서에 계좌 정보 까지 해킹…약국 개인정보 비상",
+     "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551367"
+    },
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "신보·나우스넷 동시 공격, 주민번호·계좌번호 유출 가능성",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029000"
+    }
+   ],
+   "target_text": "의약품 거래와 세금계산서 발행을 위해 정보를 제공한 고객(약국 등)이다(기사 기재).",
+   "title": "온라인팜 외부 사이버 공격으로 고객 개인정보 유출",
+   "updated_at": "2026-12-14T22:30:05Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "에임비랩에 따르면 12월 10일 오전 11시 49분부터 오후 2시 34분 사이 마이피드 서비스에 해외에서 자동화된 공격 도구를 이용한 비정상 접근이 발생했고, 회원과 사전등록자의 개인정보가 조회되었으며 일부 계정에서 무단 로그인이 발생했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-10",
+     "date_text": "12.10",
+     "label": "해외에서 자동화된 공격 도구를 이용한 비정상 접근 발생(11:49~14:34), 당일 차단 및 KISA·개인정보보호위원회 신고"
+    },
+    {
+     "date_iso": "2026-12-14",
+     "date_text": "12.14",
+     "label": "에임비랩, 마이피드 해킹 및 유출 내용 공개"
+    }
+   ],
+   "investigating": false,
+   "leaked_items_short": "이름·휴대전화번호·주소·이메일·서비스 아이디",
+   "leaked_items_text": "이름, 휴대전화번호, 주소, 이메일, 서비스 아이디 등 5개 항목이 유출되었다. 회사는 주민등록번호 등 고유식별정보, 민감정보, 비밀번호는 유출되지 않았다고 밝혔다. (기사 기재)",
+   "notices": [],
+   "org_name": "에임비랩(마이피드)",
+   "reported_date": "2026-12-14",
+   "response_text": "에임비랩은 이상 징후를 탐지한 12월 10일 당일 비정상 접속을 차단하고 서비스를 일시 중단해 점검·보완한 뒤 재개했다. 개인정보 조회 관련 기능의 인증과 접근통제를 강화하고 계정 권한 검사와 비밀번호 규칙을 강화했으며, 로그인 잠금과 이상 로그인 탐지 등 재발 방지 조치를 이어 가고 있다. 같은 날 한국인터넷진흥원에 침해사고를, 개인정보보호위원회에 유출 사실을 신고했고, 계정 보호 조치 사항은 해당 이용자에게 개별 안내할 예정이다. (기사 기재)",
+   "scale_short": "인원 미기재, 비정상 접근 약 2시간 45분",
+   "scale_text": "기사에 유출 인원 수는 기재되어 있지 않으며, 비정상 접근은 약 2시간 45분간 이어졌다. (기사 기재)",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-14-xad31b3ad",
+   "sources": [
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "에임비랩, 마이피드 공격 당해 이름·연락처·주소 등 5종 유출",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028999"
+    }
+   ],
+   "target_text": "축산 스타트업 에임비랩의 스마트 사료관리 플랫폼 마이피드(MyFeed) 회원 및 사전등록자 (기사 기재)",
+   "title": "에임비랩 스마트 사료관리 플랫폼 마이피드 해킹, 회원 개인정보 5개 항목 유출",
+   "updated_at": "2026-12-14T22:30:10Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "엠로클라우드 운영 포털에 외부에서 회원가입을 통해 접근한 이력이 8일 확인되어 차단 조치를 시행했으며, 공급사 정보와 SMS 조회 내역이 유출된 정황이 발견되었다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-08",
+     "date_text": "12.8",
+     "label": "엠로클라우드 운영 포털에 외부 회원가입을 통한 접근 이력 확인 및 차단 조치"
+    },
+    {
+     "date_iso": "2026-12-09",
+     "date_text": "12.9",
+     "label": "'개인정보 유출 가능성에 대한 안내 및 사과' 공지문 게시 후 복구 완료를 이유로 내림"
+    },
+    {
+     "date_iso": "2026-12-10",
+     "date_text": "12.10",
+     "label": "낮 12시부터 엠로클라우드 서비스 전면 중단"
+    },
+    {
+     "date_iso": "2026-12-14",
+     "date_text": "12.14",
+     "label": "오전 9시 서비스 중단 종료, 같은 날 오후까지 일부 이용자 접속 불가 보도"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "공급사 정보(사업자등록번호 등), SMS 조회 내역",
+   "leaked_items_text": "공급사 정보(ID, 공급사 식별코드, 업체명, 영문명, 국가, 법인등록번호, 사업자등록번호, 대표자명 등)와 SMS 조회 내역(요청 ID, 발신일자, 수신일자, 공문내용, 발신번호, 국가번호, 수신번호 등) (기사 기재)",
+   "notices": [],
+   "org_name": "엠로",
+   "reported_date": "2026-12-14",
+   "response_text": "엠로는 8일 접근 이력을 확인하고 차단 조치를 시행했으며, 9일 공식 공지문을 게시했다. 10일 낮 12시부터 14일 오전 9시까지 서비스를 전면 중단하고 시스템 점검 및 보안 강화를 진행했다. 운영 포털 접근 통제를 강화하고 문자 알림 서비스 보안 체계를 강화하며 회원가입을 일시 제한했고, 한국인터넷진흥원(KISA)에 신고하여 원인조사를 진행 중이라고 공지했다. (기사 기재)",
+   "scale_short": null,
+   "scale_text": null,
+   "sector": "it",
+   "sector_tags": [],
+   "slug": "2026-12-14-x9c96c81e",
+   "sources": [
+    {
+     "publisher": "www.boannews.com",
+     "title": "[단독] 엠로클라우드, 해킹으로 공급사 정보 유출 정황... “닷새간 운영 중단”",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=147994"
+    }
+   ],
+   "target_text": "엠로클라우드와 협력하는 공급사 (기사 기재)",
+   "title": "엠로 '엠로클라우드' 해킹으로 공급사 정보 유출 정황",
+   "updated_at": "2026-12-14T22:30:11Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "일본 본사가 운영·관리하는 글로벌 멤버십 등급 및 포인트 관리 시스템(GMP)에서 2026년 10월 29일부터 11월 9일 사이 외부의 비정상적인 회원 검색 API 호출 7,313건이 발생해 일부 데이터가 회신된 정황이 확인됐고, 회사는 11월 13일 이를 인지했다. 요청 당시 검색 조건이 로그에 기록되지 않아 개별 회원 정보의 실제 조회·반출 여부는 특정되지 않았다(기사 기재).",
+   "events": [
+    {
+     "date_iso": "2026-10-29",
+     "date_text": "10.29",
+     "label": "일본 본사 GMP에 대한 비정상 API 호출 시작"
+    },
+    {
+     "date_iso": "2026-11-09",
+     "date_text": "11.09",
+     "label": "비정상 API 호출 확인 기간 종료"
+    },
+    {
+     "date_iso": "2026-11-13",
+     "date_text": "11.13",
+     "label": "회사 침해 정황 인지, 일본 본사 홈페이지 공지 게시"
+    },
+    {
+     "date_iso": "2026-12-14",
+     "date_text": "12.14",
+     "label": "한국 회원 대상 유출 가능성 안내 보도"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "회원번호·등급·포인트·거래 정보(유출 가능)",
+   "leaked_items_text": "유출 가능 항목은 회원번호, 등급 정보(현재 등급·다음 등급·등급 보호 여부·다음 등급까지 남은 포인트), 포인트 정보(누적 LV포인트·누적 SP포인트·보유 SP포인트·사용 SP포인트·적립 SP포인트·SP포인트 최종 적립일·비회원적립), 거래 정보(주문번호·주문일시·취소일시·금액·매장코드)이다. 성명·휴대전화번호·이메일·비밀번호·신용카드번호는 해당 시스템에 저장돼 있지 않다고 양사가 밝혔다(기사 기재).",
+   "notices": [],
+   "org_name": "스노우피크",
+   "reported_date": "2026-12-14",
+   "response_text": "양사는 비정상 API 호출 경로를 즉시 차단하고 접근 통제 권한을 강화했으며, 본사 시스템 전반의 취약점 긴급 점검과 보안 모니터링을 강화했다. 개인정보보호위원회 등 관계기관에 신고하고 원인 조사를 진행 중이며, 실제 유출 여부가 확정되면 추가 통지하겠다고 밝혔다(기사 기재).",
+   "scale_short": "비정상 API 호출 7,313건, 한국 회원 전체 안내",
+   "scale_text": "비정상적인 회원 검색 API 호출 7,313건이 확인됐다. 안내는 조회 대상에 포함된 한국 회원 전체를 대상으로 이뤄졌으며 한국 회원 수는 기사에 기재되지 않았다. 별도로 일본 본사는 11월 13일 공지에서 자사 4개 온라인 서비스의 유출·열람 가능 규모를 단순 합산 5만 2,869명·건으로 공개했으며, 이는 GMP 관련 공지와 별개다(기사 기재).",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-14-x8b172377",
+   "sources": [
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "日 스노우피크 해킹, 韓 회원 데이터 유출 우려",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029004"
+    }
+   ],
+   "target_text": "일본 본사 GMP 시스템 내 한국 회원 데이터 영역이다. 스노우피크코리아의 국내 쇼핑몰 및 자체 시스템이 침해된 것은 아니라고 양사가 밝혔다(기사 기재).",
+   "title": "스노우피크 일본 본사 멤버십 시스템 외부 침해 정황, 한국 회원 정보 유출 가능성 안내",
+   "updated_at": "2026-12-14T22:30:09Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
    "confirmed_text": "다올투자증권은 해킹 시도를 확인하고 12월 13일부터 홈페이지와 일부 연동 서비스 운영을 중단했으며, 14일 공지를 통해 현재까지 고객정보 유출은 없다고 밝혔다 (기사 기재).",
    "events": [
     {
@@ -225,6 +475,60 @@
    "target_text": "나무위키에 삭제를 요청한 개인들이다. 한겨레는 이 중 피해가 심각한 삭제 요청문 28건을 나무위키에 공유했다. (기사 기재)",
    "title": "나무위키 삭제 요청문(투명성 보고서) 공개로 범죄 피해 사실 등 민감 정보 노출",
    "updated_at": "2026-12-14T04:57:23Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "제주도시가스는 지난 10일 랜섬웨어가 정보시스템에 접근해 개인정보가 유출됐을 가능성이 있다고 밝혔다 (기사 기재).",
+   "events": [
+    {
+     "date_iso": "2026-12-10",
+     "date_text": "12.10",
+     "label": "제주도시가스, 랜섬웨어 접근으로 개인정보 유출 가능성 발표"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름·생년월일·연락처·주소·자동이체 계좌번호 등",
+   "leaked_items_text": "유출 가능 항목은 이름, 생년월일, 연락처, 주소, 자동이체 계좌번호 등이며, 기술적 한계로 고객별 유출 항목은 특정하기 어렵다고 밝혔다 (기사 기재).",
+   "notices": [],
+   "org_name": "제주도시가스",
+   "reported_date": "2026-12-14",
+   "response_text": "제주도시가스는 경찰에 수사를 의뢰할 예정이며, 고객들에게 보이스피싱 피해를 입지 않도록 주의를 당부했다 (기사 기재).",
+   "scale_short": null,
+   "scale_text": null,
+   "sector": "industry",
+   "sector_tags": [],
+   "slug": "2026-12-14-x1c8b72ca",
+   "sources": [
+    {
+     "publisher": "news.kbs.co.kr",
+     "title": "제주도시가스 랜섬웨어 공격…고객 개인정보 유출 가능성",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738589"
+    },
+    {
+     "publisher": "news.kbs.co.kr",
+     "title": "[주요 단신] 제주도시가스 랜섬웨어 공격…고객 개인정보 유출 가능성 ...",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738353"
+    },
+    {
+     "publisher": "jejumbc.com",
+     "title": "제주도시가스 \"고객 개인정보 유출 가능성\"",
+     "url": "https://jejumbc.com/NewsArticle/878803"
+    },
+    {
+     "publisher": "www.jemin.com",
+     "title": "제주도시가스 해킹에 개인정보 유출 및 2차 피해 우려",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=851846"
+    },
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "제주도시가스, 랜섬웨어 공격···자동이체 계좌·결제기록 노출 우려",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028992"
+    }
+   ],
+   "target_text": "제주도시가스 고객 (기사 기재).",
+   "title": "제주도시가스 랜섬웨어 감염으로 고객 개인정보 유출 가능성",
+   "updated_at": "2026-12-14T22:30:10Z"
   },
   {
    "category": "hacking",

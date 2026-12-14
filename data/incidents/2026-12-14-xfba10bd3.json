@@ -1,0 +1,64 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "한미약품, 한미사이언스, 온라인팜은 12월 10일 오전 3시경 외부 비인가자가 비정상적인 시스템 호출로 무단 접근해 개인정보가 포함된 문서가 외부로 유출된 사실을 11일 확인하고 14일 각각 사과문을 발표했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-10",
+   "date_text": "12.10",
+   "label": "오전 3시경 외부 비인가자의 무단 접근으로 개인정보 문서 유출"
+  },
+  {
+   "date_iso": "2026-12-11",
+   "date_text": "12.11",
+   "label": "한미약품그룹 3개사 개인정보 유출 사실 확인"
+  },
+  {
+   "date_iso": "2026-12-14",
+   "date_text": "12.14",
+   "label": "3개사 각각 사과문 발표"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름·주민번호·계좌번호·건강의료정보·입사지원서류 등",
+ "leaked_items_text": "한미약품은 이름, 휴대전화번호, 이메일 주소, 생년월일, 성별, 주소, 계좌번호, 주민등록번호, 면허번호, 보유 주식수, 건강 및 의료정보, 소속, 직위 등을 유출 가능 항목으로 안내했다. 한미사이언스는 주주의 주민등록번호와 보유주식 수, 의료인 고객의 의사면허번호·전문의 자격번호·근무 의료기관·연수강좌 참석 기록 등을, 온라인팜은 고객의 이름, 연락처, 세금계산서 발행용 이메일 주소, 사업장 주소, 계좌번호 등을 안내했다. 임직원의 여권번호·사진·서명과 입사지원자의 학력·경력·어학성적·자기소개서도 유출 가능 항목에 포함됐다. (기사 기재)",
+ "notices": [],
+ "org_name": "한미약품그룹(한미약품·한미사이언스·온라인팜)",
+ "reported_date": "2026-12-14",
+ "response_text": "회사들은 사고 인지 직후 공격 IP와 비인가자의 불법 로그인을 차단하고 관계기관에 신고했으며, 시스템 보안 점검과 모니터링을 강화했다. 정확한 사고 경위와 유출 범위, 추가 피해 여부를 조사 중이며 개인별 유출 항목이 확인되는 대로 개별 안내할 방침이다. 피싱·스미싱 등 2차 피해에 유의하도록 당부했다. (기사 기재)",
+ "scale_short": "전체 피해 인원·유출 규모 미공개",
+ "scale_text": "3개 회사의 전체 피해 인원과 구체적인 유출 규모는 공개되지 않았다. 주민등록번호와 면허번호 등의 암호화 여부도 기사에서 확인되지 않았다. (기사 기재)",
+ "sector": "medical",
+ "sector_tags": [],
+ "slug": "2026-12-14-xfba10bd3",
+ "sources": [
+  {
+   "publisher": "www.newsinside.kr",
+   "title": "한미약품그룹 해킹…주민번호·계좌번호·의료 정보 까지 유출 우려",
+   "url": "https://www.newsinside.kr/news/articleView.html?idxno=5071591"
+  },
+  {
+   "publisher": "dailymedi.com",
+   "title": "한미약품, 사이버 공격 받아 '고객 개인정보 ' 유출",
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=943672"
+  },
+  {
+   "publisher": "www.financialpost.co.kr",
+   "title": "10일 새벽 뚫린 한미약품그룹…민감 정보 유출 에 규모 미공개·2차 피해 ...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306781"
+  },
+  {
+   "publisher": "www.yonhapnewstv.co.kr",
+   "title": "한미약품그룹 해킹 피해…고객·주주 개인정보 유출",
+   "url": "http://www.yonhapnewstv.co.kr/news/MYH20261214225732McI"
+  },
+  {
+   "publisher": "www.medigatenews.com",
+   "title": "한미약품 개인정보 유출 …제약·바이오 업계로 번지는 사이버 보안 위협",
+   "url": "https://www.medigatenews.com/news/3480289718"
+  }
+ ],
+ "target_text": "한미약품 고객, 한미사이언스 주주 및 의료인 고객, 온라인팜 약국 전용 온라인몰 'HMP몰' 고객, 임직원, 한미약품·한미사이언스 입사지원자가 유출 가능 대상에 포함됐다. (기사 기재)",
+ "title": "한미약품그룹 3개 계열사 외부 사이버 공격으로 개인정보 유출",
+ "updated_at": "2026-12-14T22:30:07Z"
+}

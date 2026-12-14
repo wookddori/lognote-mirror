@@ -1,0 +1,49 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "온라인팜은 고객들에게 개인정보 유출 안내문을 발송하고, 외부 사이버 공격으로 세금계산서 발행을 목적으로 수집한 정보 등 고객 개인정보가 외부로 유출됐다고 밝혔다. 지난 10일 오전 3시경 외부인이 비정상적인 시스템 호출을 통해 무단으로 접근했고, 개인정보가 포함된 문서가 외부로 유출됐으며, 회사는 11일 이를 확인했다(기사 기재).",
+ "events": [
+  {
+   "date_iso": "2026-12-10",
+   "date_text": "12.10",
+   "label": "오전 3시경 외부인이 비정상적인 시스템 호출로 무단 접근, 개인정보 포함 문서 유출"
+  },
+  {
+   "date_iso": "2026-12-11",
+   "date_text": "12.11",
+   "label": "온라인팜이 유출 사실 확인"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "성명·연락처·이메일·생년월일·성별·사업장 주소",
+ "leaked_items_text": "유출 가능성이 있는 항목은 성명, 휴대전화번호, 세금계산서 발행용 이메일 주소, 생년월일, 성별, 사업장 주소이다. 회사는 정확한 유출 항목을 조사 중이며 고객별로 다를 수 있다고 밝혔다(기사 기재).",
+ "notices": [],
+ "org_name": "온라인팜",
+ "reported_date": "2026-12-14",
+ "response_text": "온라인팜은 고객에게 유출 안내문을 발송했고, 정확한 유출 항목을 조사 중이다. 온라인팜을 사칭한 피싱·스미싱 등 악용 시도에 유의하고, 의심스러운 연락은 공식 문의처로 확인할 것을 당부했다(기사 기재).",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "medical",
+ "sector_tags": [],
+ "slug": "2026-12-14-xf1712af0",
+ "sources": [
+  {
+   "publisher": "www.dailypharm.com",
+   "title": "제약·도매·약국 IT 업체까지 해킹…의약계 정보 보안 '빨간불'",
+   "url": "https://www.dailypharm.com/user/news/345717?REFERER=NP"
+  },
+  {
+   "publisher": "www.kpanews.co.kr",
+   "title": "세금계산서에 계좌 정보 까지 해킹…약국 개인정보 비상",
+   "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551367"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "신보·나우스넷 동시 공격, 주민번호·계좌번호 유출 가능성",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029000"
+  }
+ ],
+ "target_text": "의약품 거래와 세금계산서 발행을 위해 정보를 제공한 고객(약국 등)이다(기사 기재).",
+ "title": "온라인팜 외부 사이버 공격으로 고객 개인정보 유출",
+ "updated_at": "2026-12-14T22:30:05Z"
+}

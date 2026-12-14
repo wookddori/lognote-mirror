@@ -1,0 +1,54 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "제주도시가스는 지난 10일 랜섬웨어가 정보시스템에 접근해 개인정보가 유출됐을 가능성이 있다고 밝혔다 (기사 기재).",
+ "events": [
+  {
+   "date_iso": "2026-12-10",
+   "date_text": "12.10",
+   "label": "제주도시가스, 랜섬웨어 접근으로 개인정보 유출 가능성 발표"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름·생년월일·연락처·주소·자동이체 계좌번호 등",
+ "leaked_items_text": "유출 가능 항목은 이름, 생년월일, 연락처, 주소, 자동이체 계좌번호 등이며, 기술적 한계로 고객별 유출 항목은 특정하기 어렵다고 밝혔다 (기사 기재).",
+ "notices": [],
+ "org_name": "제주도시가스",
+ "reported_date": "2026-12-14",
+ "response_text": "제주도시가스는 경찰에 수사를 의뢰할 예정이며, 고객들에게 보이스피싱 피해를 입지 않도록 주의를 당부했다 (기사 기재).",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "industry",
+ "sector_tags": [],
+ "slug": "2026-12-14-x1c8b72ca",
+ "sources": [
+  {
+   "publisher": "news.kbs.co.kr",
+   "title": "제주도시가스 랜섬웨어 공격…고객 개인정보 유출 가능성",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738589"
+  },
+  {
+   "publisher": "news.kbs.co.kr",
+   "title": "[주요 단신] 제주도시가스 랜섬웨어 공격…고객 개인정보 유출 가능성 ...",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738353"
+  },
+  {
+   "publisher": "jejumbc.com",
+   "title": "제주도시가스 \"고객 개인정보 유출 가능성\"",
+   "url": "https://jejumbc.com/NewsArticle/878803"
+  },
+  {
+   "publisher": "www.jemin.com",
+   "title": "제주도시가스 해킹에 개인정보 유출 및 2차 피해 우려",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=851846"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "제주도시가스, 랜섬웨어 공격···자동이체 계좌·결제기록 노출 우려",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028992"
+  }
+ ],
+ "target_text": "제주도시가스 고객 (기사 기재).",
+ "title": "제주도시가스 랜섬웨어 감염으로 고객 개인정보 유출 가능성",
+ "updated_at": "2026-12-14T22:30:10Z"
+}
