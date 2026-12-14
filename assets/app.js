@@ -181,7 +181,7 @@
     if (emptyEl) emptyEl.hidden = matched !== 0;
     if (clearBtn) clearBtn.hidden = !(state.q || state.s);
     if (countEl) countEl.textContent = matched;
-    // 상단 '규모가 공개된 최근 사고'는 처음 화면(조건 없음)에서만 보인다
+    // 상단 '규모가 확인된 최근 사고'는 처음 화면(조건 없음)에서만 보인다
     if (briefEl) briefEl.hidden = !!(state.q || state.s || state.sector !== 'all' || state.page > 1);
     if (statusEl) statusEl.textContent = matched + '건 중 ' + shown + '건 표시 (' + state.page + '/' + pages + '쪽)';
   }
