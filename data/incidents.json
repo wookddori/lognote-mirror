@@ -3,6 +3,99 @@
   {
    "category": "hacking",
    "confirmed_date": null,
+   "confirmed_text": "힐리언스는 2026년 12월 11일 ERP 시스템에서 비인가 접근 정황을 탐지했고, 조사 과정에서 감염된 서버에 개인정보가 보관돼 있었던 사실을 확인했다. 14일 공식 홈페이지에 침해사고 발생 사실을 공개했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-11",
+     "date_text": "12.11",
+     "label": "ERP 시스템에서 비인가 접근 정황 탐지"
+    },
+    {
+     "date_iso": "2026-12-14",
+     "date_text": "12.14",
+     "label": "공식 홈페이지에 개인정보 유출 가능성 안내 게시, KISA 신고 사실 공개"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "임직원·협력사 관계자 성명·연락처 등(저장 항목, 유출 미확정)",
+   "leaked_items_text": "조사 대상 시스템에 저장돼 있던 임직원 정보는 성명, 사번, 소속, 재직 상태, 입사일 및 퇴사일, 이메일 주소, 전화번호이며, 협력사·거래처 관계자는 성명, 이메일 주소, 휴대전화번호이다. 회사는 이 항목이 저장돼 있던 정보이며 실제 유출된 개인정보를 의미하지는 않는다고 설명했다. (기사 기재)",
+   "notices": [],
+   "org_name": "힐리언스 선마을",
+   "reported_date": "2026-12-15",
+   "response_text": "감염된 서버를 분리하고 신규 서버를 구축해 데이터를 복구했으며, 한국인터넷진흥원(KISA)에 침해사고를 신고했다. 시스템 유지보수 업체와 함께 원인과 영향 범위를 조사 중이며, 유출 사실이 확정되면 항목·시점·경위를 별도로 통지할 예정이다. 임직원과 협력사 관계자에게 사칭 연락 및 악성 첨부파일에 대한 주의를 당부했다. (기사 기재)",
+   "scale_short": "피해 규모 미공개, 조사 중",
+   "scale_text": "공격자의 개인정보 열람 및 외부 반출 여부와 개인별 피해 범위는 조사 중이며, 전체 피해 규모는 공개되지 않았다. (기사 기재)",
+   "sector": "leisure",
+   "sector_tags": [],
+   "slug": "2026-12-15-xcfea65ae",
+   "sources": [
+    {
+     "publisher": "www.dailysecu.com",
+     "title": "힐리언스 선마을 ERP 시스템 해킹…임직원·협력사 개인정보 유출 가능성",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210240"
+    }
+   ],
+   "target_text": "강원도 홍천의 웰니스 리조트 힐리언스 선마을의 전사적자원관리(ERP) 시스템에 저장된 재직·퇴직 임직원과 협력사·거래처 관계자의 개인정보가 조사 대상이다. (기사 기재)",
+   "title": "힐리언스 선마을 ERP 시스템 비인가 접근, 임직원·협력사 개인정보 유출 가능성",
+   "updated_at": "2026-12-15T07:33:07Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "아트박스가 운영하는 온라인몰 '품(POOM)'에서 12월 9일 오전 1시께 외부 공격자가 웹 방화벽(WAF) 보안 필터를 우회해 회원 개인정보에 접근한 사실이 15일 공지를 통해 확인됐다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-09",
+     "date_text": "12.09",
+     "label": "외부 공격자가 WAF 보안 필터를 우회해 회원 개인정보에 접근(오전 1시께)"
+    },
+    {
+     "date_iso": "2026-12-15",
+     "date_text": "12.15",
+     "label": "아트박스가 개인정보 유출 사고 공지를 게시하고 관계기관에 신고"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름·아이디·휴대전화·이메일·암호화 비밀번호",
+   "leaked_items_text": "이름, 로그인 아이디, 휴대전화 번호, 이메일 주소, 암호화된 비밀번호(단방향 해시 방식) 등 5개 항목이다. (기사 기재)",
+   "notices": [],
+   "org_name": "아트박스",
+   "reported_date": "2026-12-15",
+   "response_text": "아트박스는 사고 인지 후 침해 경로를 차단하고 접속 인증 절차를 강화했으며, 개인정보보호위원회와 한국인터넷진흥원(KISA) 등 관계기관에 신고했다. 정확한 사고 경위와 추가 유출 및 피해 발생 여부를 조사하고 있으며, 실시간 보안 관제 및 탐지 시스템 도입 등으로 보안 체계를 강화하겠다고 밝혔다. 고객에게는 출처가 불분명한 링크 접속을 피하고 비밀번호를 변경하도록 안내했으며, 품 공식 홈페이지에서 개인별 유출 여부를 확인할 수 있다. (기사 기재)",
+   "scale_short": "회원 약 4만6000명",
+   "scale_text": "회원 약 4만6000명 (기사 기재)",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-15-x52b0c3ed",
+   "sources": [
+    {
+     "publisher": "www.yonhapnewstv.co.kr",
+     "title": "[단독] 아트박스에서도 '탈탈'…4만6천명 개인정보 털렸다",
+     "url": "http://www.yonhapnewstv.co.kr/news/MYH20261215123436fgm"
+    },
+    {
+     "publisher": "www.etnews.com",
+     "title": "아트박스 온라인몰 해킹…회원 4만6000명 개인정보 유출",
+     "url": "https://www.etnews.com/20261215000191"
+    },
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "아트박스 쇼핑몰 품(POOM), 4만 6천 명 개인정보 유출",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029034"
+    },
+    {
+     "publisher": "www.yonhapnewstv.co.kr",
+     "title": "[단독] 아트박스에서도 개인정보 '탈탈'…4만 6천명 정보 유출",
+     "url": "http://www.yonhapnewstv.co.kr/news/AKR20261215092318T0f"
+    }
+   ],
+   "target_text": "아트박스가 운영하는 온라인몰 '품(POOM)' 회원 (기사 기재)",
+   "title": "아트박스 온라인몰 '품(POOM)' 외부 해킹으로 회원 약 4만6000명 개인정보 유출",
+   "updated_at": "2026-12-15T07:33:04Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
    "confirmed_text": "한미약품, 한미사이언스, 온라인팜은 12월 10일 오전 3시경 외부 비인가자가 비정상적인 시스템 호출로 무단 접근해 개인정보가 포함된 문서가 외부로 유출된 사실을 11일 확인하고 14일 각각 사과문을 발표했다. (기사 기재)",
    "events": [
     {

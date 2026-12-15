@@ -1,0 +1,54 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "아트박스가 운영하는 온라인몰 '품(POOM)'에서 12월 9일 오전 1시께 외부 공격자가 웹 방화벽(WAF) 보안 필터를 우회해 회원 개인정보에 접근한 사실이 15일 공지를 통해 확인됐다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-09",
+   "date_text": "12.09",
+   "label": "외부 공격자가 WAF 보안 필터를 우회해 회원 개인정보에 접근(오전 1시께)"
+  },
+  {
+   "date_iso": "2026-12-15",
+   "date_text": "12.15",
+   "label": "아트박스가 개인정보 유출 사고 공지를 게시하고 관계기관에 신고"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름·아이디·휴대전화·이메일·암호화 비밀번호",
+ "leaked_items_text": "이름, 로그인 아이디, 휴대전화 번호, 이메일 주소, 암호화된 비밀번호(단방향 해시 방식) 등 5개 항목이다. (기사 기재)",
+ "notices": [],
+ "org_name": "아트박스",
+ "reported_date": "2026-12-15",
+ "response_text": "아트박스는 사고 인지 후 침해 경로를 차단하고 접속 인증 절차를 강화했으며, 개인정보보호위원회와 한국인터넷진흥원(KISA) 등 관계기관에 신고했다. 정확한 사고 경위와 추가 유출 및 피해 발생 여부를 조사하고 있으며, 실시간 보안 관제 및 탐지 시스템 도입 등으로 보안 체계를 강화하겠다고 밝혔다. 고객에게는 출처가 불분명한 링크 접속을 피하고 비밀번호를 변경하도록 안내했으며, 품 공식 홈페이지에서 개인별 유출 여부를 확인할 수 있다. (기사 기재)",
+ "scale_short": "회원 약 4만6000명",
+ "scale_text": "회원 약 4만6000명 (기사 기재)",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-15-x52b0c3ed",
+ "sources": [
+  {
+   "publisher": "www.yonhapnewstv.co.kr",
+   "title": "[단독] 아트박스에서도 '탈탈'…4만6천명 개인정보 털렸다",
+   "url": "http://www.yonhapnewstv.co.kr/news/MYH20261215123436fgm"
+  },
+  {
+   "publisher": "www.etnews.com",
+   "title": "아트박스 온라인몰 해킹…회원 4만6000명 개인정보 유출",
+   "url": "https://www.etnews.com/20261215000191"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "아트박스 쇼핑몰 품(POOM), 4만 6천 명 개인정보 유출",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029034"
+  },
+  {
+   "publisher": "www.yonhapnewstv.co.kr",
+   "title": "[단독] 아트박스에서도 개인정보 '탈탈'…4만 6천명 정보 유출",
+   "url": "http://www.yonhapnewstv.co.kr/news/AKR20261215092318T0f"
+  }
+ ],
+ "target_text": "아트박스가 운영하는 온라인몰 '품(POOM)' 회원 (기사 기재)",
+ "title": "아트박스 온라인몰 '품(POOM)' 외부 해킹으로 회원 약 4만6000명 개인정보 유출",
+ "updated_at": "2026-12-15T07:33:04Z"
+}
