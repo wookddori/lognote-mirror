@@ -618,14 +618,14 @@ body[data-page] .bar .tab[aria-selected="true"] { color: var(--fg); }
   .row-head .badges { display: inline-flex; flex: none; gap: 4px; margin-left: auto; }
   .row-head .badge-ing ~ .badge-none { display: none; }
   .inc-title { margin-top: 6px; font-size: 14px; line-height: 1.5; word-break: keep-all; text-wrap: pretty; }
-  .row-scale { order: 1; flex: 0 1 auto; flex-direction: row; align-items: center; gap: 4px; min-width: 0; max-width: 55%; padding: 6px 0 0; border-top: 0; text-align: left; }
-  .leak { order: 2; flex: 1 1 0; min-width: 0; flex-wrap: nowrap; align-items: center; gap: 4px; margin: 0; padding: 6px 0 0; overflow: hidden; }
+  /* 규모는 한 줄(길면 말줄임), 유출 항목 칩은 잘리지 않고 줄바꿈된다 */
+  .row-scale { order: 1; flex: 1 1 100%; flex-direction: row; align-items: center; gap: 4px; min-width: 0; padding: 6px 0 0; border-top: 0; text-align: left; }
+  .leak { order: 2; flex: 1 1 100%; min-width: 0; flex-wrap: wrap; align-items: center; gap: 4px; margin: 0; padding: 0; }
   .row-scale .k, .leak > .k, .row-scale .scale-tier { display: none; }
   .row-scale .v { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; }
-  .leak::before { content: "·"; flex: none; color: var(--sub); }
-  .chips-i { flex-wrap: nowrap; min-width: 0; overflow: hidden; }
-  .chip-i { flex: none; white-space: nowrap; }
-  .leak > .v { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .chips-i { flex-wrap: wrap; align-items: center; min-width: 0; max-width: 100%; }
+  .chip-i { flex: 0 1 auto; max-width: 100%; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .chips-i > .v, .leak > .v { min-width: 0; font-size: 12px; overflow-wrap: anywhere; word-break: keep-all; }
   .resp { padding: 0 14px 2px; }
   .row-scale:has(.scale-tier-xl) .v { color: var(--coral, var(--accent)); }
 
