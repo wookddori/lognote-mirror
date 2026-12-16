@@ -523,3 +523,20 @@ body[data-page] .bar .tab[aria-selected="true"] { color: var(--fg); }
   .bar .tab[aria-selected="true"] .count { color: inherit; opacity: .85; }
   .statefilter { order: 4; margin-left: auto; }
 }
+
+/* ── 2026-12-16: 긴 데이터 방어 규칙 ── */
+/* 브리핑 카드 규모: 항상 한 줄. 긴 문구는 말줄임(…)하고 전체는 title 속성(마우스 올리기)으로 본다. 라벨·강조 배지는 줄지 않고 수치만 줄어든다. */
+.brief-foot { flex-wrap: nowrap; }
+.brief-scale { display: flex; align-items: center; flex: 1 1 auto; min-width: 0; white-space: nowrap; }
+.brief-scale .k, .brief-scale .scale-tier { flex: none; }
+.brief-scale b { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* 상태 배지(조사 중·고지 수집 전 등)와 업종 배지는 어디서나 줄지 않고 한 줄 */
+.badge, .sp, .scale-tier, .rtype { flex-shrink: 0; white-space: nowrap; }
+/* 한글 단어 중간 끊김 방지(미기/재 → 미기재). 띄어쓰기 없는 긴 영문·URL은 넘칠 때만 아무 곳에서나 끊는다. */
+.brief-org, .brief-title, .org, .inc-title, .leak, .row-scale .v, .resp-text, .detail-org, .detail-title, .glance dd, .notice-card p {
+  word-break: keep-all; overflow-wrap: anywhere; }
+/* 기업명+배지 줄: 좁으면 자연스럽게 다음 줄로 */
+.row-head { flex-wrap: wrap; row-gap: 4px; }
+/* 가로 넘침 방어: 카드 안 Flex/Grid 자식은 내용보다 좁아질 수 있어야 한다(긴 영문명·출처 URL) */
+.row-main > *, .row-head > *, .leak > *, .brief-card > *, .brief-meta > *, .brief-foot > *, .chips-i > *, .detail, .detail > * { min-width: 0; }
+.sources a, .notice-card a, .resp a { overflow-wrap: anywhere; }
