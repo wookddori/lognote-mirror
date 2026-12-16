@@ -35,6 +35,28 @@
   if (document.body.getAttribute('data-page') !== 'list') return;
 
   var STATES = { notice: 'data-notice', ing: 'data-ing' };
+  // 모바일 필터 시트: 상태 칩은 데스크톱 드롭다운의 칩을 복제하고(건수·눌림 표시가 함께 갱신된다), 정렬 선택지는 여기서 만든다.
+  var sheetEl = document.getElementById('sheet');
+  var sheetState = document.getElementById('sheet-state');
+  var sheetSort = document.getElementById('sheet-sort');
+  var SORTS = [['', '최신순'], ['old', '오래된순'], ['scale', '규모 큰 순']];
+  var sortBtns = [];
+  if (sheetEl && sheetState && sheetSort) {
+    Array.prototype.forEach.call(document.querySelectorAll('#state-panel .chip'), function (c) {
+      var k = c.cloneNode(true);
+      k.classList.add('sheet-opt');
+      sheetState.appendChild(k);
+    });
+    SORTS.forEach(function (o) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'sheet-opt';
+      b.setAttribute('data-sort', o[0]);
+      b.textContent = o[1];
+      sheetSort.appendChild(b);
+      sortBtns.push(b);
+    });
+  }
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
   var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
   var rows = Array.prototype.slice.call(document.querySelectorAll('.row'));
@@ -59,7 +81,8 @@
 
   var PAGE_SIZES = [10, 20, 50, 100]; // 한 쪽에 보여 줄 개수 선택지(자바스크립트가 꺼져 있으면 전체가 보인다)
   var DEFAULT_SIZE = 20;
-  var state = { sector: 'all', s: '', q: '', page: 1, size: DEFAULT_SIZE };
+  var state = { sector: 'all', s: '', q: '', o: '', page: 1, size: DEFAULT_SIZE };
+  var mq = window.matchMedia ? window.matchMedia('(max-width: 699px)') : { matches: false };
   var pagerEl = document.getElementById('pager');
   var index = null; // slug -> 정규화된 검색 문자열
 
@@ -74,6 +97,8 @@
     var s = params.get('s');
     state.s = STATES[s] ? s : '';
     state.q = (params.get('q') || '').slice(0, 100);
+    var o = params.get('o');
+    state.o = o === 'old' || o === 'scale' ? o : '';
     var n = parseInt(params.get('n') || '', 10);
     state.size = PAGE_SIZES.indexOf(n) !== -1 ? n : DEFAULT_SIZE;
     var p = parseInt(params.get('p') || '', 10);
@@ -86,6 +111,7 @@
     var params = new URLSearchParams();
     if (state.s) params.set('s', state.s);
     if (state.q) params.set('q', state.q);
+    if (state.o) params.set('o', state.o);
     if (state.size !== DEFAULT_SIZE) params.set('n', String(state.size));
     if (state.page > 1) params.set('p', String(state.page));
     var qs = params.toString();
@@ -108,6 +134,81 @@
   }
   function matchSector(row, sector) {
     return sector === 'all' || row.getAttribute('data-sector') === sector;
+  }
+
+  // 날짜 머리글(모바일): 보이는 행 앞에 '12월 15일 (화)'를 넣는다. 행은 CSS order 로 같은 순서에 놓이므로 월별 구획과 상관없이 이어진다.
+  var DAYS = ['일', '월', '화', '수', '목', '금', '토'];
+  function dayLabel(iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+    if (!m) return '';
+    var y = +m[1], mo = +m[2], d = +m[3];
+    var w = DAYS[new Date(y, mo - 1, d).getDay()];
+    return (y === new Date().getFullYear() ? '' : y + '년 ') + mo + '월 ' + d + '일 (' + w + ')';
+  }
+  function paintDays(pageRows, withHeads) {
+    Array.prototype.forEach.call(listEl.querySelectorAll('.dayhead'), function (h) { h.parentNode.removeChild(h); });
+    var prev = '';
+    pageRows.forEach(function (row, i) {
+      row.style.order = String(10 + i * 2 + 1);
+      var dt = row.getAttribute('data-date');
+      if (!withHeads || dt === prev) return;
+      prev = dt;
+      var h = document.createElement('h3');   // textContent 만 쓴다(HTML 해석 없음)
+      h.className = 'dayhead';
+      h.textContent = dayLabel(dt);
+      h.style.order = String(10 + i * 2);
+      listEl.appendChild(h);
+    });
+  }
+  // 규모 캐러셀 '1 / N' 표시(가로 스냅 스크롤 위치를 따른다)
+  var briefGrid = briefEl ? briefEl.querySelector('.brief-grid') : null;
+  function briefIdx() {
+    var idx = document.getElementById('brief-idx');
+    if (!idx || !briefGrid) return;
+    var cards = briefGrid.children, n = cards.length;
+    if (!n) { idx.textContent = ''; return; }
+    var step = cards.length > 1 ? cards[1].offsetLeft - cards[0].offsetLeft : briefGrid.clientWidth;
+    var i = step > 0 ? Math.round(briefGrid.scrollLeft / step) : 0;
+    idx.textContent = Math.min(n, Math.max(0, i) + 1) + ' / ' + n;
+  }
+  if (briefGrid) {
+    var ticking = false;
+    briefGrid.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () { ticking = false; briefIdx(); });
+    }, { passive: true });
+  }
+  if (mq.addEventListener) mq.addEventListener('change', function () { render(); });
+
+  // 필터 시트(모바일): 열리면 포커스를 시트 안으로 옮기고 Esc·바깥 누름으로 닫는다. 닫으면 열었던 버튼으로 돌아간다.
+  var filterBtn = document.getElementById('filter-btn');
+  function setSheet(open) {
+    if (!sheetEl || !filterBtn) return;
+    sheetEl.hidden = !open;
+    filterBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    document.documentElement.classList.toggle('sheet-open', open);
+    if (open) { var f = sheetEl.querySelector('.sheet-opt[aria-pressed="true"]') || sheetEl.querySelector('button'); if (f) f.focus(); }
+    else filterBtn.focus();
+  }
+  if (sheetEl && filterBtn) {
+    filterBtn.hidden = false;
+    filterBtn.addEventListener('click', function () { setSheet(true); });
+    Array.prototype.forEach.call(sheetEl.querySelectorAll('[data-sheet-close]'), function (b) { b.addEventListener('click', function () { setSheet(false); }); });
+    sheetEl.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape') { setSheet(false); return; }
+      if (ev.key !== 'Tab') return;   // 포커스를 시트 안에 가둔다
+      var f = Array.prototype.filter.call(sheetEl.querySelectorAll('button'), function (b) { return !b.disabled && b.offsetParent !== null; });
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (ev.shiftKey && document.activeElement === first) { ev.preventDefault(); last.focus(); }
+      else if (!ev.shiftKey && document.activeElement === last) { ev.preventDefault(); first.focus(); }
+    });
+    sortBtns.forEach(function (b) {
+      b.addEventListener('click', function () { state.o = b.getAttribute('data-sort') || ''; state.page = 1; push(false); render(); });
+    });
+    var rst = document.getElementById('sheet-reset');
+    if (rst) rst.addEventListener('click', function () { state.s = ''; state.o = ''; state.page = 1; push(false); render(); });
   }
 
   function render() {
@@ -136,6 +237,16 @@
       row.hidden = true;
     });
 
+    // 모바일에서만 정렬을 적용한다(데스크톱은 월별 목록 순서 그대로). 같은 값이면 화면 순서(최신순)를 유지한다.
+    var sortKey = mq.matches ? state.o : '';
+    if (sortKey) {
+      var pos = rows.indexOf.bind(rows);
+      matchedRows = matchedRows.map(function (r) { return [r, pos(r)]; }).sort(function (a, b) {
+        if (sortKey === 'old') return b[1] - a[1];
+        var d = parseInt(b[0].getAttribute('data-tier'), 10) - parseInt(a[0].getAttribute('data-tier'), 10);
+        return d || a[1] - b[1];
+      }).map(function (x) { return x[0]; });
+    }
     // 쪽 나누기: 범위를 벗어난 쪽 번호는 마지막 쪽으로 맞춘다
     var matched = matchedRows.length;
     var pages = Math.max(1, Math.ceil(matched / state.size));
@@ -144,6 +255,7 @@
     var pageRows = matchedRows.slice(from, from + state.size);
     pageRows.forEach(function (row) { row.hidden = false; });
     var shown = pageRows.length;
+    paintDays(pageRows, mq.matches && sortKey !== 'scale');
 
     groups.forEach(function (g) {
       var n = g.querySelectorAll('.row:not([hidden])').length;
@@ -178,8 +290,18 @@
       stateLabel.textContent = cur ? (cur.getAttribute('data-label') || '') : '';
       if (stateBtn) stateBtn.classList.toggle('on', !!state.s);
     }
+    sortBtns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-sort') === state.o ? 'true' : 'false'); });
+    var active = (state.s ? 1 : 0) + (state.o ? 1 : 0);
+    var fn = document.getElementById('filter-n');
+    var fbtn = document.getElementById('filter-btn');
+    if (fn) { fn.hidden = !active; fn.textContent = active; }
+    if (fbtn) fbtn.classList.toggle('on', active > 0);
+    var sc = document.getElementById('sheet-count');
+    if (sc) sc.textContent = matched;
+    var idx = document.getElementById('brief-idx');
+    if (idx && briefEl && !briefEl.hidden) briefIdx();
     if (emptyEl) emptyEl.hidden = matched !== 0;
-    if (clearBtn) clearBtn.hidden = !(state.q || state.s);
+    if (clearBtn) clearBtn.hidden = !(state.q || state.s || state.o);
     if (countEl) countEl.textContent = matched;
     // 상단 '규모가 확인된 최근 사고'는 처음 화면(조건 없음)에서만 보인다
     if (briefEl) briefEl.hidden = !!(state.q || state.s || state.sector !== 'all' || state.page > 1);
@@ -299,6 +421,7 @@
       state.page = 1;
       push(false);
       render();
+      if (ch.classList.contains('sheet-opt')) return;   // 시트 안: 열어 둔 채 결과 건수만 갱신
       setPanel(false);
       if (stateBtn) stateBtn.focus();
     });
@@ -371,7 +494,7 @@
 
   if (clearBtn) {
     clearBtn.addEventListener('click', function () {
-      state.q = ''; state.s = ''; state.page = 1; input.value = '';
+      state.q = ''; state.s = ''; state.o = ''; state.page = 1; input.value = '';
       push(false); render(); input.focus();
     });
   }
