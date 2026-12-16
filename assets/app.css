@@ -1,4 +1,7 @@
-/* 시스템 폰트 스택만 사용한다. Pretendard 자체 호스팅은 사용자 승인 후 추가(docs/drafts/decisions-pretendard-gate.md). */
+/* 웹폰트: Pretendard(SIL OFL 1.1, assets/fonts/OFL-Pretendard.txt). KS X 1001 한글 서브셋을 같은 출처에서 서빙한다(외부 CDN 없음, D-FONT 2026-12-16 승인).
+   서브셋에 없는 글자(한자 등)는 아래 시스템 글꼴로 대체된다. */
+@font-face { font-family: "Pretendard"; font-weight: 400 500; font-style: normal; font-display: swap; src: url("fonts/Pretendard-Regular.subset.woff2") format("woff2"); }
+@font-face { font-family: "Pretendard"; font-weight: 600 900; font-style: normal; font-display: swap; src: url("fonts/Pretendard-Bold.subset.woff2") format("woff2"); }
 /* 회색 배경 위 흰 카드, 파란 포인트, 둥근 모서리. 관리자 화면과 같은 방향의 스타일이다. */
 :root {
   --bg: #faf9f6;
@@ -15,7 +18,7 @@
   --warn-bg: #fffbeb;
   --focus: #2272eb;
   --shadow: 0 1px 2px rgba(20, 20, 19, 0.04);
-  --font: system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", sans-serif;
+  --font: "Pretendard", system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", sans-serif;
   --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
 }
 /* 다크 모드: 기기 설정을 따르되, 머리글 버튼으로 고른 값(data-theme)이 있으면 그 값이 우선한다. */
@@ -68,6 +71,7 @@ body {
   background: var(--bg);
   color: var(--fg);
   font: 16px/1.65 var(--font);
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility;
 }
 [hidden] { display: none !important; }
 a { color: var(--accent); }
@@ -379,7 +383,7 @@ body:not([data-page="list"]) .site-header .wrap { max-width: 760px; padding: 0 1
 .row { background: transparent; border-radius: 0; box-shadow: none; border-top: 1px solid var(--line); }
 .row:first-child { border-top: 0; }
 .row[hidden] { display: none; }
-.row-main { display: grid; grid-template-columns: 88px minmax(0, 1fr) 150px; gap: 8px 20px; padding: 18px 20px 12px; align-items: start; }
+.row-main { display: grid; grid-template-columns: 116px minmax(0, 1fr) 150px; gap: 8px 20px; padding: 18px 20px 12px; align-items: start; }
 .row-date { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
 .row-date time { font-family: var(--mono); font-size: 13px; font-variant-numeric: tabular-nums; color: var(--sub); }
 .row-body { min-width: 0; }
@@ -397,11 +401,11 @@ body:not([data-page="list"]) .site-header .wrap { max-width: 760px; padding: 0 1
 .chip-i { font-size: 12px; padding: 1px 8px; border-radius: 4px; background: var(--surface); color: var(--fg); }
 .chip-more { color: var(--sub); }
 .v.dim, .dim { color: var(--sub); }
-.row-scale { display: flex; flex-direction: column; gap: 2px; text-align: right; min-width: 0; }
+.row-scale { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; text-align: right; min-width: 0; }
 .row-scale .v { font-size: 13px; font-weight: 700; line-height: 1.5; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
 .row-scale .v.dim { font-weight: 400; }
 
-.resp { padding: 0 20px 4px 128px; }
+.resp { padding: 0 20px 4px 156px; }
 .resp summary { display: inline-flex; align-items: center; gap: 4px; list-style: none; cursor: pointer; min-height: 36px; padding: 4px 0; font-size: 12px; font-weight: 700; color: var(--sub); }
 .resp summary::-webkit-details-marker { display: none; }
 .resp summary:hover { color: var(--fg); }
@@ -414,11 +418,11 @@ body:not([data-page="list"]) .site-header .wrap { max-width: 760px; padding: 0 1
 .resp-body .foot { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin: 10px 0 0; padding-top: 8px; border-top: 1px solid var(--line); font-size: 12px; color: var(--sub); }
 .more-link { margin-left: auto; font-weight: 700; color: var(--fg); }
 @media (max-width: 759px) {
-  .row-main { grid-template-columns: minmax(0, 1fr) auto; padding: 16px 16px 8px; gap: 8px 12px; }
-  .row-date { grid-column: 1; flex-direction: row; align-items: center; gap: 8px; }
-  .row-scale { grid-column: 2; grid-row: 1; text-align: right; }
-  .row-scale .k { display: none; }
-  .row-body { grid-column: 1 / -1; }
+  .row-main { grid-template-columns: minmax(0, 1fr); padding: 16px 16px 8px; gap: 8px; }
+  .row-date { flex-direction: row; flex-wrap: nowrap; align-items: center; gap: 8px; }
+  .row-date time { white-space: nowrap; }
+  .row-scale { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 4px 8px; text-align: left; padding-top: 8px; border-top: 1px dashed var(--line); }
+  .row-scale .v { overflow-wrap: anywhere; }
   .resp { padding: 0 16px 4px; }
 }
 
@@ -470,3 +474,52 @@ body[data-page] .badge-ing, body[data-page] .badge-stale { color: var(--warn); b
 body[data-page] .qtag:hover { color: #ffffff; background: var(--brand-bg); }
 body[data-page] .tab[aria-selected="true"], body[data-page] .chip[aria-pressed="true"] { color: var(--accent); }
 body[data-page] .bar .tab[aria-selected="true"] { color: var(--fg); }
+
+/* ── 2026-12-16: 업권 소프트 컬러 배지 · 확정 규모 강조 · 모바일 칩 필터 (Stitch 안1 데스크톱/모바일 시빅 네이비 & 코랄) ── */
+/* 업권 배지: 줄바꿈·찌그러짐 없이 한 줄(whitespace-nowrap, shrink-0). 업권별 색상(--sp)을 카드색·글자색과 섞어 라이트·다크 모두 대비를 지킨다. */
+.sp { display: inline-flex; align-items: center; flex: none; white-space: nowrap; word-break: keep-all;
+  font-size: 12px; font-weight: 700; line-height: 1.5; letter-spacing: -0.01em; padding: 1px 8px; border-radius: 6px;
+  color: var(--sub); background: var(--surface); }
+@supports (color: color-mix(in srgb, red 50%, blue)) {
+  .sp[class*="sp-"] { color: color-mix(in srgb, var(--sp) 60%, var(--fg)); background: color-mix(in srgb, var(--sp) 14%, var(--card)); }
+}
+.sp-finance { --sp: #3b82f6; }
+.sp-public { --sp: #6366f1; }
+.sp-medical { --sp: #0d9488; }
+.sp-education { --sp: #8b5cf6; }
+.sp-it { --sp: #0284c7; }
+.sp-service { --sp: #f97316; }
+.sp-leisure { --sp: #ec4899; }
+.sp-industry { --sp: #65a30d; }
+
+/* 확정 규모 강조: 100만 이상 코랄, 10만 이상 블루. 규모가 미공개·추정·주장이면 붙지 않는다(build.py _scale_tier). */
+.scale-tier { display: inline-flex; align-items: center; gap: 4px; flex: none; white-space: nowrap; font-size: 11px; font-weight: 800;
+  line-height: 1.6; padding: 0 8px; border-radius: 999px; }
+.scale-tier::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.scale-tier-xl { color: var(--coral, var(--accent)); background: var(--coral-bg, var(--accent-bg)); }
+.scale-tier-lg { color: var(--accent); background: var(--accent-bg); }
+.row:has(.scale-tier-xl) { box-shadow: inset 3px 0 0 var(--coral, var(--accent)); }
+.row:has(.scale-tier-lg) { box-shadow: inset 3px 0 0 var(--accent); }
+.row-scale:has(.scale-tier-xl) .v { color: var(--coral, var(--accent)); font-weight: 800; }
+.brief-foot b + .scale-tier { margin-left: 6px; vertical-align: 1px; }
+.brief-card:has(.scale-tier-xl) { border-top: 3px solid var(--coral, var(--accent)); }
+
+/* 그 외 업권 묶음은 .bar 안에 있다: 넓은 화면에서는 탭 줄 아래 둘째 줄 */
+.bar { flex-wrap: wrap; row-gap: 0; }
+.bar .tabs { flex: 1 1 0; }
+.bar > .moretabs { order: 3; flex-basis: 100%; margin: 0; }
+
+/* 모바일(700px 미만): 더보기 없이 모든 업권을 줄바꿈되는 칩 목록으로(잘림 없음) */
+@media (max-width: 699px) {
+  .bar { gap: 8px; }
+  .bar .tabs { flex: 1 1 100%; overflow: visible; border-bottom: 0; padding: 0; }
+  .tabs .tabrow, .bar > .moretabs { flex-wrap: wrap; gap: 6px; }
+  .morebtn { display: none; }
+  .bar > .moretabs[hidden] { display: flex !important; }
+  .bar > .moretabs { order: 0; border-bottom: 0; }
+  .bar .tab { flex: none; padding: 4px 14px; white-space: nowrap; font-size: 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); }
+  .bar .tab:hover { background: var(--surface); }
+  body[data-page] .bar .tab[aria-selected="true"] { color: var(--brand-fg, #fff); background: var(--brand-bg, var(--accent)); border-color: var(--brand-bg, var(--accent)); }
+  .bar .tab[aria-selected="true"] .count { color: inherit; opacity: .85; }
+  .statefilter { order: 4; margin-left: auto; }
+}

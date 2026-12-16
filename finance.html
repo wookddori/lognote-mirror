@@ -7,8 +7,8 @@
 <title>금융 - 유출노트</title>
 <meta name="description" content="국내 보안사고(개인정보 유출·해킹 등)와 기업의 고객 고지를 한곳에서 확인하세요.">
 
-<link rel="stylesheet" href="/assets/app.css?v=7f31b28eda">
-<script src="/assets/app.js?v=7f31b28eda" defer></script>
+<link rel="stylesheet" href="/assets/app.css?v=5afa29d00a">
+<script src="/assets/app.js?v=5afa29d00a" defer></script>
 </head>
 <body data-page="list" data-sector="finance">
 <a class="skip" href="#main">본문 바로가기</a>
@@ -79,6 +79,11 @@
     </div>
     <button type="button" class="morebtn" id="more-btn" aria-expanded="false" aria-controls="more-panel"><span class="more-label">더보기</span> <span class="more-arrow" aria-hidden="true">▾</span></button>
   </div>
+  <div class="moretabs" id="more-panel" role="tablist" aria-label="그 외 업권" hidden><a class="tab tab-more" role="tab" id="tab-it" href="/it" data-sector="it" aria-selected="false" tabindex="-1">IT·통신 <span class="count" data-count-for="it">55</span></a>
+<a class="tab tab-more" role="tab" id="tab-leisure" href="/leisure" data-sector="leisure" aria-selected="false" tabindex="-1">엔터·레저·여행 <span class="count" data-count-for="leisure">47</span></a>
+<a class="tab tab-more" role="tab" id="tab-industry" href="/industry" data-sector="industry" aria-selected="false" tabindex="-1">제조·건설·에너지 <span class="count" data-count-for="industry">35</span></a>
+<a class="tab tab-more" role="tab" id="tab-medical" href="/medical" data-sector="medical" aria-selected="false" tabindex="-1">의료 <span class="count" data-count-for="medical">25</span></a>
+</div>
   <div class="statefilter">
     <button type="button" class="statebtn" id="state-btn" aria-haspopup="true" aria-expanded="false" aria-controls="state-panel">상태 · <b id="state-label">모든 상태</b> <span aria-hidden="true">▾</span></button>
     <div class="chips statepanel" id="state-panel" role="group" aria-label="상태 필터" hidden>
@@ -88,11 +93,6 @@
 
     </div>
   </div>
-</div>
-<div class="moretabs" id="more-panel" role="tablist" aria-label="그 외 업권" hidden><a class="tab tab-more" role="tab" id="tab-it" href="/it" data-sector="it" aria-selected="false" tabindex="-1">IT·통신 <span class="count" data-count-for="it">55</span></a>
-<a class="tab tab-more" role="tab" id="tab-leisure" href="/leisure" data-sector="leisure" aria-selected="false" tabindex="-1">엔터·레저·여행 <span class="count" data-count-for="leisure">47</span></a>
-<a class="tab tab-more" role="tab" id="tab-industry" href="/industry" data-sector="industry" aria-selected="false" tabindex="-1">제조·건설·에너지 <span class="count" data-count-for="industry">35</span></a>
-<a class="tab tab-more" role="tab" id="tab-medical" href="/medical" data-sector="medical" aria-selected="false" tabindex="-1">의료 <span class="count" data-count-for="medical">25</span></a>
 </div>
 
 <noscript><p class="note">검색과 필터는 자바스크립트가 켜져 있어야 동작합니다. 업권 탭은 링크로 이동할 수 있습니다.</p></noscript>
@@ -434,7 +434,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">아이디</span><span class="chip-i">암호화 비밀번호</span><span class="chip-i">이름</span><span class="chip-i">연락처</span><span class="chip-i">주소 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">고객 57만명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">고객 57만명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-12-12-x3ae51d04">
         <summary>대응 경과</summary>
@@ -554,7 +554,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">아이디</span><span class="chip-i">이름</span><span class="chip-i">CI</span><span class="chip-i">차대번호</span><span class="chip-i">차량번호</span><span class="chip-i chip-more">외 1개</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">기아샵 고객 약 90만명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">기아샵 고객 약 90만명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-12-11-xb37f4ad4">
         <summary>대응 경과</summary>
@@ -754,7 +754,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">연락처</span><span class="chip-i">환불계좌</span><span class="chip-i">배송지</span><span class="chip-i">공동현관 비밀번호 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">개인회원 약 714만명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">개인회원 약 714만명</span><span class="scale-tier scale-tier-xl">100만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-12-10-x970b9a06">
         <summary>대응 경과</summary>
@@ -1054,7 +1054,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">주소</span><span class="chip-i">연락처</span><span class="chip-i">계좌번호</span><span class="chip-i">일부 주민번호</span><span class="chip-i chip-more">외 1개</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 606만명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 606만명</span><span class="scale-tier scale-tier-xl">100만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-12-08-xf6e32c28">
         <summary>대응 경과</summary>
@@ -1134,7 +1134,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">가맹점주 성명</span><span class="chip-i">연락처</span><span class="chip-i">주소</span><span class="chip-i">이메일</span><span class="chip-i">암호화 계좌번호</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">가맹점주 80만명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">가맹점주 80만명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-12-08-x3b359815">
         <summary>대응 경과</summary>
@@ -1154,7 +1154,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">내부 자료(구체 항목 미기재)</span><span class="chip-i">의료정보 암호화</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">5개 병의원 암호화 파일 627만여개 복구</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">5개 병의원 암호화 파일 627만여개 복구</span><span class="scale-tier scale-tier-xl">100만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-12-08-x08dd8600">
         <summary>대응 경과</summary>
@@ -1234,7 +1234,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">아이디</span><span class="chip-i">암호화 비밀번호</span><span class="chip-i">이름</span><span class="chip-i">생년월일</span><span class="chip-i">휴대전화번호 등 7개 항목</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">고객 15만3376명(메가경제 보도)</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">고객 15만3376명(메가경제 보도)</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-12-07-xae97b948">
         <summary>대응 경과</summary>
@@ -1394,7 +1394,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">아이디</span><span class="chip-i">암호화 비밀번호</span><span class="chip-i">이름</span><span class="chip-i">생년월일</span><span class="chip-i">연락처 등 7종</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">15만3,376명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">15만3,376명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-12-07-x2093b03e">
         <summary>대응 경과</summary>
@@ -2660,7 +2660,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">회원 개인정보</span><span class="v dim">(세부 항목 기사 미기재)</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">회원 약 75만명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">회원 약 75만명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-11-28-x1322f671">
         <summary>대응 경과</summary>
@@ -2700,7 +2700,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">주민번호(암호화)</span><span class="chip-i">연락처</span><span class="chip-i">주소</span><span class="chip-i">소속 등 16종</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">회원정보 약 21만 건</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">회원정보 약 21만 건</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-11-27-xb2340f19">
         <summary>대응 경과</summary>
@@ -3600,7 +3600,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">주민등록번호 포함</span><span class="v dim">(약 2.5만 건)</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 18만 건</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 18만 건</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-11-18-jeonju-univ">
         <summary>대응 경과</summary>
@@ -4060,7 +4060,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">연락처</span><span class="chip-i">계좌번호</span><span class="chip-i">사업장 정보 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">36만여 건</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">36만여 건</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-11-14-noranumbrella">
         <summary>대응 경과</summary>
@@ -4280,7 +4280,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">주민번호 약 8만 건 포함</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 15만 명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 15만 명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-11-12-samyang-group">
         <summary>대응 경과</summary>
@@ -5431,7 +5431,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">아이디</span><span class="chip-i">비밀번호</span><span class="chip-i">이름 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">18만 8,481명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">18만 8,481명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-10-29-younghun-medical-foundation">
         <summary>대응 경과</summary>
@@ -5512,7 +5512,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">생년월일</span><span class="chip-i">연락처</span><span class="chip-i">CI</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 65만명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 65만명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-10-29-daekyo">
         <summary>대응 경과</summary>
@@ -5733,7 +5733,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">개인정보 820만건</span><span class="chip-i">기업 내부자료</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">820만건, 약 90곳</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">820만건, 약 90곳</span><span class="scale-tier scale-tier-xl">100만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-10-26-ai-hacking-gang-arrest">
         <summary>대응 경과</summary>
@@ -5753,7 +5753,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">주민번호</span><span class="chip-i">전화</span><span class="chip-i">주소 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">820만 건·업체 90여 곳</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">820만 건·업체 90여 곳</span><span class="scale-tier scale-tier-xl">100만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-10-26-ai-hacking-gang">
         <summary>대응 경과</summary>
@@ -5916,7 +5916,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">계정</span><span class="chip-i">비밀번호</span><span class="chip-i">이름 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">11만 2,890개 계정</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">11만 2,890개 계정</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-10-22-school-google-accounts">
         <summary>대응 경과</summary>
@@ -5956,7 +5956,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이메일 주소</span><span class="chip-i">성명</span><span class="chip-i">전화번호</span><span class="v dim">(등록 정보)</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">등록 약 22만7천 건</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">등록 약 22만7천 건</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-10-19-kf-mail-server">
         <summary>대응 경과</summary>
@@ -6036,7 +6036,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">계정</span><span class="chip-i">비밀번호</span><span class="chip-i">이름 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">계정 약 11만1천개</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">계정 약 11만1천개</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-10-20-school-google-accounts">
         <summary>대응 경과</summary>
@@ -6156,7 +6156,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">아이디</span><span class="chip-i">비밀번호</span><span class="chip-i">이름</span><span class="chip-i">연락처 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 276만 건</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 276만 건</span><span class="scale-tier scale-tier-xl">100만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-10-19-hollys-membership">
         <summary>대응 경과</summary>
@@ -6237,7 +6237,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">계정</span><span class="chip-i">비밀번호</span><span class="chip-i">이름 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">계정 11만 1천여 개</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">계정 11만 1천여 개</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-10-16-school-google-accounts">
         <summary>대응 경과</summary>
@@ -6477,7 +6477,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">연락처</span><span class="chip-i">생년월일 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 237만건</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 237만건</span><span class="scale-tier scale-tier-xl">100만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-10-13-malgeunsoft">
         <summary>대응 경과</summary>
@@ -6777,7 +6777,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">아이디</span><span class="chip-i">비밀번호 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">10만여명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">10만여명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-10-06-acrc-integrity-learning">
         <summary>대응 경과</summary>
@@ -6978,7 +6978,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">고객 정보</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">25만건</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">25만건</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-10-14-charm-zone">
         <summary>대응 경과</summary>
@@ -7465,7 +7465,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이메일 주소</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">34.7만명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">34.7만명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-09-11-treasure-brevo">
         <summary>대응 경과</summary>
@@ -7565,7 +7565,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">연락처</span><span class="chip-i">상담</span><span class="chip-i">시술</span><span class="chip-i">결제정보</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 22만 명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 22만 명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-09-07-gangnamunni">
         <summary>대응 경과</summary>
@@ -7585,7 +7585,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">내부식별정보</span><span class="chip-i">구매 정보</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">42만 건</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">42만 건</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-09-06-weverse-purchase-api">
         <summary>대응 경과</summary>
@@ -7606,7 +7606,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">연락처</span><span class="chip-i">상담</span><span class="chip-i">결제</span><span class="chip-i">시술 정보 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">219,665명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">219,665명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-09-04-gangnamunni-consult-api">
         <summary>대응 경과</summary>
@@ -7732,7 +7732,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">연락처</span><span class="chip-i">배송정보</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 16만건</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 16만건</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-08-31-29cm">
         <summary>대응 경과</summary>
@@ -7772,7 +7772,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">성명</span><span class="chip-i">주민번호 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 117만건</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 117만건</span><span class="scale-tier scale-tier-xl">100만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-08-27-national-center-for-child-rights">
         <summary>대응 경과</summary>
@@ -7872,7 +7872,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">회원 정보</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">26만건</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">26만건</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-08-21-jeongsang-academy">
         <summary>대응 경과</summary>
@@ -7912,7 +7912,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">고객 정보</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">20만명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">20만명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-08-17-bitsofgold">
         <summary>대응 경과</summary>
@@ -7932,7 +7932,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">소속</span><span class="chip-i">연락처</span><span class="chip-i">암호화 비번</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 18만 건</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 18만 건</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-08-16-sogang-university">
         <summary>대응 경과</summary>
@@ -8112,7 +8112,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">의료</span><span class="chip-i">금융정보</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">376만명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">376만명</span><span class="scale-tier scale-tier-xl">100만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-08-21-carecloud">
         <summary>대응 경과</summary>
@@ -8258,7 +8258,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">회원 개인정보</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 29만~30만명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 29만~30만명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-07-26-chaevi">
         <summary>대응 경과</summary>
@@ -8318,7 +8318,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">아이디</span><span class="chip-i">연락처</span><span class="chip-i">생년월일 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">462만명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">462만명</span><span class="scale-tier scale-tier-xl">100만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-07-21-seoul-ttareungyi">
         <summary>대응 경과</summary>
@@ -8438,7 +8438,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">고객 정보</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">67만건(게시글)</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">67만건(게시글)</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-07-15-hyundai-hmall">
         <summary>대응 경과</summary>
@@ -8664,7 +8664,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">연락처</span><span class="chip-i">생년월일</span><span class="chip-i">일부 주민번호 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 221만명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 221만명</span><span class="scale-tier scale-tier-xl">100만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-06-29-golfzon">
         <summary>대응 경과</summary>
@@ -8704,7 +8704,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">연락처</span><span class="chip-i">이메일 등 8개</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 11만3천명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 11만3천명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-06-28-korea-food-industry-association">
         <summary>대응 경과</summary>
@@ -8884,7 +8884,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">ID</span><span class="chip-i">이름</span><span class="chip-i">연락처</span><span class="chip-i">CI 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">계정 약 3954만 개</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">계정 약 3954만 개</span><span class="scale-tier scale-tier-xl">100만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-06-03-tving">
         <summary>대응 경과</summary>
@@ -9056,7 +9056,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">연락처</span><span class="chip-i">주소</span><span class="chip-i">계정 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 10만 명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 10만 명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-04-27-lee-and-lee-cc">
         <summary>대응 경과</summary>
@@ -9076,7 +9076,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">연락처</span><span class="chip-i">혼인이력</span><span class="chip-i">재산 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">42만7,464명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">42만7,464명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-04-27-duo">
         <summary>대응 경과</summary>
@@ -9534,7 +9534,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">연락처</span><span class="chip-i">생년월일</span><span class="chip-i">주소 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 462만 명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 462만 명</span><span class="scale-tier scale-tier-xl">100만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-01-30-seoul-facilities-ttareungyi">
         <summary>대응 경과</summary>
@@ -9594,7 +9594,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">이메일</span><span class="chip-i">전화번호</span><span class="chip-i">계좌번호 등 44개 항목</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 12만명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 12만명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-01-29-korea-research-foundation-jams">
         <summary>대응 경과</summary>
@@ -9714,7 +9714,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">휴대전화번호</span><span class="chip-i">IMSI</span><span class="chip-i">유심 인증키 등 25종</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">2,324만 4,649명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">2,324만 4,649명</span><span class="scale-tier scale-tier-xl">100만 이상</span></div>
       </div>
       <details class="resp" data-slug="2026-01-19-sk-telecom-usim">
         <summary>대응 경과</summary>
@@ -9880,7 +9880,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">대표자 휴대전화번호</span><span class="chip-i">성명</span><span class="chip-i">생년 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">19만2,088건</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">19만2,088건</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2025-12-23-shinhan-card">
         <summary>대응 경과</summary>
@@ -9900,7 +9900,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="v dim">확인되지 않음</span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 48만건</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 48만건</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2025-12-14-rural-development-administration">
         <summary>대응 경과</summary>
@@ -10006,7 +10006,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">주민번호</span><span class="chip-i">계좌</span><span class="chip-i">범죄</span><span class="chip-i">건강정보</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">소송자료 18만5천 건</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">소송자료 18만5천 건</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2025-11-21-law-firm-logos">
         <summary>대응 경과</summary>
@@ -10026,7 +10026,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">주소</span><span class="chip-i">전화번호 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 3,750만 명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 3,750만 명</span><span class="scale-tier scale-tier-xl">100만 이상</span></div>
       </div>
       <details class="resp" data-slug="2025-11-20-coupang-former-employee">
         <summary>대응 경과</summary>
@@ -10398,7 +10398,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">항목은 기사에 없음</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">297만 명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">297만 명</span><span class="scale-tier scale-tier-xl">100만 이상</span></div>
       </div>
       <details class="resp" data-slug="2025-09-01-lotte-card">
         <summary>대응 경과</summary>
@@ -10636,7 +10636,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">상호</span><span class="chip-i">이메일</span><span class="chip-i">이름</span><span class="chip-i">생년월일</span><span class="chip-i">전화번호</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 73만명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 73만명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2025-06-17-naver-smartstore">
         <summary>대응 경과</summary>
@@ -10888,7 +10888,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이용자 정보</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">160만명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">160만명</span><span class="scale-tier scale-tier-xl">100만 이상</span></div>
       </div>
       <details class="resp" data-slug="2025-04-11-classu-ktalpha">
         <summary>대응 경과</summary>
@@ -10914,7 +10914,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">생년월일</span><span class="chip-i">성별</span><span class="chip-i">휴대전화</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 306만 명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 306만 명</span><span class="scale-tier scale-tier-xl">100만 이상</span></div>
       </div>
       <details class="resp" data-slug="2025-03-14-modetour">
         <summary>대응 경과</summary>
@@ -10954,7 +10954,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">성별</span><span class="chip-i">생년월일</span><span class="chip-i">연락처</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 34만 2천 명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 34만 2천 명</span><span class="scale-tier scale-tier-lg">10만 이상</span></div>
       </div>
       <details class="resp" data-slug="2025-03-06-blackyak">
         <summary>대응 경과</summary>
@@ -11000,7 +11000,7 @@
           </a>
           <p class="leak"><span class="k">유출 항목</span><span class="chips-i"><span class="chip-i">이름</span><span class="chip-i">연락처</span><span class="chip-i">주소 등</span></span></p>
         </div>
-        <div class="row-scale"><span class="k">규모</span><span class="v">약 166만명</span></div>
+        <div class="row-scale"><span class="k">규모</span><span class="v">약 166만명</span><span class="scale-tier scale-tier-xl">100만 이상</span></div>
       </div>
       <details class="resp" data-slug="2025-02-27-gs-retail">
         <summary>대응 경과</summary>
