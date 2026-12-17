@@ -1,0 +1,64 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "SC제일은행은 12월 17일 홈페이지 공시를 통해 13일 인터넷뱅킹 부가서비스에서 비정상적인 조회 시도가 발생해 고객 236명의 개인신용정보가 유출됐다고 밝혔다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-13",
+   "date_text": "12.13",
+   "label": "인터넷뱅킹 부가서비스에서 비정상적인 조회 시도 발생"
+  },
+  {
+   "date_iso": "2026-12-14",
+   "date_text": "12.14",
+   "label": "사고 인지, 해당 서비스 중단 및 의심 IP 차단"
+  },
+  {
+   "date_iso": "2026-12-17",
+   "date_text": "12.17",
+   "label": "홈페이지 공시를 통해 고객 236명 정보 유출 공지"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "인터넷뱅킹 이용자 번호, 입출금 계좌번호",
+ "leaked_items_text": "유출된 정보는 인터넷뱅킹 이용자 번호와 입출금 계좌번호다. (기사 기재)",
+ "notices": [],
+ "org_name": "SC제일은행",
+ "reported_date": "2026-12-17",
+ "response_text": "은행은 14일 유출 사실을 인지한 직후 해당 서비스를 중단하고 의심 IP를 차단했다. 유출 고객에게 개별 통지를 마쳤으며, 조사에서 추가 확인되는 사항이 있으면 개별 통지할 예정이라고 밝혔다. 현재까지 유출 정보가 악용되거나 금융거래에 사용된 정황은 확인되지 않았다고 설명했다. (기사 기재)",
+ "scale_short": "고객 236명",
+ "scale_text": "고객 236명의 개인신용정보가 유출됐다. (기사 기재)",
+ "sector": "finance",
+ "sector_tags": [],
+ "slug": "2026-12-17-xc4f45638",
+ "sources": [
+  {
+   "publisher": "www.econovill.com",
+   "title": "SC제일은행 인터넷뱅킹 부가서비스 해킹…고객 236명 정보유출",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=761289"
+  },
+  {
+   "publisher": "www.mdtoday.co.kr",
+   "title": "SC제일은행 뚫렸다… 고객 236명 계좌번호 유출",
+   "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632353"
+  },
+  {
+   "publisher": "hbnpress.com",
+   "title": "SC제일은행, 외부 사이버공격에 고객 236명 개인정보 유출",
+   "url": "https://hbnpress.com/news/view/1065596446511954"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "SC제일은행, 해킹 피해로 고객 236명 개인정보 유출 …\"2차 피해 주의 당...",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029259"
+  },
+  {
+   "publisher": "www.news1.kr",
+   "title": "SC제일은행도 해킹 피해…고객 개인정보 유출",
+   "url": "https://www.news1.kr/photos/8269273"
+  }
+ ],
+ "target_text": "SC제일은행 인터넷뱅킹 부가서비스 이용 고객 (기사 기재)",
+ "title": "SC제일은행 인터넷뱅킹 부가서비스 비정상 조회로 고객 236명 정보 유출",
+ "updated_at": "2026-12-17T14:18:26Z"
+}

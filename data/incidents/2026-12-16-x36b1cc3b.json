@@ -1,0 +1,34 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "광안이앤씨는 12월 8일 홈페이지와 업무 시스템에 대한 외부 불법 접근 등 침해 정황을 확인했다. 침해 경로와 실제 개인정보 유출 여부, 구체적인 피해 범위는 조사 중이다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-08",
+   "date_text": "12.8",
+   "label": "홈페이지·업무 시스템 외부 불법 접근 등 침해 정황 확인"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "성명·주민번호·계좌번호·연락처·이메일 등",
+ "leaked_items_text": "공지문에 명시된 유출 가능성 항목은 성명, 주민등록번호, 계좌번호, 연락처, 이메일 등이다. (기사 기재)",
+ "notices": [],
+ "org_name": "광안이앤씨",
+ "reported_date": "2026-12-16",
+ "response_text": "광안이앤씨는 외부 침입 경로를 차단하고 관련 계정에 보안 조치를 시행했다. 관계 기관에 신고했고 전문기관과 함께 원인을 조사 중이며 시스템 보안 점검을 진행하고 있다. 동일 비밀번호를 쓰는 외부 서비스의 비밀번호 변경과 사칭 전화·문자·이메일 주의를 안내했다. (기사 기재)",
+ "scale_short": "대상자 범위·인원 미기재",
+ "scale_text": "구체적인 유출 대상자 범위와 인원은 공지문에 기재되지 않았다. (기사 기재)",
+ "sector": "industry",
+ "sector_tags": [],
+ "slug": "2026-12-16-x36b1cc3b",
+ "sources": [
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "광안이앤씨, 업무 시스템 공격 당해…주민번호·계좌 유출 가능성",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029087"
+  }
+ ],
+ "target_text": "광안이앤씨의 홈페이지와 업무 시스템이 대상이다. (기사 기재)",
+ "title": "광안이앤씨 홈페이지·업무 시스템 외부 침해 정황 확인",
+ "updated_at": "2026-12-17T14:18:24Z"
+}

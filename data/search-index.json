@@ -2,6 +2,105 @@
  "items": [
   {
    "keywords": [
+    "SC제일은행"
+   ],
+   "org_name": "SC제일은행",
+   "sector": "finance",
+   "slug": "2026-12-17-xc4f45638",
+   "title": "SC제일은행 인터넷뱅킹 부가서비스 비정상 조회로 고객 236명 정보 유출"
+  },
+  {
+   "keywords": [
+    "매스프레소(콴다)"
+   ],
+   "org_name": "매스프레소(콴다)",
+   "sector": "education",
+   "slug": "2026-12-17-xb2d73e1a",
+   "title": "매스프레소 콴다 회원 9490명 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "에스엠인포메이션"
+   ],
+   "org_name": "에스엠인포메이션",
+   "sector": "it",
+   "slug": "2026-12-17-x650ce552",
+   "title": "에스엠인포메이션 SaaS형 그룹웨어 해외 IP 침해사고"
+  },
+  {
+   "keywords": [
+    "메이크샵"
+   ],
+   "org_name": "메이크샵",
+   "sector": "service",
+   "slug": "2026-12-17-x4dea4023",
+   "title": "메이크샵 시스템 침해사고, 고객사 정보 일부 유출"
+  },
+  {
+   "keywords": [
+    "겟스마트(GetSmart)"
+   ],
+   "org_name": "겟스마트(GetSmart)",
+   "sector": "it",
+   "slug": "2026-12-17-x3326e837",
+   "title": "기업 교육 플랫폼 겟스마트, 외부 클라우드 관리 서비스 접근 키 유출 경유 해킹으로 회원·인사정보 유출"
+  },
+  {
+   "keywords": [
+    "바이버(VIVER)"
+   ],
+   "org_name": "바이버(VIVER)",
+   "sector": "service",
+   "slug": "2026-12-16-xabb43289",
+   "title": "명품 시계 거래 플랫폼 바이버 외부 해킹으로 고객 615명 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "네슬레코리아"
+   ],
+   "org_name": "네슬레코리아",
+   "sector": "industry",
+   "slug": "2026-12-16-xaa39eae4",
+   "title": "네슬레코리아 외부 비인가 접근에 따른 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "광안이앤씨"
+   ],
+   "org_name": "광안이앤씨",
+   "sector": "industry",
+   "slug": "2026-12-16-x36b1cc3b",
+   "title": "광안이앤씨 홈페이지·업무 시스템 외부 침해 정황 확인"
+  },
+  {
+   "keywords": [
+    "스마일게이트"
+   ],
+   "org_name": "스마일게이트",
+   "sector": "service",
+   "slug": "2026-12-16-x0342c653",
+   "title": "스마일게이트 외부인 비인가 접근으로 이용자 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "본아이에프"
+   ],
+   "org_name": "본아이에프",
+   "sector": "service",
+   "slug": "2026-12-16-x02cc87ba",
+   "title": "본아이에프 랜섬웨어 공격 및 개인정보 유출 가능성 공지"
+  },
+  {
+   "keywords": [
+    "인천국제공항보안"
+   ],
+   "org_name": "인천국제공항보안",
+   "sector": "public",
+   "slug": "2026-12-15-xd8ce9e85",
+   "title": "인천국제공항보안 ERP 서버 랜섬웨어 감염, 임직원 개인정보 유출 가능성"
+  },
+  {
+   "keywords": [
     "힐리언스",
     "선마을"
    ],

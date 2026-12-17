@@ -1,0 +1,34 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "에스엠인포메이션은 해외 IP에서 임직원 1인의 계정으로 SaaS형 그룹웨어에 로그인하는 형태의 침해사고가 발생했고, 임직원 개인 계정이 유출된 사실을 확인했다고 밝혔다 (기사 기재).",
+ "events": [
+  {
+   "date_iso": "2026-12-17",
+   "date_text": "12.17",
+   "label": "에스엠인포메이션, 침해사고 조사 결과 및 조치 내용 공지"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "임직원 1인의 메일함·게시판 개인 자료, 메일 주소·성명",
+ "leaked_items_text": "현재까지 확인된 침해 내용은 해당 개인의 메일함 및 게시판 내 개인 자료이며, 메일에 포함된 메일 주소·성명 등의 정보가 포함될 수 있다고 안내했다 (기사 기재).",
+ "notices": [],
+ "org_name": "에스엠인포메이션",
+ "reported_date": "2026-12-17",
+ "response_text": "사고 인지 후 해외 접근 차단, 2차 인증 적용, 패스워드 초기화 등 긴급 보안 조치를 시행했다. 메일 수발신 내역 중 민감 정보 관련 대상자에게 안내를 진행하고 있으며, 보안 모니터링 강화와 원인 분석 및 재발 방지 대책 수립을 진행 중이다 (기사 기재).",
+ "scale_short": "임직원 계정 1개, 수발신 대상자 규모 미기재",
+ "scale_text": "계정 1개가 침해됐다. 메일 수발신 대상자 규모는 공지문에 기재되지 않았다 (기사 기재).",
+ "sector": "it",
+ "sector_tags": [],
+ "slug": "2026-12-17-x650ce552",
+ "sources": [
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "에스엠인포메이션, 해외 IP 그룹웨어 침해로 임직원 계정 유출",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029223"
+  }
+ ],
+ "target_text": "SaaS형 그룹웨어 내 임직원 1인의 계정이 침해 대상이다 (기사 기재).",
+ "title": "에스엠인포메이션 SaaS형 그룹웨어 해외 IP 침해사고",
+ "updated_at": "2026-12-17T14:18:39Z"
+}

@@ -1,0 +1,39 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "스마일게이트는 12월 13일 외부인이 내부 시스템에 접근해 일부 이용자의 개인정보를 조회한 사실을 확인했다고 16일 밝혔다 (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-13",
+   "date_text": "12.13",
+   "label": "외부인의 내부 시스템 접근 및 일부 이용자 개인정보 조회 확인"
+  },
+  {
+   "date_iso": "2026-12-16",
+   "date_text": "12.16",
+   "label": "스마일게이트 유출 사실 공개"
+  }
+ ],
+ "investigating": false,
+ "leaked_items_short": "이메일, 회원번호",
+ "leaked_items_text": "유출된 개인정보는 이메일과 회원번호로 확인됐다 (기사 기재)",
+ "notices": [],
+ "org_name": "스마일게이트",
+ "reported_date": "2026-12-16",
+ "response_text": "스마일게이트는 유출 사실을 인지한 직후 공격에 사용된 IP를 차단하고 시스템에 대한 외부 접근을 차단했다 (기사 기재)",
+ "scale_short": "일부 이용자(인원 미기재)",
+ "scale_text": "일부 이용자로 기재되었으며 구체적인 인원 수는 기사에 없다 (기사 기재)",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-16-x0342c653",
+ "sources": [
+  {
+   "publisher": "www.yna.co.kr",
+   "title": "스마일게이트, 이용자 개인정보 유출 …이메일·회원번호",
+   "url": "https://www.yna.co.kr/view/AKR20261216097400017?input=1195m"
+  }
+ ],
+ "target_text": "스마일게이트 일부 이용자 (기사 기재)",
+ "title": "스마일게이트 외부인 비인가 접근으로 이용자 개인정보 유출",
+ "updated_at": "2026-12-17T14:18:25Z"
+}

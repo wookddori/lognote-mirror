@@ -3,6 +3,575 @@
   {
    "category": "hacking",
    "confirmed_date": null,
+   "confirmed_text": "SC제일은행은 12월 17일 홈페이지 공시를 통해 13일 인터넷뱅킹 부가서비스에서 비정상적인 조회 시도가 발생해 고객 236명의 개인신용정보가 유출됐다고 밝혔다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-13",
+     "date_text": "12.13",
+     "label": "인터넷뱅킹 부가서비스에서 비정상적인 조회 시도 발생"
+    },
+    {
+     "date_iso": "2026-12-14",
+     "date_text": "12.14",
+     "label": "사고 인지, 해당 서비스 중단 및 의심 IP 차단"
+    },
+    {
+     "date_iso": "2026-12-17",
+     "date_text": "12.17",
+     "label": "홈페이지 공시를 통해 고객 236명 정보 유출 공지"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "인터넷뱅킹 이용자 번호, 입출금 계좌번호",
+   "leaked_items_text": "유출된 정보는 인터넷뱅킹 이용자 번호와 입출금 계좌번호다. (기사 기재)",
+   "notices": [],
+   "org_name": "SC제일은행",
+   "reported_date": "2026-12-17",
+   "response_text": "은행은 14일 유출 사실을 인지한 직후 해당 서비스를 중단하고 의심 IP를 차단했다. 유출 고객에게 개별 통지를 마쳤으며, 조사에서 추가 확인되는 사항이 있으면 개별 통지할 예정이라고 밝혔다. 현재까지 유출 정보가 악용되거나 금융거래에 사용된 정황은 확인되지 않았다고 설명했다. (기사 기재)",
+   "scale_short": "고객 236명",
+   "scale_text": "고객 236명의 개인신용정보가 유출됐다. (기사 기재)",
+   "sector": "finance",
+   "sector_tags": [],
+   "slug": "2026-12-17-xc4f45638",
+   "sources": [
+    {
+     "publisher": "www.econovill.com",
+     "title": "SC제일은행 인터넷뱅킹 부가서비스 해킹…고객 236명 정보유출",
+     "url": "https://www.econovill.com/news/articleView.html?idxno=761289"
+    },
+    {
+     "publisher": "www.mdtoday.co.kr",
+     "title": "SC제일은행 뚫렸다… 고객 236명 계좌번호 유출",
+     "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632353"
+    },
+    {
+     "publisher": "hbnpress.com",
+     "title": "SC제일은행, 외부 사이버공격에 고객 236명 개인정보 유출",
+     "url": "https://hbnpress.com/news/view/1065596446511954"
+    },
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "SC제일은행, 해킹 피해로 고객 236명 개인정보 유출 …\"2차 피해 주의 당...",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029259"
+    },
+    {
+     "publisher": "www.news1.kr",
+     "title": "SC제일은행도 해킹 피해…고객 개인정보 유출",
+     "url": "https://www.news1.kr/photos/8269273"
+    }
+   ],
+   "target_text": "SC제일은행 인터넷뱅킹 부가서비스 이용 고객 (기사 기재)",
+   "title": "SC제일은행 인터넷뱅킹 부가서비스 비정상 조회로 고객 236명 정보 유출",
+   "updated_at": "2026-12-17T14:18:26Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "AI 학습 플랫폼 콴다를 운영하는 매스프레소는 2026년 12월 17일 공지를 통해, 외부 공격자가 12월 5일부터 14일까지 콴다 시스템의 보안 취약점을 이용해 회원 9490명의 개인정보를 조회한 사실을 확인했다고 밝혔다. 회사는 로그인 토큰을 이용한 계정 접근 시도는 서버가 모두 거절했고, 접근 흔적은 확인되지 않았다고 밝혔다. 다만 인증 우회 취약점으로 회원 37명의 계정에 직접 로그인한 사실은 확인됐다. 회원의 비밀번호, 카드번호, 계좌번호, 주민등록번호는 유출되지 않은 것으로 파악됐다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-05",
+     "date_text": "12.05",
+     "label": "외부 공격자의 회원 개인정보 조회 시작"
+    },
+    {
+     "date_iso": "2026-12-14",
+     "date_text": "12.14",
+     "label": "외부 공격자의 조회 종료(확인된 기간 기준)"
+    },
+    {
+     "date_iso": "2026-12-15",
+     "date_text": "12.15",
+     "label": "공격자에게 노출된 로그인 토큰 모두 만료"
+    },
+    {
+     "date_iso": "2026-12-17",
+     "date_text": "12.17",
+     "label": "매스프레소 개인정보 유출 안내 공지 및 회원 개별 통지 시작"
+    },
+    {
+     "date_iso": "2026-12-17",
+     "date_text": "12.17",
+     "label": "한국인터넷진흥원·개인정보보호위원회 신고 사실 공지"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "학교·학년, 시험지 이미지, 보호자 연락처, AI 튜터 대화 등",
+   "leaked_items_text": "학교·학년, 과목, 시험 대비 자료 제목, 시험지 이미지와 문제, 이름, 이메일, 휴대전화번호, 보호자 휴대전화번호, 구글 계정 고유번호, IP 주소, 접속 기록, 기기 정보, 로그인 토큰, 앱 알림 토큰, 수업 피드백, 평가 및 숙제 내용, 녹음 파일 주소, AI 튜터 대화 제목과 내용, 이용권 사용량 및 코인 잔액 등이 유출됐다. (기사 기재)",
+   "notices": [],
+   "org_name": "매스프레소(콴다)",
+   "reported_date": "2026-12-17",
+   "response_text": "회사는 공격자의 접속을 차단하고 공격자가 생성한 계정을 비활성화했으며, 외부에 노출된 내부 전용 기능과 서비스 점검 프로그램의 접근을 차단했다. 본인 확인 없이 로그인되던 기능을 제거하고, 시험 대비 자료를 본인만 열람하도록 수정했으며, 개발·테스트 서버에 인증 절차를 적용했다. 한국인터넷진흥원과 개인정보보호위원회에 신고했고, 17일부터 해당 회원에게 이메일, 문자, 앱 알림으로 개별 통지를 시작했다. (기사 기재)",
+   "scale_short": "회원 9490명 (추가 대상 조사 중)",
+   "scale_text": "확인된 피해 회원은 9490명이며, 서비스별로 시험 대비 6261명, 서비스 이용 기록 2717명, AI 튜터 및 이용권 482명, 인증 우회 계정 접근 37명 등이다(피해 유형별 인원은 중복될 수 있음). 이와 별도로 정보주체를 특정하지 못한 유출 정황이 있어 추가 피해자가 확인될 수 있다. (기사 기재)",
+   "sector": "education",
+   "sector_tags": [],
+   "slug": "2026-12-17-xb2d73e1a",
+   "sources": [
+    {
+     "publisher": "www.dailysecu.com",
+     "title": "AI 학습 플랫폼 콴다 해킹…9,490명 개인정보 유출, AI 튜터 대화 내용까지 노출",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210314"
+    },
+    {
+     "publisher": "www.news1.kr",
+     "title": "'모두의 AI' 참여사 콴다 해킹…회원 9490명 개인정보 유출",
+     "url": "https://www.news1.kr/it-science/internet-platform/6390604"
+    },
+    {
+     "publisher": "www.vegannews.co.kr",
+     "title": "콴다, 회원 9490명 개인정보 무단 조회 확인",
+     "url": "https://www.vegannews.co.kr/news/article.html?no=424171"
+    }
+   ],
+   "target_text": "콴다 회원(학생 및 보호자)과 과외 선생님 관련 정보가 대상이며, 시험 대비 서비스, 서비스 이용 기록, AI 튜터 및 이용권, 과외 선생님 소개, 맞춤수업, 개발·테스트 서버 회원정보 사본 등 10개 서비스 영역에서 조회가 이뤄졌다. (기사 기재)",
+   "title": "매스프레소 콴다 회원 9490명 개인정보 유출",
+   "updated_at": "2026-12-17T14:18:26Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "에스엠인포메이션은 해외 IP에서 임직원 1인의 계정으로 SaaS형 그룹웨어에 로그인하는 형태의 침해사고가 발생했고, 임직원 개인 계정이 유출된 사실을 확인했다고 밝혔다 (기사 기재).",
+   "events": [
+    {
+     "date_iso": "2026-12-17",
+     "date_text": "12.17",
+     "label": "에스엠인포메이션, 침해사고 조사 결과 및 조치 내용 공지"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "임직원 1인의 메일함·게시판 개인 자료, 메일 주소·성명",
+   "leaked_items_text": "현재까지 확인된 침해 내용은 해당 개인의 메일함 및 게시판 내 개인 자료이며, 메일에 포함된 메일 주소·성명 등의 정보가 포함될 수 있다고 안내했다 (기사 기재).",
+   "notices": [],
+   "org_name": "에스엠인포메이션",
+   "reported_date": "2026-12-17",
+   "response_text": "사고 인지 후 해외 접근 차단, 2차 인증 적용, 패스워드 초기화 등 긴급 보안 조치를 시행했다. 메일 수발신 내역 중 민감 정보 관련 대상자에게 안내를 진행하고 있으며, 보안 모니터링 강화와 원인 분석 및 재발 방지 대책 수립을 진행 중이다 (기사 기재).",
+   "scale_short": "임직원 계정 1개, 수발신 대상자 규모 미기재",
+   "scale_text": "계정 1개가 침해됐다. 메일 수발신 대상자 규모는 공지문에 기재되지 않았다 (기사 기재).",
+   "sector": "it",
+   "sector_tags": [],
+   "slug": "2026-12-17-x650ce552",
+   "sources": [
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "에스엠인포메이션, 해외 IP 그룹웨어 침해로 임직원 계정 유출",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029223"
+    }
+   ],
+   "target_text": "SaaS형 그룹웨어 내 임직원 1인의 계정이 침해 대상이다 (기사 기재).",
+   "title": "에스엠인포메이션 SaaS형 그룹웨어 해외 IP 침해사고",
+   "updated_at": "2026-12-17T14:18:39Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "메이크샵은 12월 13일 외부의 불법적인 접근으로 시스템 침해사고가 발생한 사실을 확인했고, 조사 과정에서 일부 회원정보의 유출을 확인했다고 밝혔다 (기사 기재).",
+   "events": [
+    {
+     "date_iso": "2026-12-09",
+     "date_text": "12.09",
+     "label": "NHN페이코 가맹점 정보 유출 관련, 페이코 간편결제 신규 신청 일시 중단"
+    },
+    {
+     "date_iso": "2026-12-13",
+     "date_text": "12.13",
+     "label": "메이크샵 시스템에 대한 외부 불법 접근 확인, 접근 차단 및 관계기관 신고"
+    },
+    {
+     "date_iso": "2026-12-16",
+     "date_text": "12.16",
+     "label": "메이크샵 사과문 공지, 일부 회원정보 유출 확인 안내"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "고객사 아이디·이메일·휴대전화·CI·DI·사업자번호",
+   "leaked_items_text": "현재까지 확인된 유출 정보는 고객사 아이디, 이메일, 휴대전화, 연계정보(CI), 대표자명, 중복가입 확인정보(DI), 사업자등록번호이다. 개별 쇼핑몰이 보유한 회원 정보, 주문·결제 등 운영 데이터, 상점 관리자 비밀번호는 유출되지 않은 것으로 확인됐다 (기사 기재).",
+   "notices": [],
+   "org_name": "메이크샵",
+   "reported_date": "2026-12-17",
+   "response_text": "사고 직후 비정상적인 접근을 차단하고 관계기관에 신고했으며, 유출 대상 회원에게 개별 안내를 진행하고 있다. 관계기관과 협력해 원인을 조사 중이며, 사칭 전화·문자·이메일과 출처가 불분명한 링크에 주의해 달라고 안내했다 (기사 기재).",
+   "scale_short": "규모 미기재",
+   "scale_text": "구체적인 유출 대상 규모와 인원은 공지문에 기재되지 않았다 (기사 기재).",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-17-x4dea4023",
+   "sources": [
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "커넥트웨이브, 다나와 이어 메이크샵도 고객사 정보 유출",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029172"
+    },
+    {
+     "publisher": "www.globale.co.kr",
+     "title": "메이크샵, 외부 불법 접근 침해사고 로 회원 정보 일부 유출",
+     "url": "https://www.globale.co.kr/news/articleView.html?idxno=42302"
+    }
+   ],
+   "target_text": "메이크샵 이용 고객사(회원) 정보 일부 (기사 기재).",
+   "title": "메이크샵 시스템 침해사고, 고객사 정보 일부 유출",
+   "updated_at": "2026-12-17T14:18:25Z"
+  },
+  {
+   "category": "vendor",
+   "confirmed_date": null,
+   "confirmed_text": "겟스마트는 16일자 개인정보 유출 안내문에서 외부 공격자가 13일 오후 11시 17분부터 14일 오전 10시 11분까지 약 11시간 동안 교육 플랫폼 관리자 사이트의 보안 취약점을 이용해 무단 접근하고 회원정보 등을 내려받았다고 밝혔다. 회사는 14일 오후 4시 침해사고를 인지했으며, 6일 자사가 이용하던 외부 클라우드 관리 서비스에서 보안사고가 발생해 유출된 클라우드 접근 키가 이번 공격에 이용된 사실을 확인했다고 밝혔다. 해당 클라우드 관리업체의 실명은 공개되지 않았다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-06",
+     "date_text": "12.06",
+     "label": "외부 클라우드 관리 서비스 보안사고로 클라우드 접근 키 유출"
+    },
+    {
+     "date_iso": "2026-12-13",
+     "date_text": "12.13",
+     "label": "오후 11시 17분경 외부 공격자의 무단 접근 시작"
+    },
+    {
+     "date_iso": "2026-12-14",
+     "date_text": "12.14",
+     "label": "오전 10시 11분까지 무단 접근 및 회원정보 다운로드, 오후 4시 침해사고 인지"
+    },
+    {
+     "date_iso": "2026-12-15",
+     "date_text": "12.15",
+     "label": "개인정보보호위원회·KISA에 신고"
+    },
+    {
+     "date_iso": "2026-12-16",
+     "date_text": "12.16",
+     "label": "개인정보 유출 안내 및 사과문 게시"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "회원 기본정보, 사번·소속·직급, 시험 성적, 학습 기록, 비밀번호 암호",
+   "leaked_items_text": "아이디, 이름, 휴대전화번호, 이메일, 생년월일 등 회원 기본정보, 사번, 회사명, 부서·조직, 직급·직위·직책, 재직 상태, 가입·접속 기록, 수강 신청 내역, 시험 결과 및 점수, 학습 기록, 일대일 문의 내용, 일부 회원의 비밀번호 암호값이 유출되었다. 회원별로 유출 항목은 다르며, 주민등록번호·계좌번호·카드번호·주소는 유출되지 않았다고 회사 측은 밝혔다. (기사 기재)",
+   "notices": [],
+   "org_name": "겟스마트(GetSmart)",
+   "reported_date": "2026-12-17",
+   "response_text": "겟스마트는 사고 확인 직후 공격 경로를 차단하고 취약점 수정을 완료했으며, 관리자 계정 비밀번호와 2차 인증 재설정, 기존 로그인 세션 종료, 외부 연동 인증 키 교체를 진행했다. 15일 개인정보보호위원회와 한국인터넷진흥원(KISA)에 신고했고 외부 전문기관을 통한 보안 점검을 진행할 예정이다. 연락처가 확인된 피해 회원에게 이메일과 문자메시지로 개별 통지했고 홈페이지에 유출 공지를 게시했으며, 비밀번호 변경과 사칭 문자·이메일 주의를 안내했다. (기사 기재)",
+   "scale_short": "피해 규모 미공개",
+   "scale_text": "전체 피해 회원 수와 피해 기업 규모는 공개되지 않았다. (기사 기재)",
+   "sector": "it",
+   "sector_tags": [],
+   "slug": "2026-12-17-x3326e837",
+   "sources": [
+    {
+     "publisher": "www.dailysecu.com",
+     "title": "기업 교육 플랫폼 겟스마트 해킹…외부 클라우드 접근 키 유출로 회원정보 탈취",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210290"
+    }
+   ],
+   "target_text": "겟스마트 기업 교육 플랫폼의 회원 및 해당 플랫폼을 이용하는 기업의 임직원 (기사 기재)",
+   "title": "기업 교육 플랫폼 겟스마트, 외부 클라우드 관리 서비스 접근 키 유출 경유 해킹으로 회원·인사정보 유출",
+   "updated_at": "2026-12-17T14:18:26Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "바이버는 12월 9일 오전 3시경부터 오전 8시경까지 해외 IP를 이용한 외부 공격으로 내부 시스템에서 고객 615명의 개인정보가 유출된 사실을 같은 날 오후 1시경 확인했다고 공지했다. 12월 10일 오후 3시경에는 동일 공격 시간대에 172명의 개인정보가 유출됐을 가능성도 추가로 파악했다(기사 기재).",
+   "events": [
+    {
+     "date_iso": "2026-12-09",
+     "date_text": "12.09",
+     "label": "해외 IP 외부 공격 발생(오전 3시~8시경), 오후 1시경 침해 사실 확인"
+    },
+    {
+     "date_iso": "2026-12-10",
+     "date_text": "12.10",
+     "label": "172명 추가 유출 가능성 확인(오후 3시경)"
+    },
+    {
+     "date_iso": "2026-12-11",
+     "date_text": "12.11",
+     "label": "유출 확인 615명에게 이메일·문자 개별 통지, 공지사항 게시"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름·이메일·휴대전화번호·생년월일·성별·통신사 등",
+   "leaked_items_text": "유출이 확정된 615명의 항목은 이름, 이메일 주소, 휴대전화번호, 생년월일, 성별, 통신사이며 일부 항목은 마스킹 상태였다. 임직원 닉네임(6명)과 개인통관고유부호(1명)도 포함됐다. 유출 가능성이 확인된 172명의 항목은 이름과 전화번호 뒷 4자리다. 비밀번호, 카드·계좌번호, 거래 내역, 감정진단 내역은 유출되지 않았다고 회사는 밝혔다(기사 기재).",
+   "notices": [],
+   "org_name": "바이버(VIVER)",
+   "reported_date": "2026-12-16",
+   "response_text": "바이버는 공격 IP와 접속 경로를 차단하고 시스템을 격리해 전체 점검을 진행했으며 로그인 인증 절차를 강화했다. 개인정보보호위원회, 한국인터넷진흥원, 과학기술정보통신부에 신고했고, 유출이 확인된 615명에게 12월 11일 이메일과 문자로 개별 통지했다. 유출 가능성 대상 172명에게는 공지사항으로 안내했으며 전담 상담창구를 운영한다(기사 기재).",
+   "scale_short": "615명 확정, 172명 유출 가능성",
+   "scale_text": "유출 확정 615명, 유출 가능성 별도 172명이다(기사 기재).",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-16-xabb43289",
+   "sources": [
+    {
+     "publisher": "www.globale.co.kr",
+     "title": "바이버, 외부 해킹 침해사고로 고객 615명 개인정보 유출",
+     "url": "https://www.globale.co.kr/news/articleView.html?idxno=42293"
+    },
+    {
+     "publisher": "www.etnews.com",
+     "title": "바이버, 해외 IP 공격에 고객 615명 개인정보 유출 …172명 추가 유출 가...",
+     "url": "https://www.etnews.com/20261216000301"
+    }
+   ],
+   "target_text": "명품 시계 거래 플랫폼 바이버의 고객 615명과 임직원 일부이며, 유출 가능성이 확인된 대상은 별도 172명이다(기사 기재).",
+   "title": "명품 시계 거래 플랫폼 바이버 외부 해킹으로 고객 615명 개인정보 유출",
+   "updated_at": "2026-12-17T14:18:25Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "네슬레코리아는 네슬레 시스템에 대한 외부 비인가 접근으로 개인정보가 유출된 사실을 확인했다고 12일 공지했다. 유출 시점은 2026년 11월 19일경부터 11월 28일경까지이며, 네슬레 본사가 12월 9일경 침해 사실을 파악했다(기사 기재).",
+   "events": [
+    {
+     "date_iso": "2026-11-19",
+     "date_text": "11.19",
+     "label": "유출 시점 시작(경)"
+    },
+    {
+     "date_iso": "2026-11-28",
+     "date_text": "11.28",
+     "label": "유출 시점 종료(경)"
+    },
+    {
+     "date_iso": "2026-12-09",
+     "date_text": "12.09",
+     "label": "네슬레 본사가 침해 사실 파악(경)"
+    },
+    {
+     "date_iso": "2026-12-10",
+     "date_text": "12.10",
+     "label": "네슬레 본사가 영어·독일어·프랑스어 공지로 무단 접근 안내"
+    },
+    {
+     "date_iso": "2026-12-12",
+     "date_text": "12.12",
+     "label": "네슬레코리아가 개인정보 유출 공지 게시"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "성명·생년월일·연락처·주소·입사지원 정보",
+   "leaked_items_text": "유출 가능 항목은 성명, 생년월일, 연락처 및 주소 등의 개인정보와 입사지원 정보이며, 구체적인 항목은 정보주체별로 차이가 있다(기사 기재).",
+   "notices": [],
+   "org_name": "네슬레코리아",
+   "reported_date": "2026-12-16",
+   "response_text": "네슬레는 피해 시스템을 격리·중단하고 보안을 강화했으며, 외부 사이버보안 전문가를 투입해 조사와 모니터링을 이어가고 있다. 규제 당국 신고와 대상자 통지를 병행 중이라고 밝혔으나, 국내 관계 기관에 대한 별도 신고 여부는 한국법인 안내문에 명시되지 않았다. 네슬레코리아는 사과문을 게시하고 정보유출 전담 상담센터를 통해 세부 항목 확인과 피해 신고를 접수하며, 스미싱·피싱 등 2차 피해에 유의하도록 안내했다(기사 기재).",
+   "scale_short": "규모·인원 안내문에 미기재",
+   "scale_text": "구체적인 유출 대상 규모와 인원은 안내문에 기재되지 않았다(기사 기재).",
+   "sector": "industry",
+   "sector_tags": [],
+   "slug": "2026-12-16-xaa39eae4",
+   "sources": [
+    {
+     "publisher": "www.globale.co.kr",
+     "title": "네슬레 본사 이어 네슬레코리아도 개인정보 유출 ···성명·생년월일·...",
+     "url": "https://www.globale.co.kr/news/articleView.html?idxno=42300"
+    },
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "네슬레 본사 이어 네슬레코리아 해킹···입사지원 정보 포함",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029171"
+    }
+   ],
+   "target_text": "네슬레 본사 공지에는 임직원과 일부 소비자·비즈니스 파트너 데이터가 언급됐고, 한국 법인의 유출 가능 항목에 입사지원 정보가 포함돼 구직자도 해당된다(기사 기재).",
+   "title": "네슬레코리아 외부 비인가 접근에 따른 개인정보 유출",
+   "updated_at": "2026-12-17T14:18:26Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "광안이앤씨는 12월 8일 홈페이지와 업무 시스템에 대한 외부 불법 접근 등 침해 정황을 확인했다. 침해 경로와 실제 개인정보 유출 여부, 구체적인 피해 범위는 조사 중이다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-08",
+     "date_text": "12.8",
+     "label": "홈페이지·업무 시스템 외부 불법 접근 등 침해 정황 확인"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "성명·주민번호·계좌번호·연락처·이메일 등",
+   "leaked_items_text": "공지문에 명시된 유출 가능성 항목은 성명, 주민등록번호, 계좌번호, 연락처, 이메일 등이다. (기사 기재)",
+   "notices": [],
+   "org_name": "광안이앤씨",
+   "reported_date": "2026-12-16",
+   "response_text": "광안이앤씨는 외부 침입 경로를 차단하고 관련 계정에 보안 조치를 시행했다. 관계 기관에 신고했고 전문기관과 함께 원인을 조사 중이며 시스템 보안 점검을 진행하고 있다. 동일 비밀번호를 쓰는 외부 서비스의 비밀번호 변경과 사칭 전화·문자·이메일 주의를 안내했다. (기사 기재)",
+   "scale_short": "대상자 범위·인원 미기재",
+   "scale_text": "구체적인 유출 대상자 범위와 인원은 공지문에 기재되지 않았다. (기사 기재)",
+   "sector": "industry",
+   "sector_tags": [],
+   "slug": "2026-12-16-x36b1cc3b",
+   "sources": [
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "광안이앤씨, 업무 시스템 공격 당해…주민번호·계좌 유출 가능성",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029087"
+    }
+   ],
+   "target_text": "광안이앤씨의 홈페이지와 업무 시스템이 대상이다. (기사 기재)",
+   "title": "광안이앤씨 홈페이지·업무 시스템 외부 침해 정황 확인",
+   "updated_at": "2026-12-17T14:18:24Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "스마일게이트는 12월 13일 외부인이 내부 시스템에 접근해 일부 이용자의 개인정보를 조회한 사실을 확인했다고 16일 밝혔다 (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-13",
+     "date_text": "12.13",
+     "label": "외부인의 내부 시스템 접근 및 일부 이용자 개인정보 조회 확인"
+    },
+    {
+     "date_iso": "2026-12-16",
+     "date_text": "12.16",
+     "label": "스마일게이트 유출 사실 공개"
+    }
+   ],
+   "investigating": false,
+   "leaked_items_short": "이메일, 회원번호",
+   "leaked_items_text": "유출된 개인정보는 이메일과 회원번호로 확인됐다 (기사 기재)",
+   "notices": [],
+   "org_name": "스마일게이트",
+   "reported_date": "2026-12-16",
+   "response_text": "스마일게이트는 유출 사실을 인지한 직후 공격에 사용된 IP를 차단하고 시스템에 대한 외부 접근을 차단했다 (기사 기재)",
+   "scale_short": "일부 이용자(인원 미기재)",
+   "scale_text": "일부 이용자로 기재되었으며 구체적인 인원 수는 기사에 없다 (기사 기재)",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-16-x0342c653",
+   "sources": [
+    {
+     "publisher": "www.yna.co.kr",
+     "title": "스마일게이트, 이용자 개인정보 유출 …이메일·회원번호",
+     "url": "https://www.yna.co.kr/view/AKR20261216097400017?input=1195m"
+    }
+   ],
+   "target_text": "스마일게이트 일부 이용자 (기사 기재)",
+   "title": "스마일게이트 외부인 비인가 접근으로 이용자 개인정보 유출",
+   "updated_at": "2026-12-17T14:18:25Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "본아이에프는 2026년 12월 12일 오후 11시 1분경 서버에 랜섬웨어 공격을 받았고, 이로 인해 주문·결제 시스템에 장애가 발생했다. 12월 15일 홈페이지에 사과문을 게시하고 개인정보 유출 가능성을 알렸다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-12",
+     "date_text": "12.12",
+     "label": "오후 11시 1분경 서버에 랜섬웨어 공격 발생, 24분 뒤 관제업체로부터 침해 통보를 받고 접속 차단 및 서버 비밀번호 변경"
+    },
+    {
+     "date_iso": "2026-12-15",
+     "date_text": "12.15",
+     "label": "홈페이지에 사과문 게시 및 개인정보 유출 가능성 공지"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름·생년월일·ID·연락처·주소, 임직원 암호화 주민번호",
+   "leaked_items_text": "유출 우려 항목은 고객의 이름, 생년월일, 아이디(ID), 휴대전화번호, 이메일, 주소와 임직원의 암호화된 주민등록번호이다. (기사 기재)",
+   "notices": [],
+   "org_name": "본아이에프",
+   "reported_date": "2026-12-16",
+   "response_text": "서버 관제업체로부터 침해 사실을 통보받은 뒤 공격자의 접속을 차단하고 서버 비밀번호를 변경했다. 한국인터넷진흥원(KISA)에 신고하고 경위와 피해 범위를 조사하고 있으며, 회사를 사칭한 문자메시지와 이메일에 주의하고 비밀번호·인증정보·금융정보를 요구하는 연락에 응하지 말 것을 당부했다. (기사 기재)",
+   "scale_short": "실제 유출 여부·피해 규모 미확인",
+   "scale_text": "실제 유출 여부와 피해 규모는 아직 확인되지 않았다. (기사 기재)",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-16-x02cc87ba",
+   "sources": [
+    {
+     "publisher": "www.4th.kr",
+     "title": "본죽·본도시락 랜섬웨어에 결제 차질… 정보 유출 우려",
+     "url": "http://www.4th.kr/news/articleView.html?idxno=2124348"
+    },
+    {
+     "publisher": "it.chosun.com",
+     "title": "'본죽' 본아이에프, 랜섬웨어 공격에 고객·임직원 개인정보 유출 우려",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003559"
+    },
+    {
+     "publisher": "view.asiae.co.kr",
+     "title": "'본죽' 본아이에프, 랜섬웨어 공격… 개인정보 유출 가능성",
+     "url": "https://view.asiae.co.kr/article/2026121617310789622"
+    },
+    {
+     "publisher": "www.koreastocknews.com",
+     "title": "본아이에프, 개인정보 유출 우려···랜섬웨어 공격 여파",
+     "url": "http://www.koreastocknews.com/news/articleView.html?idxno=122916"
+    },
+    {
+     "publisher": "www.vegannews.co.kr",
+     "title": "본아이에프, 개인정보 유출 가능성 공지…외부 반출 미확인",
+     "url": "https://www.vegannews.co.kr/news/article.html?no=423436"
+    }
+   ],
+   "target_text": "본죽과 본도시락 등을 운영하는 본아이에프의 고객 및 임직원 (기사 기재)",
+   "title": "본아이에프 랜섬웨어 공격 및 개인정보 유출 가능성 공지",
+   "updated_at": "2026-12-17T14:18:25Z"
+  },
+  {
+   "category": "vendor",
+   "confirmed_date": null,
+   "confirmed_text": "인천국제공항보안이 위탁 운영하는 전사적자원관리(ERP) 시스템의 애플리케이션(AP) 서버가 2026년 12월 10일 오후 10시께 랜섬웨어에 감염된 것이 확인됐다. 개인정보가 저장된 데이터베이스(DB) 서버는 현재까지 감염되지 않았으나 AP 서버와 연동돼 있어 유출 가능성이 있다고 회사는 판단했다. 개인정보 유출 여부는 확정되지 않았다 (기사 기재).",
+   "events": [
+    {
+     "date_iso": "2026-12-10",
+     "date_text": "12.10",
+     "label": "오후 10시께 ERP AP 서버 랜섬웨어 감염"
+    },
+    {
+     "date_iso": "2026-12-12",
+     "date_text": "12.12",
+     "label": "홈페이지 공지 및 전·현직 임직원 안내문 전달"
+    },
+    {
+     "date_iso": "2026-12-15",
+     "date_text": "12.15",
+     "label": "인천국제공항보안 감염 사실 및 조치 내용 확인·보도"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름·주민번호·연락처·인사·급여·가족관계 등",
+   "leaked_items_text": "유출 가능성이 있는 정보는 이름, 사번, 주민등록번호, 주소, 연락처, 이메일, 입·퇴사일, 직급·직책, 인사발령 이력, 근태·급여·상여금·퇴직금 지급 내역, 가족관계, 학력, 경력, 병역사항, 건강정보 등이다 (기사 기재).",
+   "notices": [],
+   "org_name": "인천국제공항보안",
+   "reported_date": "2026-12-15",
+   "response_text": "감염 후 AP 서버를 격리하고 방화벽으로 해당 서버에서 나가는 모든 트래픽을 차단했다. 인천국제공항공사 사이버보안센터와 한국인터넷진흥원에 서면 신고했다. 12월 12일 홈페이지 공지와 임직원 안내문으로 비밀번호 변경과 사칭 문자·이메일 주의를 당부했다. 유출 또는 훼손 사실이 확정되면 결과를 다시 공지하기로 했다 (기사 기재).",
+   "scale_short": "전·현직 임직원, 규모 확인 중",
+   "scale_text": "전·현직 임직원이 대상이며, 정확한 피해 규모는 위탁 업체와 파악 중이다. 기사에 구체적인 인원·건수는 기재되지 않았다 (기사 기재).",
+   "sector": "public",
+   "sector_tags": [],
+   "slug": "2026-12-15-xd8ce9e85",
+   "sources": [
+    {
+     "publisher": "www.slist.kr",
+     "title": "인천공항 보안 자회사 랜섬웨어 감염…\" 개인정보 유출 가능성\"",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=790053"
+    },
+    {
+     "publisher": "www.ggilbo.com",
+     "title": "인천공항 보안 자회사 '인천국제공항보안' 랜섬웨어 감염... 개인정보 도...",
+     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199785"
+    },
+    {
+     "publisher": "news.kbs.co.kr",
+     "title": "인천공항 자회사 랜섬웨어 감염…“임직원 개인정보 유출 가능성”",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739755"
+    },
+    {
+     "publisher": "www.jemin.com",
+     "title": "인천공항보안, 랜섬웨어 공격에 비상…전·현직 직원 개인정보 유출 우...",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=852146"
+    },
+    {
+     "publisher": "www.yonhapnewstv.co.kr",
+     "title": "인천공항 보안 자회사 랜섬웨어 감염…\" 개인정보 유출 가능성\"",
+     "url": "http://www.yonhapnewstv.co.kr/news/AKR20261215210232Dj0"
+    }
+   ],
+   "target_text": "인천국제공항보안의 전·현직 임직원(퇴직자 포함)이 대상이다 (기사 기재).",
+   "title": "인천국제공항보안 ERP 서버 랜섬웨어 감염, 임직원 개인정보 유출 가능성",
+   "updated_at": "2026-12-17T14:18:24Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
    "confirmed_text": "힐리언스는 2026년 12월 11일 ERP 시스템에서 비인가 접근 정황을 탐지했고, 조사 과정에서 감염된 서버에 개인정보가 보관돼 있었던 사실을 확인했다. 14일 공식 홈페이지에 침해사고 발생 사실을 공개했다. (기사 기재)",
    "events": [
     {

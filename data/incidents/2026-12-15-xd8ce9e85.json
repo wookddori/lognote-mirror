@@ -1,0 +1,64 @@
+{
+ "category": "vendor",
+ "confirmed_date": null,
+ "confirmed_text": "인천국제공항보안이 위탁 운영하는 전사적자원관리(ERP) 시스템의 애플리케이션(AP) 서버가 2026년 12월 10일 오후 10시께 랜섬웨어에 감염된 것이 확인됐다. 개인정보가 저장된 데이터베이스(DB) 서버는 현재까지 감염되지 않았으나 AP 서버와 연동돼 있어 유출 가능성이 있다고 회사는 판단했다. 개인정보 유출 여부는 확정되지 않았다 (기사 기재).",
+ "events": [
+  {
+   "date_iso": "2026-12-10",
+   "date_text": "12.10",
+   "label": "오후 10시께 ERP AP 서버 랜섬웨어 감염"
+  },
+  {
+   "date_iso": "2026-12-12",
+   "date_text": "12.12",
+   "label": "홈페이지 공지 및 전·현직 임직원 안내문 전달"
+  },
+  {
+   "date_iso": "2026-12-15",
+   "date_text": "12.15",
+   "label": "인천국제공항보안 감염 사실 및 조치 내용 확인·보도"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름·주민번호·연락처·인사·급여·가족관계 등",
+ "leaked_items_text": "유출 가능성이 있는 정보는 이름, 사번, 주민등록번호, 주소, 연락처, 이메일, 입·퇴사일, 직급·직책, 인사발령 이력, 근태·급여·상여금·퇴직금 지급 내역, 가족관계, 학력, 경력, 병역사항, 건강정보 등이다 (기사 기재).",
+ "notices": [],
+ "org_name": "인천국제공항보안",
+ "reported_date": "2026-12-15",
+ "response_text": "감염 후 AP 서버를 격리하고 방화벽으로 해당 서버에서 나가는 모든 트래픽을 차단했다. 인천국제공항공사 사이버보안센터와 한국인터넷진흥원에 서면 신고했다. 12월 12일 홈페이지 공지와 임직원 안내문으로 비밀번호 변경과 사칭 문자·이메일 주의를 당부했다. 유출 또는 훼손 사실이 확정되면 결과를 다시 공지하기로 했다 (기사 기재).",
+ "scale_short": "전·현직 임직원, 규모 확인 중",
+ "scale_text": "전·현직 임직원이 대상이며, 정확한 피해 규모는 위탁 업체와 파악 중이다. 기사에 구체적인 인원·건수는 기재되지 않았다 (기사 기재).",
+ "sector": "public",
+ "sector_tags": [],
+ "slug": "2026-12-15-xd8ce9e85",
+ "sources": [
+  {
+   "publisher": "www.slist.kr",
+   "title": "인천공항 보안 자회사 랜섬웨어 감염…\" 개인정보 유출 가능성\"",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=790053"
+  },
+  {
+   "publisher": "www.ggilbo.com",
+   "title": "인천공항 보안 자회사 '인천국제공항보안' 랜섬웨어 감염... 개인정보 도...",
+   "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199785"
+  },
+  {
+   "publisher": "news.kbs.co.kr",
+   "title": "인천공항 자회사 랜섬웨어 감염…“임직원 개인정보 유출 가능성”",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739755"
+  },
+  {
+   "publisher": "www.jemin.com",
+   "title": "인천공항보안, 랜섬웨어 공격에 비상…전·현직 직원 개인정보 유출 우...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=852146"
+  },
+  {
+   "publisher": "www.yonhapnewstv.co.kr",
+   "title": "인천공항 보안 자회사 랜섬웨어 감염…\" 개인정보 유출 가능성\"",
+   "url": "http://www.yonhapnewstv.co.kr/news/AKR20261215210232Dj0"
+  }
+ ],
+ "target_text": "인천국제공항보안의 전·현직 임직원(퇴직자 포함)이 대상이다 (기사 기재).",
+ "title": "인천국제공항보안 ERP 서버 랜섬웨어 감염, 임직원 개인정보 유출 가능성",
+ "updated_at": "2026-12-17T14:18:24Z"
+}

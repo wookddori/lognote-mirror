@@ -1,0 +1,59 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "본아이에프는 2026년 12월 12일 오후 11시 1분경 서버에 랜섬웨어 공격을 받았고, 이로 인해 주문·결제 시스템에 장애가 발생했다. 12월 15일 홈페이지에 사과문을 게시하고 개인정보 유출 가능성을 알렸다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-12",
+   "date_text": "12.12",
+   "label": "오후 11시 1분경 서버에 랜섬웨어 공격 발생, 24분 뒤 관제업체로부터 침해 통보를 받고 접속 차단 및 서버 비밀번호 변경"
+  },
+  {
+   "date_iso": "2026-12-15",
+   "date_text": "12.15",
+   "label": "홈페이지에 사과문 게시 및 개인정보 유출 가능성 공지"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름·생년월일·ID·연락처·주소, 임직원 암호화 주민번호",
+ "leaked_items_text": "유출 우려 항목은 고객의 이름, 생년월일, 아이디(ID), 휴대전화번호, 이메일, 주소와 임직원의 암호화된 주민등록번호이다. (기사 기재)",
+ "notices": [],
+ "org_name": "본아이에프",
+ "reported_date": "2026-12-16",
+ "response_text": "서버 관제업체로부터 침해 사실을 통보받은 뒤 공격자의 접속을 차단하고 서버 비밀번호를 변경했다. 한국인터넷진흥원(KISA)에 신고하고 경위와 피해 범위를 조사하고 있으며, 회사를 사칭한 문자메시지와 이메일에 주의하고 비밀번호·인증정보·금융정보를 요구하는 연락에 응하지 말 것을 당부했다. (기사 기재)",
+ "scale_short": "실제 유출 여부·피해 규모 미확인",
+ "scale_text": "실제 유출 여부와 피해 규모는 아직 확인되지 않았다. (기사 기재)",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-16-x02cc87ba",
+ "sources": [
+  {
+   "publisher": "www.4th.kr",
+   "title": "본죽·본도시락 랜섬웨어에 결제 차질… 정보 유출 우려",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2124348"
+  },
+  {
+   "publisher": "it.chosun.com",
+   "title": "'본죽' 본아이에프, 랜섬웨어 공격에 고객·임직원 개인정보 유출 우려",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003559"
+  },
+  {
+   "publisher": "view.asiae.co.kr",
+   "title": "'본죽' 본아이에프, 랜섬웨어 공격… 개인정보 유출 가능성",
+   "url": "https://view.asiae.co.kr/article/2026121617310789622"
+  },
+  {
+   "publisher": "www.koreastocknews.com",
+   "title": "본아이에프, 개인정보 유출 우려···랜섬웨어 공격 여파",
+   "url": "http://www.koreastocknews.com/news/articleView.html?idxno=122916"
+  },
+  {
+   "publisher": "www.vegannews.co.kr",
+   "title": "본아이에프, 개인정보 유출 가능성 공지…외부 반출 미확인",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=423436"
+  }
+ ],
+ "target_text": "본죽과 본도시락 등을 운영하는 본아이에프의 고객 및 임직원 (기사 기재)",
+ "title": "본아이에프 랜섬웨어 공격 및 개인정보 유출 가능성 공지",
+ "updated_at": "2026-12-17T14:18:25Z"
+}
