@@ -1,7 +1,7 @@
 {
- "content_hash": "be0993d9dc0c8f09ed55f2597f338e6cd42146bc618e83a50c754356bf4b30a2",
+ "content_hash": "f525c0d37fa9f5a22a6e9f878bb42395424b169ac576015fffff82f182ea84ec",
  "incident_count": 540,
- "last_checked_at": "2026-12-17T01:00:00Z",
+ "last_checked_at": "2026-12-17T03:00:00Z",
  "schema_version": 1,
  "sector_counts": {
   "education": 63,
