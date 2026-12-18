@@ -52,7 +52,7 @@
    ],
    "target_text": "무단 로그인이 의심되는 회원, 침해된 판매자 계정에서 구매자 명단이 열린 회원, 침해 계정과 채팅한 회원이다. (기사 기재)",
    "title": "닷즈 지벗츠 회원 계정 무단 로그인 및 개인정보 유출 의심",
-   "updated_at": "2026-12-18T02:05:43Z"
+   "updated_at": "2026-12-18T02:06:41Z"
   },
   {
    "category": "hacking",
@@ -91,7 +91,7 @@
    ],
    "target_text": "노원장애인자립생활센터어울림 홈페이지 가입 회원 (기사 기재)",
    "title": "노원장애인자립생활센터어울림 홈페이지 해킹으로 가입 회원 개인정보 유출",
-   "updated_at": "2026-12-18T02:05:42Z"
+   "updated_at": "2026-12-18T02:06:41Z"
   },
   {
    "category": "hacking",
@@ -135,7 +135,7 @@
    ],
    "target_text": "마트페이 서비스의 일부 회원 (기사 기재)",
    "title": "마트페이 외부 비인가 접근으로 회원 개인정보·카드정보 유출",
-   "updated_at": "2026-12-18T02:05:43Z"
+   "updated_at": "2026-12-18T02:06:41Z"
   },
   {
    "category": "hacking",
@@ -312,7 +312,7 @@
    ],
    "target_text": "한국나가세가 인사·급여 업무용 ERP 자료 백업에 이용한 더존비즈온 APO 백업서비스 내 퇴직 임직원, 일용근로자, 사업소득·기타소득을 지급받은 거주자의 개인정보 (기사 기재)",
    "title": "한국나가세, 더존비즈온 APO 백업서비스 침해로 퇴직 임직원·일용근로자 개인정보 유출 가능성 안내",
-   "updated_at": "2026-12-18T02:05:44Z"
+   "updated_at": "2026-12-18T02:06:41Z"
   },
   {
    "category": "hacking",
@@ -439,7 +439,7 @@
    ],
    "target_text": "공주시 지역화폐 '공주페이'와, 온통대전과 동일한 운영대행사의 시스템이 대상이다. (기사 기재)",
    "title": "공주페이 운영대행사 시스템 AI 활용 비정상 접근, 개인정보 유출 여부 조사",
-   "updated_at": "2026-12-18T02:05:43Z"
+   "updated_at": "2026-12-18T02:06:41Z"
   },
   {
    "category": "vendor",
@@ -537,7 +537,7 @@
    ],
    "target_text": "콘텐츠 유통 플랫폼 뷰어스의 콘텐츠 제공사(CP) 관리자 시스템(CP 어드민) 회원 (기사 기재)",
    "title": "패스트뷰 뷰어스 CP 어드민 회원정보 유출",
-   "updated_at": "2026-12-18T02:05:43Z"
+   "updated_at": "2026-12-18T02:06:41Z"
   },
   {
    "category": "hacking",
@@ -576,7 +576,7 @@
    ],
    "target_text": "탑커머스가 운영하는 쇼핑몰 레디몰의 회원 (기사 기재).",
    "title": "탑커머스 레디몰 외부 비정상 접근 및 시스템 파일 다운로드 정황, 회원정보 유출 가능성 공지",
-   "updated_at": "2026-12-18T02:05:44Z"
+   "updated_at": "2026-12-18T02:06:41Z"
   },
   {
    "category": "hacking",
@@ -4153,6 +4153,11 @@
      "date_iso": "2026-12-07",
      "date_text": "12.07",
      "label": "LG CNS 입장문 발표, 계열사 임직원 클라우드PC 접속 일시 중단"
+    },
+    {
+     "date_iso": "2026-12-10",
+     "date_text": "12.10",
+     "label": "과학기술정보통신부, LG 계열사 대상 침해사고 조사 착수 발표(보도자료)"
     }
    ],
    "investigating": true,
@@ -4192,11 +4197,16 @@
      "publisher": "www.newspost.kr",
      "title": "LG CNS \"LG 계열사 클라우드PC 사이버 침해 정황\"",
      "url": "https://www.newspost.kr/news/articleView.html?idxno=228170"
+    },
+    {
+     "publisher": "과학기술정보통신부",
+     "title": "과기정통부, LG 계열사 대상 침해사고 조사 착수",
+     "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188086"
     }
    ],
    "target_text": "LG CNS가 일부 LG 계열사에 제공하는 클라우드PC(가상 데스크톱 인프라) 통합 관리 서버이다. (기사 기재)",
    "title": "LG CNS 계열사 클라우드PC 관리 서버 외부 침해 정황",
-   "updated_at": "2026-12-07T23:05:25Z"
+   "updated_at": "2026-12-18T02:14:22Z"
   },
   {
    "category": "hacking",
@@ -14506,6 +14516,11 @@
      "date_iso": "2026-10-25",
      "date_text": "10.25",
      "label": "과학기술정보통신부 민관합동조사단 구성, 회사 사과문 게시(기사 기재)"
+    },
+    {
+     "date_iso": "2026-10-26",
+     "date_text": "10.26",
+     "label": "과학기술정보통신부, 더존비즈온 침해사고 조사 착수 발표(보도자료)"
     }
    ],
    "investigating": true,
@@ -14544,11 +14559,16 @@
      "publisher": "비즈니스워치",
      "title": "더존비즈온 침해사고 발생…\"심려 끼쳐 깊이 사과\"",
      "url": "https://news.bizwatch.co.kr/article/mobile/2026/10/26/0014/"
+    },
+    {
+     "publisher": "과학기술정보통신부",
+     "title": "과기정통부, ㈜더존비즈온 침해사고 조사 착수",
+     "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3187887"
     }
    ],
    "target_text": "백업 서비스를 위탁한 고객사의 개인정보(기사 기재: 유출 가능성 정황)",
    "title": "APO 백업 서비스 백업 솔루션 취약점 악용 침해사고",
-   "updated_at": "2026-11-11T12:31:37Z"
+   "updated_at": "2026-12-18T02:14:22Z"
   },
   {
    "category": "hacking",
@@ -21230,6 +21250,11 @@
      "date_iso": "2025-09-03",
      "date_text": "9.3",
      "label": "민관합동조사 결과 발표, 대표이사 공식 사과 및 보상안 발표(기사 기재)"
+    },
+    {
+     "date_iso": "2026-09-03",
+     "date_text": "09.03",
+     "label": "과학기술정보통신부, 티빙 침해사고 조사결과 발표(보도자료)"
     }
    ],
    "investigating": true,
@@ -21264,11 +21289,16 @@
      "publisher": "www.sejungilbo.com",
      "title": "티빙, ID·CI·연락처 등 개인정보 유출...CJ그룹 보안관리 또 '도마'",
      "url": "https://www.sejungilbo.com/news/articleView.html?idxno=58671"
+    },
+    {
+     "publisher": "과학기술정보통신부",
+     "title": "티빙(TVING) 침해사고 조사결과 발표",
+     "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3187739"
     }
    ],
    "target_text": "티빙 회원 계정(활성·비활성·테스트 계정 포함)(기사 기재)",
    "title": "비인가 접근으로 회원 계정 정보 유출, 민관합동조사 결과 발표",
-   "updated_at": "2026-11-11T13:42:08Z"
+   "updated_at": "2026-12-18T02:14:22Z"
   },
   {
    "category": "hacking",
@@ -22985,6 +23015,16 @@
      "date_iso": null,
      "date_text": "2026.09.16",
      "label": "과징금 취소소송 재판 시작, 선고는 2027년 1월 말 예정(기사 기재)"
+    },
+    {
+     "date_iso": "2025-05-19",
+     "date_text": "05.19",
+     "label": "민관합동조사단, SK텔레콤 침해사고 조사결과 2차 발표(과학기술정보통신부 보도자료)"
+    },
+    {
+     "date_iso": "2025-07-04",
+     "date_text": "07.04",
+     "label": "과학기술정보통신부, SK텔레콤 침해사고 최종 조사결과 발표(보도자료)"
     }
    ],
    "investigating": false,
@@ -23014,11 +23054,21 @@
      "publisher": "뉴스1",
      "title": "'유심 해킹' 1300억대 과징금 소송 시작…SKT 측 피해 가능성 없어",
      "url": "https://www.news1.kr/society/court-prosecution/6294330"
+    },
+    {
+     "publisher": "과학기술정보통신부",
+     "title": "민관합동조사단, SKT 침해사고 조사결과 2차 발표",
+     "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3185809"
+    },
+    {
+     "publisher": "과학기술정보통신부",
+     "title": "SK텔레콤 침해사고 최종 조사결과 발표",
+     "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3185964"
     }
    ],
    "target_text": "SK텔레콤 이용자(기사 기재)",
    "title": "유심 정보 유출 사고 및 과징금 취소소송",
-   "updated_at": "2026-11-11T12:31:37Z"
+   "updated_at": "2026-12-18T02:14:22Z"
   },
   {
    "category": "hacking",
@@ -23313,6 +23363,21 @@
      "date_iso": null,
      "date_text": "2026.10.22",
      "label": "국정감사 자료: 유심 교체 대상 중 미교체 8,004명, 이 중 4,719명은 보호서비스도 미가입(기사 기재)"
+    },
+    {
+     "date_iso": "2025-09-09",
+     "date_text": "09.09",
+     "label": "과학기술정보통신부, KT 침해사고 조사 착수 발표(보도자료)"
+    },
+    {
+     "date_iso": "2025-11-06",
+     "date_text": "11.06",
+     "label": "민관합동조사단, KT 침해사고 중간 조사결과 발표(과학기술정보통신부 보도자료)"
+    },
+    {
+     "date_iso": "2025-12-29",
+     "date_text": "12.29",
+     "label": "과학기술정보통신부, KT 침해사고 최종 조사결과 발표(보도자료)"
     }
    ],
    "investigating": false,
@@ -23342,11 +23407,26 @@
      "publisher": "포쓰저널",
      "title": "[국감] KT 해킹 피해자 4719명, 유심 교체도 보호서비스도 안 했다",
      "url": "http://www.4th.kr/news/articleView.html?idxno=2120265"
+    },
+    {
+     "publisher": "과학기술정보통신부",
+     "title": "과기정통부, KT 침해사고 신속하게 조사 착수한다.",
+     "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3186233"
+    },
+    {
+     "publisher": "과학기술정보통신부",
+     "title": "민관합동조사단, KT 침해사고 중간 조사결과 발표",
+     "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3186468"
+    },
+    {
+     "publisher": "과학기술정보통신부",
+     "title": "KT, LGU+ 침해사고 최종 조사결과 발표",
+     "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3186710"
     }
    ],
    "target_text": "KT 가입자(기사 기재)",
    "title": "불법 펨토셀 경유 침해로 가입자 정보 유출·소액결제 피해",
-   "updated_at": "2026-11-11T12:31:37Z"
+   "updated_at": "2026-12-18T02:14:22Z"
   },
   {
    "category": "insider",
@@ -23685,6 +23765,11 @@
      "date_iso": null,
      "date_text": "2026.06.10",
      "label": "개인정보보호위원회 전체회의에서 과징금 등 제재 의결(기사 기재)"
+    },
+    {
+     "date_iso": "2026-02-10",
+     "date_text": "02.10",
+     "label": "과학기술정보통신부, 쿠팡 침해사고 조사결과 발표(보도자료)"
     }
    ],
    "investigating": false,
@@ -23704,11 +23789,16 @@
      "publisher": "데일리안",
      "title": "\"3750만명 정보 유출에 조사 방해까지\"…쿠팡, 역대급 과징금 6247억(종합)",
      "url": "https://www.dailian.co.kr/news/view/1654937/3750%EB%A7%8C%EB%AA%85-%EC%A0%95%EB%B3%B4-%EC%9C%A0%EC%B6%9C-%EC%A1%B0%EC%82%AC-%EB%B0%A9%ED%95%B4%EA%B9%8C%EC%A7%80-2026"
+    },
+    {
+     "publisher": "과학기술정보통신부",
+     "title": "쿠팡 전 직원에 의한 정보통신망 침해사고 조사결과 발표",
+     "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3186874"
     }
    ],
    "target_text": "회원 3,322만2,472명, 비회원 정보주체 최소 433만8,368명(기사 기재)",
    "title": "전직 직원의 회원 정보 조회로 개인정보 유출, 2026년 6월 개인정보위 과징금 부과",
-   "updated_at": "2026-11-08T12:28:03Z"
+   "updated_at": "2026-12-18T02:14:22Z"
   },
   {
    "category": "hacking",

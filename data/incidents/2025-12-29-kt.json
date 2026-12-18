@@ -22,6 +22,21 @@
    "date_iso": null,
    "date_text": "2026.10.22",
    "label": "국정감사 자료: 유심 교체 대상 중 미교체 8,004명, 이 중 4,719명은 보호서비스도 미가입(기사 기재)"
+  },
+  {
+   "date_iso": "2025-09-09",
+   "date_text": "09.09",
+   "label": "과학기술정보통신부, KT 침해사고 조사 착수 발표(보도자료)"
+  },
+  {
+   "date_iso": "2025-11-06",
+   "date_text": "11.06",
+   "label": "민관합동조사단, KT 침해사고 중간 조사결과 발표(과학기술정보통신부 보도자료)"
+  },
+  {
+   "date_iso": "2025-12-29",
+   "date_text": "12.29",
+   "label": "과학기술정보통신부, KT 침해사고 최종 조사결과 발표(보도자료)"
   }
  ],
  "investigating": false,
@@ -51,9 +66,24 @@
    "publisher": "포쓰저널",
    "title": "[국감] KT 해킹 피해자 4719명, 유심 교체도 보호서비스도 안 했다",
    "url": "http://www.4th.kr/news/articleView.html?idxno=2120265"
+  },
+  {
+   "publisher": "과학기술정보통신부",
+   "title": "과기정통부, KT 침해사고 신속하게 조사 착수한다.",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3186233"
+  },
+  {
+   "publisher": "과학기술정보통신부",
+   "title": "민관합동조사단, KT 침해사고 중간 조사결과 발표",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3186468"
+  },
+  {
+   "publisher": "과학기술정보통신부",
+   "title": "KT, LGU+ 침해사고 최종 조사결과 발표",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3186710"
   }
  ],
  "target_text": "KT 가입자(기사 기재)",
  "title": "불법 펨토셀 경유 침해로 가입자 정보 유출·소액결제 피해",
- "updated_at": "2026-11-11T12:31:37Z"
+ "updated_at": "2026-12-18T02:14:22Z"
 }

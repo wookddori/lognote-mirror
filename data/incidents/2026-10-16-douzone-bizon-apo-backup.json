@@ -22,6 +22,11 @@
    "date_iso": "2026-10-25",
    "date_text": "10.25",
    "label": "과학기술정보통신부 민관합동조사단 구성, 회사 사과문 게시(기사 기재)"
+  },
+  {
+   "date_iso": "2026-10-26",
+   "date_text": "10.26",
+   "label": "과학기술정보통신부, 더존비즈온 침해사고 조사 착수 발표(보도자료)"
   }
  ],
  "investigating": true,
@@ -60,9 +65,14 @@
    "publisher": "비즈니스워치",
    "title": "더존비즈온 침해사고 발생…\"심려 끼쳐 깊이 사과\"",
    "url": "https://news.bizwatch.co.kr/article/mobile/2026/10/26/0014/"
+  },
+  {
+   "publisher": "과학기술정보통신부",
+   "title": "과기정통부, ㈜더존비즈온 침해사고 조사 착수",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3187887"
   }
  ],
  "target_text": "백업 서비스를 위탁한 고객사의 개인정보(기사 기재: 유출 가능성 정황)",
  "title": "APO 백업 서비스 백업 솔루션 취약점 악용 침해사고",
- "updated_at": "2026-11-11T12:31:37Z"
+ "updated_at": "2026-12-18T02:14:22Z"
 }

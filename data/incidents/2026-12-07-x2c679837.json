@@ -12,6 +12,11 @@
    "date_iso": "2026-12-07",
    "date_text": "12.07",
    "label": "LG CNS 입장문 발표, 계열사 임직원 클라우드PC 접속 일시 중단"
+  },
+  {
+   "date_iso": "2026-12-10",
+   "date_text": "12.10",
+   "label": "과학기술정보통신부, LG 계열사 대상 침해사고 조사 착수 발표(보도자료)"
   }
  ],
  "investigating": true,
@@ -51,9 +56,14 @@
    "publisher": "www.newspost.kr",
    "title": "LG CNS \"LG 계열사 클라우드PC 사이버 침해 정황\"",
    "url": "https://www.newspost.kr/news/articleView.html?idxno=228170"
+  },
+  {
+   "publisher": "과학기술정보통신부",
+   "title": "과기정통부, LG 계열사 대상 침해사고 조사 착수",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188086"
   }
  ],
  "target_text": "LG CNS가 일부 LG 계열사에 제공하는 클라우드PC(가상 데스크톱 인프라) 통합 관리 서버이다. (기사 기재)",
  "title": "LG CNS 계열사 클라우드PC 관리 서버 외부 침해 정황",
- "updated_at": "2026-12-07T23:05:25Z"
+ "updated_at": "2026-12-18T02:14:22Z"
 }

@@ -22,6 +22,16 @@
    "date_iso": null,
    "date_text": "2026.09.16",
    "label": "과징금 취소소송 재판 시작, 선고는 2027년 1월 말 예정(기사 기재)"
+  },
+  {
+   "date_iso": "2025-05-19",
+   "date_text": "05.19",
+   "label": "민관합동조사단, SK텔레콤 침해사고 조사결과 2차 발표(과학기술정보통신부 보도자료)"
+  },
+  {
+   "date_iso": "2025-07-04",
+   "date_text": "07.04",
+   "label": "과학기술정보통신부, SK텔레콤 침해사고 최종 조사결과 발표(보도자료)"
   }
  ],
  "investigating": false,
@@ -51,9 +61,19 @@
    "publisher": "뉴스1",
    "title": "'유심 해킹' 1300억대 과징금 소송 시작…SKT 측 피해 가능성 없어",
    "url": "https://www.news1.kr/society/court-prosecution/6294330"
+  },
+  {
+   "publisher": "과학기술정보통신부",
+   "title": "민관합동조사단, SKT 침해사고 조사결과 2차 발표",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3185809"
+  },
+  {
+   "publisher": "과학기술정보통신부",
+   "title": "SK텔레콤 침해사고 최종 조사결과 발표",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3185964"
   }
  ],
  "target_text": "SK텔레콤 이용자(기사 기재)",
  "title": "유심 정보 유출 사고 및 과징금 취소소송",
- "updated_at": "2026-11-11T12:31:37Z"
+ "updated_at": "2026-12-18T02:14:22Z"
 }

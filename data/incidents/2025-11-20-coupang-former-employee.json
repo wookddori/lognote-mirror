@@ -17,6 +17,11 @@
    "date_iso": null,
    "date_text": "2026.06.10",
    "label": "개인정보보호위원회 전체회의에서 과징금 등 제재 의결(기사 기재)"
+  },
+  {
+   "date_iso": "2026-02-10",
+   "date_text": "02.10",
+   "label": "과학기술정보통신부, 쿠팡 침해사고 조사결과 발표(보도자료)"
   }
  ],
  "investigating": false,
@@ -36,9 +41,14 @@
    "publisher": "데일리안",
    "title": "\"3750만명 정보 유출에 조사 방해까지\"…쿠팡, 역대급 과징금 6247억(종합)",
    "url": "https://www.dailian.co.kr/news/view/1654937/3750%EB%A7%8C%EB%AA%85-%EC%A0%95%EB%B3%B4-%EC%9C%A0%EC%B6%9C-%EC%A1%B0%EC%82%AC-%EB%B0%A9%ED%95%B4%EA%B9%8C%EC%A7%80-2026"
+  },
+  {
+   "publisher": "과학기술정보통신부",
+   "title": "쿠팡 전 직원에 의한 정보통신망 침해사고 조사결과 발표",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3186874"
   }
  ],
  "target_text": "회원 3,322만2,472명, 비회원 정보주체 최소 433만8,368명(기사 기재)",
  "title": "전직 직원의 회원 정보 조회로 개인정보 유출, 2026년 6월 개인정보위 과징금 부과",
- "updated_at": "2026-11-08T12:28:03Z"
+ "updated_at": "2026-12-18T02:14:22Z"
 }

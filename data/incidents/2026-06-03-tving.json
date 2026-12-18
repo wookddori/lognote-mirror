@@ -17,6 +17,11 @@
    "date_iso": "2025-09-03",
    "date_text": "9.3",
    "label": "민관합동조사 결과 발표, 대표이사 공식 사과 및 보상안 발표(기사 기재)"
+  },
+  {
+   "date_iso": "2026-09-03",
+   "date_text": "09.03",
+   "label": "과학기술정보통신부, 티빙 침해사고 조사결과 발표(보도자료)"
   }
  ],
  "investigating": true,
@@ -51,9 +56,14 @@
    "publisher": "www.sejungilbo.com",
    "title": "티빙, ID·CI·연락처 등 개인정보 유출...CJ그룹 보안관리 또 '도마'",
    "url": "https://www.sejungilbo.com/news/articleView.html?idxno=58671"
+  },
+  {
+   "publisher": "과학기술정보통신부",
+   "title": "티빙(TVING) 침해사고 조사결과 발표",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3187739"
   }
  ],
  "target_text": "티빙 회원 계정(활성·비활성·테스트 계정 포함)(기사 기재)",
  "title": "비인가 접근으로 회원 계정 정보 유출, 민관합동조사 결과 발표",
- "updated_at": "2026-11-11T13:42:08Z"
+ "updated_at": "2026-12-18T02:14:22Z"
 }
