@@ -32,6 +32,11 @@
    "date_iso": null,
    "date_text": "2026.10.22",
    "label": "유심 자동 업데이트 시작(기사 기재)"
+  },
+  {
+   "date_iso": "2025-12-29",
+   "date_text": "12.29",
+   "label": "과학기술정보통신부, KT·LG유플러스 침해사고 최종 조사결과 발표(보도자료)"
   }
  ],
  "investigating": true,
@@ -56,9 +61,14 @@
    "publisher": "테크M",
    "title": "LG유플러스 해킹 사실 여부 관련 국정감사 및 유심 보안 조치",
    "url": "https://www.techm.kr/news/articleView.html?idxno=156495"
+  },
+  {
+   "publisher": "과학기술정보통신부",
+   "title": "KT, LGU+ 침해사고 최종 조사결과 발표",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3186710"
   }
  ],
  "target_text": "임직원 및 협력사 직원(기사 기재)",
  "title": "내부 서버 접근통제 솔루션(APPM) 정보 유출 및 침해 정황 서버 폐기 수사",
- "updated_at": "2026-11-08T23:39:29Z"
+ "updated_at": "2026-12-18T03:09:26Z"
 }

@@ -12,6 +12,11 @@
    "date_iso": "2026-11-01",
    "date_text": "11.01",
    "label": "건설사 해킹 및 스마트홈 보안 관련 보도(기사 기재)"
+  },
+  {
+   "date_iso": "2026-11-11",
+   "date_text": "11.11",
+   "label": "과학기술정보통신부, GS건설 침해사고 직권조사 착수 발표(보도자료)"
   }
  ],
  "investigating": true,
@@ -31,9 +36,14 @@
    "publisher": "디지털타임스",
    "title": "우리 집, 과연 해킹서 안전할까?… 이름값 못하는 스마트홈의 역설",
    "url": "https://www.dt.co.kr/article/12092436"
+  },
+  {
+   "publisher": "과학기술정보통신부",
+   "title": "과기정통부, 지에스건설㈜ 침해사고 직권조사 착수",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3187955"
   }
  ],
  "target_text": "자이 아파트 커뮤니티 시설 예약관리시스템 이용 입주민 일부(기사 기재)",
  "title": "아파트 커뮤니티 예약시스템 외부 비정상 접근, 입주민 정보 유출 가능",
- "updated_at": "2026-11-11T13:42:08Z"
+ "updated_at": "2026-12-18T03:09:26Z"
 }
