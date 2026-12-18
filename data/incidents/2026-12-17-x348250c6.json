@@ -1,0 +1,44 @@
+{
+ "category": "unknown",
+ "confirmed_date": null,
+ "confirmed_text": "공주시는 온통대전과 동일한 운영대행사의 시스템에서 인공지능을 활용한 비정상적인 접근이 확인됐다고 밝혔다. 공주페이에서 개인정보 유출 의심 정황이 확인돼 공주시가 대응에 나섰다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-17",
+   "date_text": "12.17",
+   "label": "공주시, 공주페이 일부 서비스 긴급 중단 및 유출 여부 조사 중이라고 밝힘"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": null,
+ "leaked_items_text": "카드 정보가 담긴 파일이 외부로 전송된 흔적은 현재까지 확인되지 않았다. (기사 기재)",
+ "notices": [],
+ "org_name": "공주시(지역화폐 공주페이)",
+ "reported_date": "2026-12-17",
+ "response_text": "공주시는 일부 서비스를 긴급 중단하고 유출 여부 등을 조사하고 있으며, 카드 재발급 등을 지원할 계획이다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "public",
+ "sector_tags": [],
+ "slug": "2026-12-17-x348250c6",
+ "sources": [
+  {
+   "publisher": "news.kbs.co.kr",
+   "title": "‘공주페이’ 개인정보 유출 의심 정황…긴급 대응",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742088"
+  },
+  {
+   "publisher": "tjmbc.co.kr",
+   "title": "'공주페이'도 개인정보 유출 의심 정황⋯긴급 대응",
+   "url": "https://tjmbc.co.kr/NewsArticle/879597"
+  },
+  {
+   "publisher": "www.news1.kr",
+   "title": "'공주페이' 운영 시스템서 개인정보 유출 의심 정황…서비스 일부 중단",
+   "url": "https://www.news1.kr/local/daejeon-chungnam/6390606"
+  }
+ ],
+ "target_text": "공주시 지역화폐 '공주페이'와, 온통대전과 동일한 운영대행사의 시스템이 대상이다. (기사 기재)",
+ "title": "공주페이 운영대행사 시스템 AI 활용 비정상 접근, 개인정보 유출 여부 조사",
+ "updated_at": "2026-12-18T02:05:43Z"
+}

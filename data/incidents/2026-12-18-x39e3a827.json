@@ -1,0 +1,39 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "노원장애인자립생활센터어울림은 지난 15일 한국인터넷진흥원(KISA) 인터넷침해대응센터(KrCERT) 종합상황실 모니터링을 통해 홈페이지 해킹 정황을 전달받았고, 하루 뒤 홈페이지에 안내문을 게시해 사실을 공개했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-15",
+   "date_text": "12.15",
+   "label": "KISA KrCERT 종합상황실 모니터링을 통해 해킹 정황 전달받음"
+  },
+  {
+   "date_iso": "2026-12-16",
+   "date_text": "12.16",
+   "label": "홈페이지에 해킹 및 개인정보 유출 안내문 게시"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "성명, 이메일, 연락처 등",
+ "leaked_items_text": "가입 회원의 성명, 이메일, 연락처 등이 일치하는 것으로 최종 확인되고 있다고 기사에 기재되었다. (기사 기재)",
+ "notices": [],
+ "org_name": "노원장애인자립생활센터어울림",
+ "reported_date": "2026-12-18",
+ "response_text": "센터는 침해사고 확인 후 KISA '보호나라' 침해사고 신고 절차를 마쳤고, 현재 세부 피해 상황과 유출 내역을 파악하고 있다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "public",
+ "sector_tags": [],
+ "slug": "2026-12-18-x39e3a827",
+ "sources": [
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "해킹 피해 입은 노원장애인센터···경황없는 공지 속 대응 총력",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029284"
+  }
+ ],
+ "target_text": "노원장애인자립생활센터어울림 홈페이지 가입 회원 (기사 기재)",
+ "title": "노원장애인자립생활센터어울림 홈페이지 해킹으로 가입 회원 개인정보 유출",
+ "updated_at": "2026-12-18T02:05:42Z"
+}
