@@ -1,0 +1,54 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "모비릭스는 12월 8일경 외부인이 회사 시스템에 무단으로 접근한 사실과 개인정보 유출 및 추가 유출 가능성을 확인해 18일 공식 홈페이지에 안내했다 (기사 기재).",
+ "events": [
+  {
+   "date_iso": "2026-12-08",
+   "date_text": "12.08",
+   "label": "외부인이 모비릭스 시스템에 무단 접근한 것으로 파악됨(8일경)"
+  },
+  {
+   "date_iso": "2026-12-18",
+   "date_text": "12.18",
+   "label": "모비릭스가 공식 홈페이지에 개인정보 유출 안내 게시 및 보도"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "임직원 이름·회사 이메일, 게임 이용자 식별값",
+ "leaked_items_text": "임직원의 이름과 회사 이메일 주소, 게임 이용자 식별값이 유출된 것으로 확인됐다. 게임 이용자의 성명, 연락처, 결제 정보 등 추가 항목의 포함 여부는 공지문에 기재되지 않았다 (기사 기재).",
+ "notices": [],
+ "org_name": "모비릭스",
+ "reported_date": "2026-12-18",
+ "response_text": "모비릭스는 사고가 발생한 시스템과 유출된 접근 키의 사용을 중단하고 관계기관 신고 및 추가 조사를 진행하고 있다. 이용자에게 모비릭스·관계기관 사칭 연락에 주의할 것을 안내했고, 개인정보 침해 문의와 피해 구제를 위한 창구를 마련했으며, 추가 확인 내용은 공식 홈페이지로 안내할 방침이다 (기사 기재).",
+ "scale_short": "피해 인원·규모 미공개",
+ "scale_text": "구체적인 피해 인원과 유출 규모, 대상 게임은 공개되지 않았다 (기사 기재).",
+ "sector": "it",
+ "sector_tags": [],
+ "slug": "2026-12-18-x24589647",
+ "sources": [
+  {
+   "publisher": "zdnet.co.kr",
+   "title": "게임사 모비릭스, 외부 해킹에 개인정보 유출 …피해 규모 조사 중",
+   "url": "https://zdnet.co.kr/view/?no=20261218112521"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "모비릭스, 시스템 무단 접근···임직원 정보 ·게임 식별값 유출",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029329"
+  },
+  {
+   "publisher": "www.inven.co.kr",
+   "title": "[이슈] 모비릭스, 임직원 이름·이메일 등 개인정보 유출",
+   "url": "https://www.inven.co.kr/webzine/news/?news=324745"
+  },
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "게임사 모비릭스 해킹…임직원·게임 이용자 개인정보 유출",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210334"
+  }
+ ],
+ "target_text": "모비릭스 임직원과 게임 이용자 (기사 기재).",
+ "title": "모비릭스, 외부 해킹으로 임직원 정보·게임 이용자 식별값 유출",
+ "updated_at": "2026-12-20T23:55:09Z"
+}

@@ -1,0 +1,44 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "동성제약은 사내 파일서버의 랜섬웨어 감염을 14일 확인했고, 로그 분석 과정에서 4월 21일경 외부에서 권한 없이 파일서버에 접속해 고객 개인정보가 포함된 파일을 내려받은 사실을 파악해 18일 피해자들에게 공지했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-04-21",
+   "date_text": "4.21",
+   "label": "외부에서 권한 없이 파일서버에 접속해 고객 개인정보 포함 파일을 내려받은 것으로 파악됨"
+  },
+  {
+   "date_iso": "2026-12-14",
+   "date_text": "12.14",
+   "label": "사내 파일서버 랜섬웨어 감염 확인"
+  },
+  {
+   "date_iso": "2026-12-18",
+   "date_text": "12.18",
+   "label": "고객 개인정보 유출 사실을 피해자들에게 공지"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름·전화번호·안심번호·이메일·주소",
+ "leaked_items_text": "이름, 전화번호, 안심번호, 이메일, 주소 등 5개 항목이며 실제 유출 항목은 개인별로 다를 수 있다. (기사 기재)",
+ "notices": [],
+ "org_name": "동성제약",
+ "reported_date": "2026-12-19",
+ "response_text": "감염된 서버를 네트워크에서 격리하고 외부 접근을 차단했으며 사내 업무용 PC를 전수 점검했다. 한국인터넷진흥원(KISA)에 침해사고를 신고했고 개인정보보호위원회 신고 등 후속 조치를 진행 중이다. 정확한 침입 경로와 추가 피해 여부를 조사하고 있다. (기사 기재)",
+ "scale_short": "규모 미공개",
+ "scale_text": "전체 유출 규모와 영향 받은 고객 수는 공개되지 않았다. (기사 기재)",
+ "sector": "medical",
+ "sector_tags": [],
+ "slug": "2026-12-19-xd415ea3c",
+ "sources": [
+  {
+   "publisher": "www.boannews.com",
+   "title": "동성제약, 개인정보 유출... 랜섬웨어 감염 조사하다 8개월 전 유출도 확인",
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148110"
+  }
+ ],
+ "target_text": "동성제약의 고객 (기사 기재)",
+ "title": "동성제약 랜섬웨어 감염 조사 중 고객 개인정보 유출 확인",
+ "updated_at": "2026-12-20T23:55:38Z"
+}

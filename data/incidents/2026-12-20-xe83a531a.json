@@ -1,0 +1,49 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "제주신화월드 예약시스템에 외부 비인가 접근이 발생해 일부 고객의 개인정보가 유출됐을 가능성이 있으며, 2026년 12월 12일부터 13일 사이에 발생한 것으로 추정되고 13일 인지했다고 20일 공지했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-12",
+   "date_text": "12.12",
+   "label": "비인가 접근 추정 시작(12일~13일 사이)"
+  },
+  {
+   "date_iso": "2026-12-13",
+   "date_text": "12.13",
+   "label": "제주신화월드 사실 인지, 추가 유출 방지·보안 강화 조치 및 관계 당국 신고"
+  },
+  {
+   "date_iso": "2026-12-20",
+   "date_text": "12.20",
+   "label": "제주신화월드 고객 대상 공지 게시"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "성명·성별·이메일·휴대전화번호·멤버십 번호·예약 내역",
+ "leaked_items_text": "고객별로 다르며 성명, 성별, 이메일 주소, 휴대전화번호, 멤버십 번호, 예약 내역 등 6종이 포함될 수 있다. (기사 기재)",
+ "notices": [],
+ "org_name": "제주신화월드",
+ "reported_date": "2026-12-20",
+ "response_text": "제주신화월드는 인지 직후 추가 유출 방지와 보안 강화 조치를 시행하고 관계 당국에 신고했으며, 다른 고객의 개인정보에도 영향이 있었는지 조사를 계속 진행하고 있다. 또한 결제 사칭에 주의하도록 안내했고 고객 지원 창구에서 문의와 피해 접수를 받고 있다. (기사 기재)",
+ "scale_short": "일부 고객(구체적 인원 미공개)",
+ "scale_text": "일부 고객의 개인정보가 유출됐을 가능성이 있다고 기재했으며 구체적인 인원 수는 기사에 없다. (기사 기재)",
+ "sector": "leisure",
+ "sector_tags": [],
+ "slug": "2026-12-20-xe83a531a",
+ "sources": [
+  {
+   "publisher": "www.globale.co.kr",
+   "title": "제주신화월드, 예약 비인가 접근으로 개인정보 유출 가능성",
+   "url": "https://www.globale.co.kr/news/articleView.html?idxno=42370"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "제주신화월드, 개인정보 유출 가능성···성명·연락처·예약내역 등",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029394"
+  }
+ ],
+ "target_text": "제주신화월드 예약시스템을 이용한 일부 고객이다. (기사 기재)",
+ "title": "제주신화월드 예약시스템 비인가 접근, 고객 개인정보 유출 가능성",
+ "updated_at": "2026-12-20T23:56:06Z"
+}

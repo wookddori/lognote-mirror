@@ -1,0 +1,74 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "경희대학교는 12월 11일 오후 5시부터 11시 56분 사이 외부 관계자가 홈페이지와 학사·행정 포털 '인포21 시스템'에 비정상적인 방식으로 접속했고, 15일 오후 5시께 개인정보 유출 정황을 확인했다고 안내했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-11",
+   "date_text": "12.11",
+   "label": "외부 관계자가 오후 5시부터 11시 56분 사이 시스템에 비정상 접속"
+  },
+  {
+   "date_iso": "2026-12-12",
+   "date_text": "12.12",
+   "label": "국제캠퍼스 정보서비스 중단 시작(취약점 조치 및 NTP 설정 공지, 13일 오전 6시까지 11시간)"
+  },
+  {
+   "date_iso": "2026-12-15",
+   "date_text": "12.15",
+   "label": "오후 5시께 개인정보 유출 정황 확인, 웹메일 로그인 방식 변경 안내"
+  },
+  {
+   "date_iso": "2026-12-17",
+   "date_text": "12.17",
+   "label": "오후 6시부터 웹메일 로그인 방식 변경 적용"
+  },
+  {
+   "date_iso": "2026-12-18",
+   "date_text": "12.18",
+   "label": "개인정보 유출 사고 안내 공지 및 피해자 이메일 통지"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "주민등록번호, 성명, 연락처, ID, 암호화된 비밀번호 등",
+ "leaked_items_text": "성명, 사용자 아이디(ID), 암호화된 비밀번호, 휴대전화번호, 이메일 주소, 주민등록번호·외국인등록번호, 중복가입 확인 정보, 최근 로그인 IP 주소, 소속기관·소속 캠퍼스, 직장 전화번호, 신분 구분·직급 구분, 재직 상태·재직 구분이 유출 항목에 포함됐으며, 구성원별로 유출 항목은 다르다. (기사 기재)",
+ "notices": [],
+ "org_name": "경희대학교",
+ "reported_date": "2026-12-18",
+ "response_text": "경희대학교는 침투 경로와 공격 IP 접속을 차단했고, 서울경찰청 사이버수사대에 수사를 요청했으며 개인정보보호위원회, 교육부 사이버안전센터, 교육부에 신고했다. 18일 피해자 이메일 통지와 홈페이지 안내를 진행했고, 웹메일 로그인 방식을 17일 오후 6시부터 구글 공식 로그인 화면 인증으로 변경했다. (기사 기재)",
+ "scale_short": "피해 인원 미확인(조사 중)",
+ "scale_text": "전체 피해 인원과 유출 범위는 파악 중이며 기사에 수치는 기재되지 않았다. (기사 기재)",
+ "sector": "education",
+ "sector_tags": [],
+ "slug": "2026-12-18-x8d3536ee",
+ "sources": [
+  {
+   "publisher": "www.gukjenews.com",
+   "title": "경희대 포털서 주민등록번호 등 유출 …피해 규모 조사 중",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3786884"
+  },
+  {
+   "publisher": "www.topstarnews.net",
+   "title": "경희대 개인정보 유출 …대상 조회 방법?",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304308"
+  },
+  {
+   "publisher": "news-s.kr",
+   "title": "[속보] 경희대 개인정보 대량 유출 … 주민번호까지, 졸업생·유학생도 ...",
+   "url": "https://news-s.kr/view.html?id=L2612182321512b3d"
+  },
+  {
+   "publisher": "www.safetimes.co.kr",
+   "title": "경희대 개인정보 유출 … 졸업생·외국인 유학생도 피해",
+   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248766"
+  },
+  {
+   "publisher": "news.sbs.co.kr",
+   "title": "경희대서 개인정보 유출 사고…졸업생·유학생 정보도 유출",
+   "url": "https://news.sbs.co.kr/news/endPage.do?cooper=NAVER&news_id=N1008900269&plink=ORI"
+  }
+ ],
+ "target_text": "재학생, 졸업생, 외국인 유학생이 피해 대상에 포함된 것으로 알려졌다. (기사 기재)",
+ "title": "경희대학교 홈페이지·학사행정 포털(인포21) 개인정보 유출",
+ "updated_at": "2026-12-20T23:55:37Z"
+}

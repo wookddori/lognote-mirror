@@ -1,0 +1,39 @@
+{
+ "category": "unknown",
+ "confirmed_date": null,
+ "confirmed_text": "명지병원은 2026년 12월 18일 병원장 명의의 공지문을 통해 자사 모바일 프로그램에서 일부 환자의 검사목록(결과값 제외)과 예약일시 등이 유출된 사실을 확인했다고 밝혔다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-18",
+   "date_text": "12.18",
+   "label": "명지병원, 병원장 명의 개인정보 유출 사과 및 안내 공지문 게시"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "검사목록(결과값 제외), 예약일시 등",
+ "leaked_items_text": "검사목록(결과값 제외)과 예약일시 등이 유출된 것으로 기재되었다. (기사 기재)",
+ "notices": [],
+ "org_name": "명지병원",
+ "reported_date": "2026-12-19",
+ "response_text": "병원은 유출을 확인한 즉시 해당 프로그램의 접근을 차단하고 관계 기관에 신고했으며 원인을 조사 중이다. 유출 대상 환자에게는 개별적으로 상세 내용을 안내했고, 외부 연계 시스템 전반의 보안 재점검과 접근통제 및 모니터링 강화를 방침으로 밝혔다. (기사 기재)",
+ "scale_short": "일부 환자(인원 미기재)",
+ "scale_text": "기사에는 '일부 환자'로만 기재되어 있고 구체적인 인원 수는 기재되지 않았다. (기사 기재)",
+ "sector": "medical",
+ "sector_tags": [],
+ "slug": "2026-12-19-x6f37dd6d",
+ "sources": [
+  {
+   "publisher": "www.globale.co.kr",
+   "title": "명지병원, 모바일 프로그램서 '환자 검사목록' 등 개인정보 유출",
+   "url": "https://www.globale.co.kr/news/articleView.html?idxno=42350"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "명지병원, 일부 환자 검사목록·예약일시 유출 ···원인 조사 중",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029379"
+  }
+ ],
+ "target_text": "명지병원 모바일 프로그램을 통해 정보가 유출된 일부 환자이다. (기사 기재)",
+ "title": "명지병원 모바일 프로그램 환자 개인정보 유출",
+ "updated_at": "2026-12-20T23:55:11Z"
+}

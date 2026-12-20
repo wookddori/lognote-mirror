@@ -1,0 +1,44 @@
+{
+ "category": "vendor",
+ "confirmed_date": null,
+ "confirmed_text": "탈잉은 12월 10일 개인정보 유출 사실을 공지했고, 12월 11일 추가 확인된 피해 내용을 반영해 공지를 수정했다. 외부 데이터 분석 서비스 믹스패널(Mixpanel)의 보안 침해로 회원 개인정보가 유출됐다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-11-27",
+   "date_text": "11.27",
+   "label": "믹스패널 보안 침해로 인한 비인가 접근 시작(30일까지)"
+  },
+  {
+   "date_iso": "2026-12-10",
+   "date_text": "12.10",
+   "label": "탈잉 개인정보 유출 사실 공지"
+  },
+  {
+   "date_iso": "2026-12-11",
+   "date_text": "12.11",
+   "label": "추가 확인된 피해 내용 반영, 유출 대상자 101명으로 공지 수정"
+  }
+ ],
+ "investigating": false,
+ "leaked_items_short": "이름·이메일·휴대전화번호·생년월일 등 (비밀번호·결제정보 제외)",
+ "leaked_items_text": "회원 이름, 이메일, 휴대전화번호, 생년월일, 성별, 회사명, 회원번호, 접속 지역, 운영체제, 최종 로그인 정보가 유출됐다. 비밀번호, 결제정보, 주소는 유출 항목에 포함되지 않은 것으로 파악됐다. (기사 기재)",
+ "notices": [],
+ "org_name": "탈잉(Taling)",
+ "reported_date": "2026-12-20",
+ "response_text": "탈잉은 개인정보보호위원회에 사고를 신고하고 피해 회원들에게 관련 사실을 안내했다. (기사 기재)",
+ "scale_short": "회원 101명 (당초 85명)",
+ "scale_text": "유출 대상자는 당초 공지된 85명에서 101명으로 늘어났다. (기사 기재)",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-20-x3ba59e65",
+ "sources": [
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "탈잉, 외부 서비스 해킹으로 회원 101명 개인정보 유출",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210375"
+  }
+ ],
+ "target_text": "온라인 교육 플랫폼 탈잉(Taling)의 회원 101명이 유출 대상이다. (기사 기재)",
+ "title": "탈잉, 외부 데이터 분석 서비스 믹스패널 보안 침해로 회원 101명 개인정보 유출",
+ "updated_at": "2026-12-20T23:56:06Z"
+}
