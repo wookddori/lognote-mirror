@@ -1,0 +1,44 @@
+{
+ "category": "vendor",
+ "confirmed_date": null,
+ "confirmed_text": "신원불상자가 6월 4일 더존비즈온의 Bizbox Alpha를 공격해 이민정책연구원의 데이터가 반환된 정황이 확인됐고, 연구원은 이전 그룹웨어 사용자 개인정보가 유출됐을 가능성을 더존비즈온으로부터 통지받았다고 밝혔다 (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-06-04",
+   "date_text": "06.04",
+   "label": "더존비즈온 Bizbox Alpha 외부 공격 발생"
+  },
+  {
+   "date_iso": "2026-08-15",
+   "date_text": "08.15",
+   "label": "더존비즈온, KISA에 침해사고 신고 완료"
+  },
+  {
+   "date_iso": "2026-12-22",
+   "date_text": "12.22",
+   "label": "이민정책연구원, 유출 가능성 안내"
+  }
+ ],
+ "investigating": false,
+ "leaked_items_short": "로그인ID·이름·연락처·암호화 패스워드 등 11개 항목",
+ "leaked_items_text": "로그인ID, 메일ID, 이름, 전화번호, 휴대전화, 직급, 직책, 암호화된 패스워드, 부서이름, 회사이름, 사원번호 등 총 11개 항목이다 (기사 기재)",
+ "notices": [],
+ "org_name": "이민정책연구원",
+ "reported_date": "2026-12-22",
+ "response_text": "더존비즈온은 공격자 IP 차단과 보안 취약 API 호출 차단 등의 조치를 시행했고 8월 15일 한국인터넷진흥원(KISA)에 침해사고 신고를 완료했다. 연구원은 동일 비밀번호를 쓰는 다른 서비스의 비밀번호 즉시 변경과, 연구원·더존비즈온·금융·공공기관 사칭 전화·문자·이메일 및 불분명한 링크 주의를 당부했다 (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "public",
+ "sector_tags": [],
+ "slug": "2026-12-22-xf9755797",
+ "sources": [
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "이민정책연구원, 더존 비즈박스 알파 공격에 개인정보 유출 가능성",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029475"
+  }
+ ],
+ "target_text": "과거 사용하던 그룹웨어(Bizbox Alpha)의 이전 사용자(퇴직자 등)가 대상이다 (기사 기재)",
+ "title": "이민정책연구원 과거 그룹웨어(더존비즈온 Bizbox Alpha) 이전 사용자 개인정보 유출 가능성",
+ "updated_at": "2026-12-22T08:53:47Z"
+}

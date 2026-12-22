@@ -1,0 +1,69 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "한수원은 지난 17일 오후 7시50분께 정부 요청에 따른 보안 긴급 점검 과정에서 외부 공격자가 시스템의 인증 취약점을 통해 임직원 정보를 조회한 사실을 확인했다. 정보 유출은 지난 12일 오전 8시43분께 발생한 것으로 파악됐다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-12",
+   "date_text": "12.12",
+   "label": "전자조달 시스템에서 임직원 정보 유출 발생"
+  },
+  {
+   "date_iso": "2026-12-15",
+   "date_text": "12.15",
+   "label": "행정안전부 주관 위기관리 매뉴얼 우수사례 경진대회에서 대통령상 수상"
+  },
+  {
+   "date_iso": "2026-12-17",
+   "date_text": "12.17",
+   "label": "정부 요청 보안 긴급 점검 중 유출 사실 확인"
+  },
+  {
+   "date_iso": "2026-12-20",
+   "date_text": "12.20",
+   "label": "임직원 대상 개인정보 유출 안내 공지문 게시"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름, 사번, 소속 부서, 과거 내선번호",
+ "leaked_items_text": "이름, 사번, 소속 부서, 과거 내선번호가 유출됐다. 주민등록번호, 주소, 협력업체 정보, 원전 주요 기술정보는 유출되지 않은 것으로 파악됐다. (기사 기재)",
+ "notices": [],
+ "org_name": "한국수력원자력(한수원)",
+ "reported_date": "2026-12-20",
+ "response_text": "한수원은 공격 IP를 차단하고 관련 서비스를 중단했으며, 피해 임직원에게 유출 사실을 통보하고 관계기관에 신고했다. 현재 대외 서비스 전반의 보안 점검과 추가 피해 여부 조사를 진행하고 있다. 원전 제어망은 인터넷망과 물리적으로 분리된 폐쇄망으로 운영되어 원전 운영과 안전에는 영향이 없다고 밝혔다. (기사 기재)",
+ "scale_short": "전·현직 임직원 1만6993명",
+ "scale_text": "전·현직 임직원 1만6993명의 개인정보가 유출됐다. 일부 기사에는 약 1만7000명으로 표기됐다. (기사 기재)",
+ "sector": "public",
+ "sector_tags": [],
+ "slug": "2026-12-20-x2306d813",
+ "sources": [
+  {
+   "publisher": "www.megaeconomy.co.kr",
+   "title": "해킹당한 줄도 모르고 대통령상 받은 한수원…1만7000명 정보 유출",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065579011180813"
+  },
+  {
+   "publisher": "www.delighti.co.kr",
+   "title": "한수원, 사이버공격에 임직원 1만7000명 개인정보 유출 …원전망은 안전",
+   "url": "https://www.delighti.co.kr/news/articleView.html?idxno=127139"
+  },
+  {
+   "publisher": "news.tf.co.kr",
+   "title": "한수원, 해킹으로 임직원·퇴직자 1만6993명 개인정보 유출",
+   "url": "https://news.tf.co.kr/read/economy/2403397.htm"
+  },
+  {
+   "publisher": "hbnpress.com",
+   "title": "한수원, 외부 해킹에 전·현진 임직원 1만7000명 개인정보 유출 ....원전 ...",
+   "url": "https://hbnpress.com/news/view/1065571484703034"
+  },
+  {
+   "publisher": "news.tvchosun.com",
+   "title": "원전 운영 한수원도 뚫렸다…AI 해킹 넉 달 새 91배",
+   "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/21/2026122190040.html"
+  }
+ ],
+ "target_text": "한수원 전자조달 웹페이지 시스템(유자격공급자관리시스템)에 접근한 외부 공격자가 전·현직 임직원 정보를 조회했다. 해당 시스템은 인터넷망에 위치해 있다. (기사 기재)",
+ "title": "한국수력원자력 전자조달 시스템 해킹으로 전·현직 임직원 1만6993명 개인정보 유출",
+ "updated_at": "2026-12-22T08:53:30Z"
+}

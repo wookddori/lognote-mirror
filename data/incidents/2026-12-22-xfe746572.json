@@ -1,0 +1,44 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "리드앤톡(Read&Talk)은 11월 25일 외부의 불법 접근으로 서버 침해사고가 발생했으며, 사고 발생 22일 만인 12월 17일 해당 사실을 확인했다고 안내했다 (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-11-25",
+   "date_text": "11.25",
+   "label": "외부의 불법 접근으로 서버 침해사고 발생"
+  },
+  {
+   "date_iso": "2026-12-17",
+   "date_text": "12.17",
+   "label": "리드앤톡이 침해사고 사실 확인"
+  },
+  {
+   "date_iso": "2025-12-24",
+   "date_text": "12.24",
+   "label": "비밀번호 변경 기한(오후 11시 59분), 미변경 계정은 학습 프로그램 접속 제한 예정"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "아이디·등급·이름·이메일·휴대전화·암호화 비밀번호",
+ "leaked_items_text": "아이디, 회원 등급, 이름, 이메일, 휴대전화 번호, 암호화된 비밀번호 등 6개 항목이 침해사고와 관련된 회원 정보로 공개되었다 (기사 기재)",
+ "notices": [],
+ "org_name": "리드앤톡",
+ "reported_date": "2026-12-22",
+ "response_text": "회원들에게 12월 24일 오후 11시 59분까지 비밀번호를 변경하도록 요청했으며, 해당 시각까지 변경하지 않은 계정은 학습 프로그램 접속을 제한할 방침이다 (기사 기재)",
+ "scale_short": "피해 규모 미공개",
+ "scale_text": "전체 피해 회원 수와 실제 개인정보의 외부 반출 여부는 공개되지 않았다 (기사 기재)",
+ "sector": "education",
+ "sector_tags": [],
+ "slug": "2026-12-22-xfe746572",
+ "sources": [
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "영어교육 플랫폼 리드앤톡 해킹 사고…회원 개인정보 노출 우려",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210416"
+  }
+ ],
+ "target_text": "리드앤톡 학습 서비스 회원(학생, 교육센터 원장, 강사 등 이용자). 회원에 따라 관련 항목이 일부 다를 수 있다 (기사 기재)",
+ "title": "리드앤톡 서버 침해사고로 회원 개인정보 관련 6개 항목 노출",
+ "updated_at": "2026-12-22T08:53:48Z"
+}

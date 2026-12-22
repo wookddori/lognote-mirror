@@ -1,0 +1,69 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "현대차증권은 2026년 12월 18일 오후 11시 모바일 홈페이지 내 일반고객 서비스 항목에서 외부 침해사고가 발생했으며, 19일 오후 3시 30분 고객정보 유출 사실을 최종 확인했다고 21일 밝혔다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-18",
+   "date_text": "12.18",
+   "label": "모바일 홈페이지 일반고객 서비스 항목 해킹 발생(오후 11시), 오후 11시 30분 이상 접근 포착 및 IP 차단"
+  },
+  {
+   "date_iso": "2026-12-19",
+   "date_text": "12.19",
+   "label": "고객정보 유출 사실 최종 확인(오후 3시 30분)"
+  },
+  {
+   "date_iso": "2026-12-20",
+   "date_text": "12.20",
+   "label": "홈페이지 서비스 일시 중단(오후 2시 5분)"
+  },
+  {
+   "date_iso": "2026-12-21",
+   "date_text": "12.21",
+   "label": "현대차증권 유출 사실 공개"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "ID·계좌번호·성명·연락처·주소 등 11개 항목",
+ "leaked_items_text": "이용자 아이디, 계좌번호, 한글·영문 성명, 생년월일, 휴대전화번호, 자택전화번호, 자택주소, 이메일, 암호화된 실명확인번호 및 계좌비밀번호 등 11개 항목이며, 실제 유출 항목은 고객마다 다르다. (기사 기재)",
+ "notices": [],
+ "org_name": "현대차증권",
+ "reported_date": "2026-12-21",
+ "response_text": "사고 발생 30분 뒤인 18일 오후 11시 30분 비정상 접근을 포착해 해당 IP를 차단하고 관련 서비스 운영을 중단했다. 다른 시스템 전수 점검 등 보안 점검을 강화하고 있으며 금융감독원 등 관계기관에 신고했다. 고객에게 개별 안내를 하고 MTS와 홈페이지를 통해 개인별 유출 항목을 확인할 수 있도록 했으며 전담 상담센터를 개설했다. 실명확인번호와 계좌비밀번호는 복호화가 불가능한 방식으로 암호화되어 있고 현재까지 금전적 피해나 2차 피해는 확인되지 않았다고 밝혔다. 보상안은 최대한 빠른 시일 내에 마련할 예정이다. (기사 기재)",
+ "scale_short": "고객 1만9225명",
+ "scale_text": "고객 1만9225명의 개인정보가 유출되었다. (기사 기재)",
+ "sector": "finance",
+ "sector_tags": [],
+ "slug": "2026-12-21-x530f0a47",
+ "sources": [
+  {
+   "publisher": "www.consumernews.co.kr",
+   "title": "현대차증권도 해킹 사고 발생...1만9225명 고객 정보 유출",
+   "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=771054"
+  },
+  {
+   "publisher": "www.newsian.co.kr",
+   "title": "현대차증권, 고객 1만9225명 정보 유출 …\"비밀번호 암호화·피해 없어\"",
+   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103585"
+  },
+  {
+   "publisher": "www.mdtoday.co.kr",
+   "title": "현대차증권도 뚫렸다…계좌번호부터 암호화된 비밀번호까지 유출",
+   "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632968"
+  },
+  {
+   "publisher": "www.e-science.co.kr",
+   "title": "현대차증권, 고객 1만9225명 개인정보 유출 …홈페이지 긴급 점검 지속",
+   "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142801"
+  },
+  {
+   "publisher": "dealsite.co.kr",
+   "title": "현대차증권, 해킹 사고 발생…고객 1만9225명 정보 유출",
+   "url": "https://dealsite.co.kr/articles/175075"
+  }
+ ],
+ "target_text": "현대차증권 모바일 홈페이지 일반고객 서비스 이용 고객 (기사 기재)",
+ "title": "현대차증권 모바일 홈페이지 해킹 고객정보 유출",
+ "updated_at": "2026-12-22T08:53:30Z"
+}

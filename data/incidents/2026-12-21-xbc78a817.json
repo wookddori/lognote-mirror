@@ -1,0 +1,44 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "업스테이지는 외부 해킹 공격으로 고객 이메일, 결제 내역, 카드번호 마지막 4자리 및 유효기간 등이 유출된 사실을 확인하고 지난주 고객사들에게 통지했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-11",
+   "date_text": "12.11",
+   "label": "내부 업무용 로그에 저장된 고객 개인정보 일부가 외부로 유출된 것으로 파악됨"
+  },
+  {
+   "date_iso": "2026-12-15",
+   "date_text": "12.15",
+   "label": "신원 미상의 해커가 사내 운영용 사이트를 통해 내부 시스템에 접근한 사실을 발견"
+  },
+  {
+   "date_iso": "2026-12-21",
+   "date_text": "12.21",
+   "label": "MTN 취재를 통해 사고 내용 보도"
+  }
+ ],
+ "investigating": false,
+ "leaked_items_short": "이메일, 결제 내역, 카드번호 끝 4자리·유효기간, 일부 소속·ID",
+ "leaked_items_text": "고객 이메일, 결제 내역, 카드번호 마지막 4자리, 카드 유효기간이 유출되었고, 일부 고객은 소속과 회원 아이디(ID)도 유출되었다. (기사 기재)",
+ "notices": [],
+ "org_name": "업스테이지",
+ "reported_date": "2026-12-21",
+ "response_text": "업스테이지는 침입 경로와 공격자의 접근 권한을 차단하고 한국인터넷진흥원(KISA)과 개인정보보호위원회에 신고했으며, 재발 방지를 위한 보안 강화 조치를 진행 중이라고 밝혔다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "it",
+ "sector_tags": [],
+ "slug": "2026-12-21-xbc78a817",
+ "sources": [
+  {
+   "publisher": "news.mtn.co.kr",
+   "title": "[단독] '국가대표 AI'도 뚫렸다…업스테이지, 고객 개인정보 유출",
+   "url": "https://news.mtn.co.kr/article/2026122118533632423"
+  }
+ ],
+ "target_text": "업스테이지 고객 및 고객사. 일부 고객은 소속과 회원 아이디(ID)도 유출됐다. (기사 기재)",
+ "title": "업스테이지 외부 해킹으로 고객 이메일·결제 내역 등 개인정보 유출",
+ "updated_at": "2026-12-22T08:53:31Z"
+}

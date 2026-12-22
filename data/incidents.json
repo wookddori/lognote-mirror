@@ -3,6 +3,785 @@
   {
    "category": "hacking",
    "confirmed_date": null,
+   "confirmed_text": "리드앤톡(Read&Talk)은 11월 25일 외부의 불법 접근으로 서버 침해사고가 발생했으며, 사고 발생 22일 만인 12월 17일 해당 사실을 확인했다고 안내했다 (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-11-25",
+     "date_text": "11.25",
+     "label": "외부의 불법 접근으로 서버 침해사고 발생"
+    },
+    {
+     "date_iso": "2026-12-17",
+     "date_text": "12.17",
+     "label": "리드앤톡이 침해사고 사실 확인"
+    },
+    {
+     "date_iso": "2025-12-24",
+     "date_text": "12.24",
+     "label": "비밀번호 변경 기한(오후 11시 59분), 미변경 계정은 학습 프로그램 접속 제한 예정"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "아이디·등급·이름·이메일·휴대전화·암호화 비밀번호",
+   "leaked_items_text": "아이디, 회원 등급, 이름, 이메일, 휴대전화 번호, 암호화된 비밀번호 등 6개 항목이 침해사고와 관련된 회원 정보로 공개되었다 (기사 기재)",
+   "notices": [],
+   "org_name": "리드앤톡",
+   "reported_date": "2026-12-22",
+   "response_text": "회원들에게 12월 24일 오후 11시 59분까지 비밀번호를 변경하도록 요청했으며, 해당 시각까지 변경하지 않은 계정은 학습 프로그램 접속을 제한할 방침이다 (기사 기재)",
+   "scale_short": "피해 규모 미공개",
+   "scale_text": "전체 피해 회원 수와 실제 개인정보의 외부 반출 여부는 공개되지 않았다 (기사 기재)",
+   "sector": "education",
+   "sector_tags": [],
+   "slug": "2026-12-22-xfe746572",
+   "sources": [
+    {
+     "publisher": "www.dailysecu.com",
+     "title": "영어교육 플랫폼 리드앤톡 해킹 사고…회원 개인정보 노출 우려",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210416"
+    }
+   ],
+   "target_text": "리드앤톡 학습 서비스 회원(학생, 교육센터 원장, 강사 등 이용자). 회원에 따라 관련 항목이 일부 다를 수 있다 (기사 기재)",
+   "title": "리드앤톡 서버 침해사고로 회원 개인정보 관련 6개 항목 노출",
+   "updated_at": "2026-12-22T08:53:48Z"
+  },
+  {
+   "category": "vendor",
+   "confirmed_date": null,
+   "confirmed_text": "신원불상자가 6월 4일 더존비즈온의 Bizbox Alpha를 공격해 이민정책연구원의 데이터가 반환된 정황이 확인됐고, 연구원은 이전 그룹웨어 사용자 개인정보가 유출됐을 가능성을 더존비즈온으로부터 통지받았다고 밝혔다 (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-06-04",
+     "date_text": "06.04",
+     "label": "더존비즈온 Bizbox Alpha 외부 공격 발생"
+    },
+    {
+     "date_iso": "2026-08-15",
+     "date_text": "08.15",
+     "label": "더존비즈온, KISA에 침해사고 신고 완료"
+    },
+    {
+     "date_iso": "2026-12-22",
+     "date_text": "12.22",
+     "label": "이민정책연구원, 유출 가능성 안내"
+    }
+   ],
+   "investigating": false,
+   "leaked_items_short": "로그인ID·이름·연락처·암호화 패스워드 등 11개 항목",
+   "leaked_items_text": "로그인ID, 메일ID, 이름, 전화번호, 휴대전화, 직급, 직책, 암호화된 패스워드, 부서이름, 회사이름, 사원번호 등 총 11개 항목이다 (기사 기재)",
+   "notices": [],
+   "org_name": "이민정책연구원",
+   "reported_date": "2026-12-22",
+   "response_text": "더존비즈온은 공격자 IP 차단과 보안 취약 API 호출 차단 등의 조치를 시행했고 8월 15일 한국인터넷진흥원(KISA)에 침해사고 신고를 완료했다. 연구원은 동일 비밀번호를 쓰는 다른 서비스의 비밀번호 즉시 변경과, 연구원·더존비즈온·금융·공공기관 사칭 전화·문자·이메일 및 불분명한 링크 주의를 당부했다 (기사 기재)",
+   "scale_short": null,
+   "scale_text": null,
+   "sector": "public",
+   "sector_tags": [],
+   "slug": "2026-12-22-xf9755797",
+   "sources": [
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "이민정책연구원, 더존 비즈박스 알파 공격에 개인정보 유출 가능성",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029475"
+    }
+   ],
+   "target_text": "과거 사용하던 그룹웨어(Bizbox Alpha)의 이전 사용자(퇴직자 등)가 대상이다 (기사 기재)",
+   "title": "이민정책연구원 과거 그룹웨어(더존비즈온 Bizbox Alpha) 이전 사용자 개인정보 유출 가능성",
+   "updated_at": "2026-12-22T08:53:47Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "뷰리드는 지난달 26일 마캉스 서버에 대한 외부의 불법적인 접근으로 일부 회원의 개인정보가 유출된 사실을 확인하고 같은 날 오후 5시 47분 접근 경로를 차단했다 (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-11-26",
+     "date_text": "11.26",
+     "label": "오전 3시 40분부터 낮 12시 43분까지 로그 조회 기능 접근 제한을 우회한 외부 접근으로 로그 파일 유출"
+    },
+    {
+     "date_iso": "2026-11-26",
+     "date_text": "11.26",
+     "label": "오후 4시 18분 회사 인지"
+    },
+    {
+     "date_iso": "2026-11-26",
+     "date_text": "11.26",
+     "label": "오후 5시 47분 접근 경로 차단 및 로그 조회 기능 제거"
+    },
+    {
+     "date_iso": "2026-12-22",
+     "date_text": "12.22",
+     "label": "뷰리드가 유출 사실과 확인 내용을 안내"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "휴대폰 번호, 이메일 주소",
+   "leaked_items_text": "휴대폰 번호, 이메일 주소 등 2종이며 계정(아이디·비밀번호) 정보는 유출되지 않았다고 회사가 밝혔다 (기사 기재)",
+   "notices": [],
+   "org_name": "뷰리드(마캉스)",
+   "reported_date": "2026-12-22",
+   "response_text": "지난달 26일 오후 4시 18분 인지, 오후 5시 47분 접근 제한 우회 경로를 차단하고 로그 조회 기능을 운영 서버에서 제거했다. 추가 확인 사항은 확인되는 대로 안내하겠다고 밝혔고, 사칭 문자·메일 링크 클릭 주의와 한국인터넷진흥원 또는 카카오톡 '보호나라' 채널 신고를 당부했다 (기사 기재)",
+   "scale_short": "일부 회원(인원 미기재)",
+   "scale_text": "기사에 유출 규모(인원)는 기재되지 않았고 일부 회원으로 표기됐다 (기사 기재)",
+   "sector": "leisure",
+   "sector_tags": [],
+   "slug": "2026-12-22-xad00c84b",
+   "sources": [
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "뷰리드, 마캉스 개인정보 유출 ···로그 파일서 번호·메일 노출",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029472"
+    }
+   ],
+   "target_text": "마캉스 일부 회원 (기사 기재)",
+   "title": "뷰리드 마캉스 서버 외부 불법 접근 회원 개인정보 유출",
+   "updated_at": "2026-12-22T08:53:47Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "운영사는 2026년 12월 6일 23시 30분경 외부의 비인가 접근으로 보안 침해사고를 인지했다고 밝혔다. 개인정보가 실제로 유출되었는지와 정확한 피해 범위는 조사 중이라고 했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-06",
+     "date_text": "12.06",
+     "label": "외부 비인가 접근으로 보안 침해사고 인지(23시 30분경)"
+    },
+    {
+     "date_iso": "2026-12-09",
+     "date_text": "12.09",
+     "label": "'버그 수정 및 보안 강화' 앱 업데이트 배포"
+    },
+    {
+     "date_iso": "2026-12-15",
+     "date_text": "12.15",
+     "label": "구글 플레이에 이용자가 개인정보 유출 및 보이스피싱 전화 수신 리뷰 게시"
+    },
+    {
+     "date_iso": "2026-12-18",
+     "date_text": "12.18",
+     "label": "회사가 해당 리뷰에 사과 답글 게시"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "아이디, 닉네임, 휴대전화 번호, 암호화된 비밀번호",
+   "leaked_items_text": "사과문이 밝힌 대상 항목은 회원의 아이디, 닉네임, 휴대전화 번호, 암호화된 비밀번호이다. (기사 기재)",
+   "notices": [],
+   "org_name": "엘에스이노베이션(마통)",
+   "reported_date": "2026-12-21",
+   "response_text": "회사는 침해사고를 한국인터넷진흥원(KISA)에, 유출 사실을 개인정보보호위원회에 신고하고 수사 의뢰를 했다고 밝혔다. 12월 9일 '버그 수정 및 보안 강화' 업데이트를 내놓았고, 회원에게 비밀번호 변경을 권고했다. 유출이 확인되었거나 가능성이 있는 회원에게는 개별 안내하겠다고 밝혔다. (기사 기재)",
+   "scale_short": "회원 수·유출 대상자 수 미공개(구글 플레이 100만 회 이상 설치)",
+   "scale_text": "회사가 밝힌 정확한 회원 수와 유출 대상자 수는 사과문에 나오지 않는다. 구글 플레이 기준 내려받기 수는 100만 회를 넘었다. (기사 기재)",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-21-xf4ee7e19",
+   "sources": [
+    {
+     "publisher": "www.thepublic.kr",
+     "title": "100만 내려받은 마사지앱 '마통' 해킹… 회원 휴대전화 번호 등 유출 우...",
+     "url": "https://www.thepublic.kr/news/articleView.html?idxno=332407"
+    }
+   ],
+   "target_text": "마사지 예약 앱 '마통' 회원 (기사 기재)",
+   "title": "마사지 예약 앱 '마통' 외부 비인가 접근, 회원 정보 유출 가능성",
+   "updated_at": "2026-12-22T08:53:46Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "한국산업인력공단은 2026년 12월 18일 오전 9시 42분경 NCS 및 직무능력은행 누리집에서 외부 공격자가 정상적인 인증 절차를 거치지 않고 이용자 개인정보에 접근을 시도한 정황을 확인했다고 21일 밝혔다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-18",
+     "date_text": "12.18",
+     "label": "외부 공격자의 비인가 개인정보 접근 시도 정황 확인, IP 및 비정상 접속 경로 차단"
+    },
+    {
+     "date_iso": "2026-12-20",
+     "date_text": "12.20",
+     "label": "유출 대상자 전원에게 문자메시지·이메일로 개별 통지 및 홈페이지 안내문 게시"
+    },
+    {
+     "date_iso": "2026-12-21",
+     "date_text": "12.21",
+     "label": "공단이 유출 사실과 조사 결과 공개"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "아이디·이름·생년월일·주소·연락처 등 9개 항목",
+   "leaked_items_text": "아이디, 이름, 성별, 생년월일, 이메일, 주소, 전화번호, 휴대전화번호, 직책 등 9개 항목이며 이용자별로 3개에서 9개 항목이 유출됐다. 주민등록번호 등 고유식별정보와 개인정보 보호법상 민감정보는 유출되지 않은 것으로 확인됐다. (기사 기재)",
+   "notices": [],
+   "org_name": "한국산업인력공단",
+   "reported_date": "2026-12-21",
+   "response_text": "공단은 공격자의 IP 주소와 비정상 접속 경로를 차단하고 관계 기관과 조사에 착수했다. 20일 유출 대상자 전원에게 문자메시지와 이메일로 개별 통지했고 두 홈페이지에 유출 경위, 피해 예방 방법, 피해 접수 및 문의처 등을 담은 안내문을 게시했다. 비상대응본부를 설치해 고용노동부 등 관계 기관과 구체적인 경위와 추가 피해 여부를 조사하고 있다. 이사장은 사과하고 개인정보 보호 및 정보보안 관리체계를 강화하겠다고 밝혔다. (기사 기재)",
+   "scale_short": "이용자 8만839명",
+   "scale_text": "현재까지 확인된 유출 피해자는 8만839명이다. (기사 기재)",
+   "sector": "public",
+   "sector_tags": [],
+   "slug": "2026-12-21-xecfb5543",
+   "sources": [
+    {
+     "publisher": "www.thepublic.kr",
+     "title": "산업인력공단도 뚫렸다… 8만 839명 이름·주소·휴대전화번호 등 유출",
+     "url": "https://www.thepublic.kr/news/articleView.html?idxno=332499"
+    },
+    {
+     "publisher": "www.delighti.co.kr",
+     "title": "한국산업인력공단 누리집 해킹…고객 8만839명 개인정보 유출",
+     "url": "https://www.delighti.co.kr/news/articleView.html?idxno=127169"
+    }
+   ],
+   "target_text": "공단이 운영하는 국가직무능력표준(NCS) 및 직무능력은행 홈페이지 이용자 (기사 기재)",
+   "title": "한국산업인력공단 NCS·직무능력은행 홈페이지 해킹으로 이용자 8만839명 개인정보 유출",
+   "updated_at": "2026-12-22T08:53:32Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "디엘티파트너스가 운영하는 커플앱 '비트윈'의 데이터 저장소에 외부 공격자가 무단 접근하여 일부 이용자의 개인정보가 유출되었다. 유출은 15일 오후 1시경부터 오후 5시경 사이에 발생했으며 회사는 같은 날 오후 2시 24분 이를 인지했다(기사 기재).",
+   "events": [
+    {
+     "date_iso": "2026-12-15",
+     "date_text": "12.15",
+     "label": "유출 발생(오후 1시~5시경), 오후 2시 24분 회사 인지, 공격자 접속 IP 및 저장소 외부 접근 차단"
+    },
+    {
+     "date_iso": "2026-12-16",
+     "date_text": "12.16",
+     "label": "한국인터넷진흥원(KISA) 신고"
+    },
+    {
+     "date_iso": "2026-12-21",
+     "date_text": "12.21",
+     "label": "디엘티파트너스 안내문 공지 및 보도"
+    }
+   ],
+   "investigating": false,
+   "leaked_items_short": "계정 상태, 서비스 이용 및 구매현황",
+   "leaked_items_text": "유출된 개인정보 항목은 계정 상태, 서비스 이용 및 구매현황이다(기사 기재).",
+   "notices": [],
+   "org_name": "디엘티파트너스(비트윈)",
+   "reported_date": "2026-12-21",
+   "response_text": "회사는 사고 당일인 15일 공격자 접속 IP와 유출된 저장소의 외부 접근을 차단했고, 16일 한국인터넷진흥원(KISA)에 신고했다. 해당 이용자에게 이메일로 개별 안내를 발송했으며 이메일을 받지 못한 이용자를 위해 공지를 게시했다. 유출 여부는 비트윈 고객 지원 센터 이메일 문의로 확인할 수 있다(기사 기재).",
+   "scale_short": "일부 이용자(인원 미공개)",
+   "scale_text": "유출은 일부 이용자에 한해 발생했으며 구체적인 인원 수는 기사에 기재되지 않았다(기사 기재).",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-21-xcb11082b",
+   "sources": [
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "디엘티파트너스, 비트윈 개인정보 유출 ···계정·이용현황 노출",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029416"
+    }
+   ],
+   "target_text": "커플앱 '비트윈'의 일부 이용자(기사 기재).",
+   "title": "디엘티파트너스 커플앱 '비트윈' 외부 공격으로 일부 이용자 개인정보 유출",
+   "updated_at": "2026-12-22T08:53:30Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "호스팅케이알 운영사 메가존은 2026년 12월 21일 고객들에게 개인정보 유출 사실을 안내하는 통지 메일을 발송했다. 회사는 12월 17일 외부의 불법적인 접근 시도를 인지하고 해당 IP의 접속 경로를 차단했으며, 이후 조사에서 도메인 소유자·관리자 변경을 신청한 일부 고객의 정보가 외부로 유출된 사실을 확인했다. 유출 추정 시점은 12월 17일이다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-17",
+     "date_text": "12.17",
+     "label": "외부의 불법적인 접근 시도 인지 및 해당 IP 접속 경로 차단, 유출 추정 시점"
+    },
+    {
+     "date_iso": "2026-12-21",
+     "date_text": "12.21",
+     "label": "고객 대상 개인정보 유출 통지 메일 발송"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름, 이메일, 도메인명",
+   "leaked_items_text": "유출된 항목은 이름, 이메일, 도메인명이다. 회사는 전화번호, 계좌번호, 비밀번호는 유출되지 않았다고 밝혔다. (기사 기재)",
+   "notices": [],
+   "org_name": "호스팅케이알(메가존)",
+   "reported_date": "2026-12-21",
+   "response_text": "회사는 공격자 IP를 차단하고 API 취약점에 대한 긴급 보안 패치를 적용했으며, 관계 기관 신고와 원인 분석을 진행하고 있다고 밝혔다. 고객에게는 사칭 이메일 주의, 출처 불분명 링크 클릭 및 계정 정보 입력 자제, 도메인 잠금(Lock) 설정을 권고했다. (기사 기재)",
+   "scale_short": "변경 신청 일부 고객(수 미공개)",
+   "scale_text": "도메인 소유자·관리자 변경을 신청한 일부 고객이며, 피해 고객 수는 통지 메일에 공개되지 않았다. (기사 기재)",
+   "sector": "it",
+   "sector_tags": [],
+   "slug": "2026-12-21-xbe253b23",
+   "sources": [
+    {
+     "publisher": "news-s.kr",
+     "title": "[단독] 호스팅케이알 개인정보 유출 , 이름·이메일·도메인명 털렸다",
+     "url": "https://news-s.kr/view.html?id=L261221113226033b"
+    }
+   ],
+   "target_text": "도메인 소유자·관리자 변경을 신청한 호스팅케이알 일부 고객이다. (기사 기재)",
+   "title": "호스팅케이알 도메인 변경 신청 고객 정보 유출",
+   "updated_at": "2026-12-22T08:53:30Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "업스테이지는 외부 해킹 공격으로 고객 이메일, 결제 내역, 카드번호 마지막 4자리 및 유효기간 등이 유출된 사실을 확인하고 지난주 고객사들에게 통지했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-11",
+     "date_text": "12.11",
+     "label": "내부 업무용 로그에 저장된 고객 개인정보 일부가 외부로 유출된 것으로 파악됨"
+    },
+    {
+     "date_iso": "2026-12-15",
+     "date_text": "12.15",
+     "label": "신원 미상의 해커가 사내 운영용 사이트를 통해 내부 시스템에 접근한 사실을 발견"
+    },
+    {
+     "date_iso": "2026-12-21",
+     "date_text": "12.21",
+     "label": "MTN 취재를 통해 사고 내용 보도"
+    }
+   ],
+   "investigating": false,
+   "leaked_items_short": "이메일, 결제 내역, 카드번호 끝 4자리·유효기간, 일부 소속·ID",
+   "leaked_items_text": "고객 이메일, 결제 내역, 카드번호 마지막 4자리, 카드 유효기간이 유출되었고, 일부 고객은 소속과 회원 아이디(ID)도 유출되었다. (기사 기재)",
+   "notices": [],
+   "org_name": "업스테이지",
+   "reported_date": "2026-12-21",
+   "response_text": "업스테이지는 침입 경로와 공격자의 접근 권한을 차단하고 한국인터넷진흥원(KISA)과 개인정보보호위원회에 신고했으며, 재발 방지를 위한 보안 강화 조치를 진행 중이라고 밝혔다. (기사 기재)",
+   "scale_short": null,
+   "scale_text": null,
+   "sector": "it",
+   "sector_tags": [],
+   "slug": "2026-12-21-xbc78a817",
+   "sources": [
+    {
+     "publisher": "news.mtn.co.kr",
+     "title": "[단독] '국가대표 AI'도 뚫렸다…업스테이지, 고객 개인정보 유출",
+     "url": "https://news.mtn.co.kr/article/2026122118533632423"
+    }
+   ],
+   "target_text": "업스테이지 고객 및 고객사. 일부 고객은 소속과 회원 아이디(ID)도 유출됐다. (기사 기재)",
+   "title": "업스테이지 외부 해킹으로 고객 이메일·결제 내역 등 개인정보 유출",
+   "updated_at": "2026-12-22T08:53:31Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "여행 플랫폼 투어비스(운영사 타이드스퀘어)가 외부 공격으로 고객 개인정보가 유출된 사실을 확인하고 21일 피해 고객에게 안내 메일을 발송했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-17",
+     "date_text": "12.17",
+     "label": "오후 11시경 외부 공격 시작, 보안 취약점을 이용해 로그인 확인 절차를 우회"
+    },
+    {
+     "date_iso": "2026-12-18",
+     "date_text": "12.18",
+     "label": "오전 0시 41분경 유출 인지, 서버 일시 중단 및 공격 경로 차단"
+    },
+    {
+     "date_iso": "2026-12-18",
+     "date_text": "12.18",
+     "label": "오전 5시 30분경 공격 종료(약 6시간 30분간 지속)"
+    },
+    {
+     "date_iso": "2026-12-21",
+     "date_text": "12.21",
+     "label": "피해 고객에게 안내 메일 발송"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름·ID·회원번호·휴대전화번호·이메일·회원 상태",
+   "leaked_items_text": "이름, 아이디(ID), 회원번호, 휴대전화번호, 이메일 주소, 회원 상태 등 6개 항목이다. 결제 정보와 신용카드 정보 등은 유출되지 않았다고 회사는 밝혔다. (기사 기재)",
+   "notices": [],
+   "org_name": "타이드스퀘어(투어비스)",
+   "reported_date": "2026-12-21",
+   "response_text": "회사는 18일 오전 0시 41분경 유출을 인지한 직후 관련 서버를 일시 중단하고 공격 경로를 차단했다. 공격 기간에 발급된 로그인 정보를 모두 무효화하고 공격 IP를 차단했으며, 취약점 개선과 추가 피해 모니터링을 진행 중이다. 개인정보보호위원회와 한국인터넷진흥원(KISA)에 신고했고 피해 고객에게 메일로 통지했다. 스미싱·보이스피싱 등 2차 피해 주의와 비밀번호 변경을 안내했다. (기사 기재)",
+   "scale_short": "피해 규모 미공개",
+   "scale_text": "피해 규모는 공개되지 않았다. 투어비스는 카카오, 네이버, SK텔레콤 등 외부 플랫폼과 제휴해 여행 서비스를 제공하고 있다고 기사에 기재되어 있다. (기사 기재)",
+   "sector": "leisure",
+   "sector_tags": [],
+   "slug": "2026-12-21-xb425f156",
+   "sources": [
+    {
+     "publisher": "www.boannews.com",
+     "title": "[단독] 여행 플랫폼 ‘투어비스’, 보안 취약점 악용 공격으로 고객 개인정보 유출",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=148132"
+    }
+   ],
+   "target_text": "투어비스(운영사 타이드스퀘어) 고객 (기사 기재)",
+   "title": "여행 플랫폼 투어비스 외부 공격으로 고객 개인정보 유출",
+   "updated_at": "2026-12-22T08:53:47Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "마통은 2026년 12월 6일 오후 11시 30분경 외부의 비인가 접근에 따른 서비스 무단 접근 정황을 인지했으며, 실제 개인정보 유출 여부와 정확한 피해 범위를 조사 중이다 (기사 기재).",
+   "events": [
+    {
+     "date_iso": "2026-12-06",
+     "date_text": "12.06",
+     "label": "서비스 무단 접근 정황 인지(오후 11시 30분경)"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "아이디, 닉네임, 휴대전화 번호, 암호화된 비밀번호",
+   "leaked_items_text": "개인정보 대상 항목은 회원의 아이디, 닉네임, 휴대전화 번호, 암호화된 비밀번호 등 4종이다 (기사 기재).",
+   "notices": [],
+   "org_name": "마통",
+   "reported_date": "2026-12-21",
+   "response_text": "마통은 인지 직후 비상 대응체계를 가동해 공격 IP와 비정상 접근을 차단하고 시스템 접근 통제를 강화했다. 한국인터넷진흥원(KISA)에 침해사고를, 개인정보보호위원회에 개인정보 유출 사실을 신고했고 수사 의뢰와 관계기관 협조 절차에 들어갔다. 유출이 확인됐거나 가능성이 있는 회원에게는 개별 안내를 진행하며, 새 비밀번호로 변경할 것을 권고했다 (기사 기재).",
+   "scale_short": null,
+   "scale_text": null,
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-21-x8e837a16",
+   "sources": [
+    {
+     "publisher": "www.globale.co.kr",
+     "title": "마통, 외부 비인가 접근으로 보안 침해사고···제휴점 사칭·협박성 피...",
+     "url": "https://www.globale.co.kr/news/articleView.html?idxno=42397"
+    }
+   ],
+   "target_text": "마통 회원 (기사 기재).",
+   "title": "마통 서비스 무단 접근 침해사고",
+   "updated_at": "2026-12-22T08:53:32Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "전북특별자치도는 12월 18일 오후 8시 53분께 산하 공공기관 공통업무시스템의 해킹 피해를 인지했다고 21일 밝혔다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-18",
+     "date_text": "12.18",
+     "label": "해킹 피해 인지(오후 8시 53분께), 네트워크·시스템 분리·차단, 관리자 비밀번호 변경"
+    },
+    {
+     "date_iso": "2026-12-19",
+     "date_text": "12.19",
+     "label": "기획조정실장을 팀장으로 하는 대응팀 구성, KISA·행정안전부·개인정보보호위원회 신고"
+    },
+    {
+     "date_iso": "2026-12-21",
+     "date_text": "12.21",
+     "label": "전북자치도 해킹 사실 공개, 개인정보 유출 통지 진행"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이메일 주소·전화번호·아이디 등 유출 가능성",
+   "leaked_items_text": "외부 공격자가 메신저 서버에 무단 접근해 서버 메모리와 데이터베이스 정보를 조회한 것으로 보고 있으며, 이메일 주소, 전화번호, 아이디 등이 유출됐을 가능성이 확인됐다. 시스템 설정파일이 변경된 사실도 확인됐다. (기사 기재)",
+   "notices": [],
+   "org_name": "전북특별자치도 산하 출연기관 공통업무시스템",
+   "reported_date": "2026-12-21",
+   "response_text": "사고 당일 네트워크와 시스템을 분리·차단하고 로그 등 증거자료를 확보했으며 관리자 비밀번호를 변경했다. 19일 기획조정실장을 팀장으로 하는 대응팀을 구성하고 한국인터넷진흥원, 행정안전부, 개인정보보호위원회에 신고했다. 21일 개인정보 유출 통지를 진행하고 있으며, 민원 대응, 원인 분석, 보안 기능 강화를 계획하고 있다. (기사 기재)",
+   "scale_short": "출연기관 9곳, 이용자 500여 명 시스템",
+   "scale_text": "출연기관 9곳, 시스템 이용자 500여 명이 사용하는 시스템이 대상이다. 정확한 유출 인원은 기사에 기재되지 않았다. (기사 기재)",
+   "sector": "public",
+   "sector_tags": [],
+   "slug": "2026-12-21-x8503e250",
+   "sources": [
+    {
+     "publisher": "www.jjn.co.kr",
+     "title": "'도 산하기관 9곳 해킹'… 사이버 보안 비상",
+     "url": "http://www.jjn.co.kr/news/articleView.html?idxno=1060772"
+    },
+    {
+     "publisher": "www.jmbc.co.kr",
+     "title": "전북도 산하 공공기관 9곳 업무시스템에 해킹 공격.. 보안 조치 강화",
+     "url": "http://www.jmbc.co.kr/news/view/70773"
+    },
+    {
+     "publisher": "www.domin.co.kr",
+     "title": "전북자치도 산하 공공기관 9곳 업무시스템 해킹",
+     "url": "https://www.domin.co.kr/news/articleView.html?idxno=1579548"
+    },
+    {
+     "publisher": "www.jeollailbo.com",
+     "title": "전북도 산하 공공기관 공통업무시스템 해킹… 개인정보 유출 우려",
+     "url": "http://www.jeollailbo.com/news/articleView.html?idxno=820493"
+    },
+    {
+     "publisher": "www.jjan.kr",
+     "title": "전북도 출연기관 업무 메신저 뚫렸다… 개인정보 유출 가능성",
+     "url": "https://www.jjan.kr/article/20261221500552"
+    }
+   ],
+   "target_text": "카카오클라우드 기반으로 운영되는 전북특별자치도 산하 출연기관 9곳의 공통업무시스템으로, 500여 명이 예산·회계, 인사·근태, 전자문서, 메신저 등의 업무에 이용한다. (기사 기재)",
+   "title": "전북특별자치도 산하 출연기관 9곳 공통업무시스템 해킹",
+   "updated_at": "2026-12-22T08:53:31Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "현대차증권은 2026년 12월 18일 오후 11시 모바일 홈페이지 내 일반고객 서비스 항목에서 외부 침해사고가 발생했으며, 19일 오후 3시 30분 고객정보 유출 사실을 최종 확인했다고 21일 밝혔다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-18",
+     "date_text": "12.18",
+     "label": "모바일 홈페이지 일반고객 서비스 항목 해킹 발생(오후 11시), 오후 11시 30분 이상 접근 포착 및 IP 차단"
+    },
+    {
+     "date_iso": "2026-12-19",
+     "date_text": "12.19",
+     "label": "고객정보 유출 사실 최종 확인(오후 3시 30분)"
+    },
+    {
+     "date_iso": "2026-12-20",
+     "date_text": "12.20",
+     "label": "홈페이지 서비스 일시 중단(오후 2시 5분)"
+    },
+    {
+     "date_iso": "2026-12-21",
+     "date_text": "12.21",
+     "label": "현대차증권 유출 사실 공개"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "ID·계좌번호·성명·연락처·주소 등 11개 항목",
+   "leaked_items_text": "이용자 아이디, 계좌번호, 한글·영문 성명, 생년월일, 휴대전화번호, 자택전화번호, 자택주소, 이메일, 암호화된 실명확인번호 및 계좌비밀번호 등 11개 항목이며, 실제 유출 항목은 고객마다 다르다. (기사 기재)",
+   "notices": [],
+   "org_name": "현대차증권",
+   "reported_date": "2026-12-21",
+   "response_text": "사고 발생 30분 뒤인 18일 오후 11시 30분 비정상 접근을 포착해 해당 IP를 차단하고 관련 서비스 운영을 중단했다. 다른 시스템 전수 점검 등 보안 점검을 강화하고 있으며 금융감독원 등 관계기관에 신고했다. 고객에게 개별 안내를 하고 MTS와 홈페이지를 통해 개인별 유출 항목을 확인할 수 있도록 했으며 전담 상담센터를 개설했다. 실명확인번호와 계좌비밀번호는 복호화가 불가능한 방식으로 암호화되어 있고 현재까지 금전적 피해나 2차 피해는 확인되지 않았다고 밝혔다. 보상안은 최대한 빠른 시일 내에 마련할 예정이다. (기사 기재)",
+   "scale_short": "고객 1만9225명",
+   "scale_text": "고객 1만9225명의 개인정보가 유출되었다. (기사 기재)",
+   "sector": "finance",
+   "sector_tags": [],
+   "slug": "2026-12-21-x530f0a47",
+   "sources": [
+    {
+     "publisher": "www.consumernews.co.kr",
+     "title": "현대차증권도 해킹 사고 발생...1만9225명 고객 정보 유출",
+     "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=771054"
+    },
+    {
+     "publisher": "www.newsian.co.kr",
+     "title": "현대차증권, 고객 1만9225명 정보 유출 …\"비밀번호 암호화·피해 없어\"",
+     "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103585"
+    },
+    {
+     "publisher": "www.mdtoday.co.kr",
+     "title": "현대차증권도 뚫렸다…계좌번호부터 암호화된 비밀번호까지 유출",
+     "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632968"
+    },
+    {
+     "publisher": "www.e-science.co.kr",
+     "title": "현대차증권, 고객 1만9225명 개인정보 유출 …홈페이지 긴급 점검 지속",
+     "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142801"
+    },
+    {
+     "publisher": "dealsite.co.kr",
+     "title": "현대차증권, 해킹 사고 발생…고객 1만9225명 정보 유출",
+     "url": "https://dealsite.co.kr/articles/175075"
+    }
+   ],
+   "target_text": "현대차증권 모바일 홈페이지 일반고객 서비스 이용 고객 (기사 기재)",
+   "title": "현대차증권 모바일 홈페이지 해킹 고객정보 유출",
+   "updated_at": "2026-12-22T08:53:30Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "회사는 안내 문자에서 10일 해외 IP를 통한 외부의 불법 접근이 있었고 20일 개인정보 유출을 확인했다고 밝혔다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-10",
+     "date_text": "12.10",
+     "label": "해외 IP를 통한 외부의 불법 접근 발생"
+    },
+    {
+     "date_iso": "2026-12-20",
+     "date_text": "12.20",
+     "label": "개인정보 유출 확인"
+    },
+    {
+     "date_iso": "2026-12-21",
+     "date_text": "12.21",
+     "label": "홈페이지에 시스템 점검 안내 게시, 서비스 일시 중지"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름·아이디·비밀번호, 주민번호, 이력서, 급여 정보 등",
+   "leaked_items_text": "이름·아이디·비밀번호, 주민등록번호, 전화번호·이메일·주소, 이력서에 적힌 정보, 근무·과거 급여 관련 정보, 계좌번호 일부, 상담·서비스 이용 정보. 로그인 비밀번호와 주민등록번호는 암호화되지 않은 상태로 유출됐다. (기사 기재)",
+   "notices": [],
+   "org_name": "크릭앤리버엔터테인먼트",
+   "reported_date": "2026-12-21",
+   "response_text": "회사는 DB 서버 운영을 중단하고 외부 접속 경로를 차단했으며, 21일 홈페이지에 시스템 점검으로 서비스를 일시 중지했다고 안내했다. 동일 비밀번호를 쓰는 다른 서비스의 비밀번호 변경과 사칭 전화·문자·이메일 주의를 당부했고, 전담 상담센터를 오전 9시 30분부터 오후 6시 30분까지 운영한다. 추가 조사 내용은 별도로 알리겠다고 밝혔다. (기사 기재)",
+   "scale_short": "피해 인원 미공개",
+   "scale_text": "정확한 피해 인원은 공개되지 않았다. (기사 기재)",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-21-x4539475b",
+   "sources": [
+    {
+     "publisher": "www.newskr.kr",
+     "title": "크릭앤리버엔터테인먼트, 해킹으로 구인구직 개인정보 유출",
+     "url": "http://www.newskr.kr/news/articleView.html?idxno=109109"
+    },
+    {
+     "publisher": "www.itdaily.kr",
+     "title": "크릭앤리버엔터테인먼트서 개인정보 유출 …비밀번호·주민번호 싹 털렸...",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243838"
+    }
+   ],
+   "target_text": "방송·콘텐츠 업계의 채용과 인력 파견을 맡는 회사의 이용자이며, 유출 항목은 사람마다 다르다. 과거 지원자나 퇴직자의 포함 여부는 확인되지 않았다. (기사 기재)",
+   "title": "크릭앤리버엔터테인먼트 개인정보 유출",
+   "updated_at": "2026-12-22T08:53:31Z"
+  },
+  {
+   "category": "vendor",
+   "confirmed_date": null,
+   "confirmed_text": "12월 7일 에이치앤엠헤네스앤모리츠가 이용하는 외부 서비스 제공업체의 반품 서비스에 대한 외부 공격으로 일부 고객의 개인정보가 무단 조회된 것으로 확인됐다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-07",
+     "date_text": "12.07",
+     "label": "외부 서비스 제공업체 반품 서비스에 대한 외부 공격 발생, 일부 고객 정보 무단 조회"
+    },
+    {
+     "date_iso": "2026-12-20",
+     "date_text": "12.20",
+     "label": "회사가 사고 사실과 대응 내용을 안내"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름·이메일·전화번호·우편주소·주문번호·금액·반품정보",
+   "leaked_items_text": "이름, 이메일 주소, 전화번호, 우편주소, 주문번호 및 금액, 반품 상품정보가 유출 항목으로 파악됐다. 주민등록번호, 신용카드정보, 결제 정보, 패스워드는 대상에 포함되지 않았다고 회사가 밝혔다. (기사 기재)",
+   "notices": [],
+   "org_name": "에이치앤엠헤네스앤모리츠(H&M 한국 법인)",
+   "reported_date": "2026-12-21",
+   "response_text": "회사는 공격 인지 직후 보안 강화 조치를 시행하고 관계 정부기관에 신고했다. 외부 서비스 제공업체와 함께 경위를 조사 중이며, 노출된 인증정보를 폐기·교체하고 시스템 취약점을 수정하는 재발 방지 조치를 이행 중이다. 고객에게 스팸메시지와 검증되지 않은 URL 접속에 주의할 것을 안내했고, 문의는 고객 서비스 센터에서 받는다. (기사 기재)",
+   "scale_short": "일부 고객(인원 미공개)",
+   "scale_text": "일부 고객으로 기재되었으며 구체적인 인원 수는 기사에 없다. (기사 기재)",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-21-x3059f5ee",
+   "sources": [
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "H&M 한국법인, 외부 반품업체 공격으로 고객 정보 유출",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029467"
+    },
+    {
+     "publisher": "www.globale.co.kr",
+     "title": "H&M, 외부 반품 업체 해킹으로 개인정보 유출 ···이름·주소·주문정보...",
+     "url": "https://www.globale.co.kr/news/articleView.html?idxno=42400"
+    }
+   ],
+   "target_text": "에이치앤엠헤네스앤모리츠가 이용하는 외부 서비스 제공업체의 반품 서비스에 저장된 일부 고객 정보다. (기사 기재)",
+   "title": "H&M 한국 법인, 외부 서비스 제공업체 반품 서비스 해킹으로 고객 개인정보 유출",
+   "updated_at": "2026-12-22T08:53:47Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "에스큐아이소프트는 2026년 12월 18일 오후 2시 3분 사고를 인지하고 대응에 착수했다. 17일부터 외부 공격자가 엘리가오더 관리자 시스템과 키오스크에 비정상 접근했고, 무단 생성한 관리자 계정으로 서버 내 임직원 연동 정보가 유출됐다. 18일부터 19일까지 키오스크에 원격 접근해 저장된 개인정보를 복사한 사실이 확인됐다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-17",
+     "date_text": "12.17",
+     "label": "외부 공격자의 엘리가오더 관리자 시스템·키오스크 비정상 접근 시작"
+    },
+    {
+     "date_iso": "2026-12-18",
+     "date_text": "12.18",
+     "label": "에스큐아이소프트 사고 인지(오후 2시 3분) 및 대응 착수, 키오스크 개인정보 복사 시작"
+    },
+    {
+     "date_iso": "2026-12-19",
+     "date_text": "12.19",
+     "label": "키오스크 저장 개인정보 복사 확인 기간 종료"
+    },
+    {
+     "date_iso": "2026-12-20",
+     "date_text": "12.20",
+     "label": "에스큐아이소프트 사고 관련 입장 공개"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이메일·이름·사원증번호·주문결제정보(카드 앞 6자리 등)",
+   "leaked_items_text": "이메일 주소, 한글·영문 이름, RFID 카드번호(사원증번호), 소속회사 구분 정보, 주문·결제 정보(주문번호, 주문기록, 결제금액, 결제일시, 결제수단, RFID 카드번호 일부, 카드사명, 카드번호 앞 6자리, 승인번호, 결제 바코드)가 확인됐다. 카드번호 뒷자리는 마스킹 처리됐고 비밀번호, 주민등록번호, 전화번호, 주소는 포함되지 않았다. 유출 항목은 대상자마다 다르다. (기사 기재)",
+   "notices": [],
+   "org_name": "에스큐아이소프트(엘리가오더)",
+   "reported_date": "2026-12-21",
+   "response_text": "에스큐아이소프트는 무단 생성된 관리자 계정을 차단하고 관리자 비밀번호를 초기화했으며, 키오스크 원격접속 기능을 차단하고 저장된 개인정보를 암호화했다. 한국인터넷진흥원(KISA)에 침해사고를, 개인정보보호위원회에 유출 사실을 신고했다. 대상자에게 이메일로 개별 안내를 진행 중이며 안내문을 게시했고, 추가 유출 여부와 범위를 조사 중이다. (기사 기재)",
+   "scale_short": "전체 규모 미공개",
+   "scale_text": "전체 유출 인원 규모와 이용 고객사 수는 안내문에 기재되지 않았다. (기사 기재)",
+   "sector": "it",
+   "sector_tags": [],
+   "slug": "2026-12-21-x1479556f",
+   "sources": [
+    {
+     "publisher": "www.globale.co.kr",
+     "title": "사내식당 결제 '엘리가오더' 해킹···임직원 정보 ·키오스크 데이터 복...",
+     "url": "https://www.globale.co.kr/news/articleView.html?idxno=42399"
+    },
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "에스큐아이소프트, 엘리가오더 개인정보 유출 ···임직원 정보 노출",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029465"
+    }
+   ],
+   "target_text": "사내식당·사내카페 주문·결제 서비스 '엘리가오더' 이용자 중 유출이 확인됐거나 가능성이 있는 대상자 (기사 기재)",
+   "title": "에스큐아이소프트 사내식당·카페 주문결제 서비스 '엘리가오더' 외부 공격 개인정보 유출",
+   "updated_at": "2026-12-22T08:53:48Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "한경닷컴은 2026년 12월 18일 통합회원 관리 시스템에서 비정상적인 접근으로 회원 아이디 등이 유출된 사실을 확인했다고 21일 공지했다. 유출은 12월 7~8일 발생했으며, 외부인이 관리자 계정을 도용한 것으로 설명했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-07",
+     "date_text": "12.07",
+     "label": "통합회원 관리 시스템 개인정보 유출 발생(7~8일)"
+    },
+    {
+     "date_iso": "2026-12-18",
+     "date_text": "12.18",
+     "label": "한경닷컴 유출 사실 인지"
+    },
+    {
+     "date_iso": "2026-12-21",
+     "date_text": "12.21",
+     "label": "홈페이지 공지 및 회원 개별 안내"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "회원 ID, 이메일·휴대전화번호 등(비밀번호 제외)",
+   "leaked_items_text": "회원 ID, 이메일 주소 또는 휴대전화번호가 유출됐다. 일부 회원은 가입일과 마지막 접속일이 포함됐다. 회원가입 이메일 인증용으로 입력한 이메일 주소와, 만 14세 미만 가입 시 법정대리인 동의·인증용으로 입력한 닉네임·휴대전화번호도 포함된다. 비밀번호는 유출 항목에 포함되지 않았다. (기사 기재)",
+   "notices": [],
+   "org_name": "한경닷컴",
+   "reported_date": "2026-12-21",
+   "response_text": "개인정보보호위원회와 한국인터넷진흥원(KISA)에 신고했다. 관리자 접근 통제, 계정 정비 및 비밀번호 변경을 시행했다. 통합회원 관리 시스템의 보안 취약점을 점검·보완하고 있으며 전체 서비스의 추가 침해 여부도 확인 중이다. 회원에게 사칭 연락 주의와 동일 비밀번호 사용 시 변경을 안내했다. (기사 기재)",
+   "scale_short": "유출 건수·회원 수 미공지",
+   "scale_text": "유출 건수와 피해 회원 수는 기사에 명시되지 않았다. 유출이 확인된 회원에게 이메일 또는 문자메시지로 개별 안내 중이다. (기사 기재)",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-21-x01d48077",
+   "sources": [
+    {
+     "publisher": "www.mediaus.co.kr",
+     "title": "한경닷컴, 회원 개인정보 유출",
+     "url": "https://www.mediaus.co.kr/news/articleView.html?idxno=319708"
+    },
+    {
+     "publisher": "www.vegannews.co.kr",
+     "title": "한경닷컴, 회원 아이디로 쓰는 이메일 유출 …비밀번호는 포함 안 돼",
+     "url": "https://www.vegannews.co.kr/news/article.html?no=427116"
+    },
+    {
+     "publisher": "www.dt.co.kr",
+     "title": "언론사 또 ‘해킹 경보’…한경닷컴, 회원 정보유출 개별 통지중",
+     "url": "https://www.dt.co.kr/article/12101706"
+    }
+   ],
+   "target_text": "한경닷컴 통합회원 관리 시스템에 가입한 회원이다. 만 14세 미만 회원의 법정대리인 인증 정보도 포함된다. (기사 기재)",
+   "title": "한경닷컴 통합회원 관리 시스템 회원 개인정보 유출",
+   "updated_at": "2026-12-22T08:53:32Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
    "confirmed_text": "제주신화월드 예약시스템에 외부 비인가 접근이 발생해 일부 고객의 개인정보가 유출됐을 가능성이 있으며, 2026년 12월 12일부터 13일 사이에 발생한 것으로 추정되고 13일 인지했다고 20일 공지했다. (기사 기재)",
    "events": [
     {
@@ -342,6 +1121,75 @@
    "target_text": "인스웨이브 기술지원 사이트 문의 게시판에 글을 작성한 이용자 (기사 기재)",
    "title": "인스웨이브 기술지원 사이트 외부 침입으로 문의 게시판 작성자 개인정보 유출",
    "updated_at": "2026-12-20T23:57:06Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "한수원은 지난 17일 오후 7시50분께 정부 요청에 따른 보안 긴급 점검 과정에서 외부 공격자가 시스템의 인증 취약점을 통해 임직원 정보를 조회한 사실을 확인했다. 정보 유출은 지난 12일 오전 8시43분께 발생한 것으로 파악됐다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-12",
+     "date_text": "12.12",
+     "label": "전자조달 시스템에서 임직원 정보 유출 발생"
+    },
+    {
+     "date_iso": "2026-12-15",
+     "date_text": "12.15",
+     "label": "행정안전부 주관 위기관리 매뉴얼 우수사례 경진대회에서 대통령상 수상"
+    },
+    {
+     "date_iso": "2026-12-17",
+     "date_text": "12.17",
+     "label": "정부 요청 보안 긴급 점검 중 유출 사실 확인"
+    },
+    {
+     "date_iso": "2026-12-20",
+     "date_text": "12.20",
+     "label": "임직원 대상 개인정보 유출 안내 공지문 게시"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름, 사번, 소속 부서, 과거 내선번호",
+   "leaked_items_text": "이름, 사번, 소속 부서, 과거 내선번호가 유출됐다. 주민등록번호, 주소, 협력업체 정보, 원전 주요 기술정보는 유출되지 않은 것으로 파악됐다. (기사 기재)",
+   "notices": [],
+   "org_name": "한국수력원자력(한수원)",
+   "reported_date": "2026-12-20",
+   "response_text": "한수원은 공격 IP를 차단하고 관련 서비스를 중단했으며, 피해 임직원에게 유출 사실을 통보하고 관계기관에 신고했다. 현재 대외 서비스 전반의 보안 점검과 추가 피해 여부 조사를 진행하고 있다. 원전 제어망은 인터넷망과 물리적으로 분리된 폐쇄망으로 운영되어 원전 운영과 안전에는 영향이 없다고 밝혔다. (기사 기재)",
+   "scale_short": "전·현직 임직원 1만6993명",
+   "scale_text": "전·현직 임직원 1만6993명의 개인정보가 유출됐다. 일부 기사에는 약 1만7000명으로 표기됐다. (기사 기재)",
+   "sector": "public",
+   "sector_tags": [],
+   "slug": "2026-12-20-x2306d813",
+   "sources": [
+    {
+     "publisher": "www.megaeconomy.co.kr",
+     "title": "해킹당한 줄도 모르고 대통령상 받은 한수원…1만7000명 정보 유출",
+     "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065579011180813"
+    },
+    {
+     "publisher": "www.delighti.co.kr",
+     "title": "한수원, 사이버공격에 임직원 1만7000명 개인정보 유출 …원전망은 안전",
+     "url": "https://www.delighti.co.kr/news/articleView.html?idxno=127139"
+    },
+    {
+     "publisher": "news.tf.co.kr",
+     "title": "한수원, 해킹으로 임직원·퇴직자 1만6993명 개인정보 유출",
+     "url": "https://news.tf.co.kr/read/economy/2403397.htm"
+    },
+    {
+     "publisher": "hbnpress.com",
+     "title": "한수원, 외부 해킹에 전·현진 임직원 1만7000명 개인정보 유출 ....원전 ...",
+     "url": "https://hbnpress.com/news/view/1065571484703034"
+    },
+    {
+     "publisher": "news.tvchosun.com",
+     "title": "원전 운영 한수원도 뚫렸다…AI 해킹 넉 달 새 91배",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/21/2026122190040.html"
+    }
+   ],
+   "target_text": "한수원 전자조달 웹페이지 시스템(유자격공급자관리시스템)에 접근한 외부 공격자가 전·현직 임직원 정보를 조회했다. 해당 시스템은 인터넷망에 위치해 있다. (기사 기재)",
+   "title": "한국수력원자력 전자조달 시스템 해킹으로 전·현직 임직원 1만6993명 개인정보 유출",
+   "updated_at": "2026-12-22T08:53:30Z"
   },
   {
    "category": "hacking",

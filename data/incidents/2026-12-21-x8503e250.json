@@ -1,0 +1,64 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "전북특별자치도는 12월 18일 오후 8시 53분께 산하 공공기관 공통업무시스템의 해킹 피해를 인지했다고 21일 밝혔다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-18",
+   "date_text": "12.18",
+   "label": "해킹 피해 인지(오후 8시 53분께), 네트워크·시스템 분리·차단, 관리자 비밀번호 변경"
+  },
+  {
+   "date_iso": "2026-12-19",
+   "date_text": "12.19",
+   "label": "기획조정실장을 팀장으로 하는 대응팀 구성, KISA·행정안전부·개인정보보호위원회 신고"
+  },
+  {
+   "date_iso": "2026-12-21",
+   "date_text": "12.21",
+   "label": "전북자치도 해킹 사실 공개, 개인정보 유출 통지 진행"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이메일 주소·전화번호·아이디 등 유출 가능성",
+ "leaked_items_text": "외부 공격자가 메신저 서버에 무단 접근해 서버 메모리와 데이터베이스 정보를 조회한 것으로 보고 있으며, 이메일 주소, 전화번호, 아이디 등이 유출됐을 가능성이 확인됐다. 시스템 설정파일이 변경된 사실도 확인됐다. (기사 기재)",
+ "notices": [],
+ "org_name": "전북특별자치도 산하 출연기관 공통업무시스템",
+ "reported_date": "2026-12-21",
+ "response_text": "사고 당일 네트워크와 시스템을 분리·차단하고 로그 등 증거자료를 확보했으며 관리자 비밀번호를 변경했다. 19일 기획조정실장을 팀장으로 하는 대응팀을 구성하고 한국인터넷진흥원, 행정안전부, 개인정보보호위원회에 신고했다. 21일 개인정보 유출 통지를 진행하고 있으며, 민원 대응, 원인 분석, 보안 기능 강화를 계획하고 있다. (기사 기재)",
+ "scale_short": "출연기관 9곳, 이용자 500여 명 시스템",
+ "scale_text": "출연기관 9곳, 시스템 이용자 500여 명이 사용하는 시스템이 대상이다. 정확한 유출 인원은 기사에 기재되지 않았다. (기사 기재)",
+ "sector": "public",
+ "sector_tags": [],
+ "slug": "2026-12-21-x8503e250",
+ "sources": [
+  {
+   "publisher": "www.jjn.co.kr",
+   "title": "'도 산하기관 9곳 해킹'… 사이버 보안 비상",
+   "url": "http://www.jjn.co.kr/news/articleView.html?idxno=1060772"
+  },
+  {
+   "publisher": "www.jmbc.co.kr",
+   "title": "전북도 산하 공공기관 9곳 업무시스템에 해킹 공격.. 보안 조치 강화",
+   "url": "http://www.jmbc.co.kr/news/view/70773"
+  },
+  {
+   "publisher": "www.domin.co.kr",
+   "title": "전북자치도 산하 공공기관 9곳 업무시스템 해킹",
+   "url": "https://www.domin.co.kr/news/articleView.html?idxno=1579548"
+  },
+  {
+   "publisher": "www.jeollailbo.com",
+   "title": "전북도 산하 공공기관 공통업무시스템 해킹… 개인정보 유출 우려",
+   "url": "http://www.jeollailbo.com/news/articleView.html?idxno=820493"
+  },
+  {
+   "publisher": "www.jjan.kr",
+   "title": "전북도 출연기관 업무 메신저 뚫렸다… 개인정보 유출 가능성",
+   "url": "https://www.jjan.kr/article/20261221500552"
+  }
+ ],
+ "target_text": "카카오클라우드 기반으로 운영되는 전북특별자치도 산하 출연기관 9곳의 공통업무시스템으로, 500여 명이 예산·회계, 인사·근태, 전자문서, 메신저 등의 업무에 이용한다. (기사 기재)",
+ "title": "전북특별자치도 산하 출연기관 9곳 공통업무시스템 해킹",
+ "updated_at": "2026-12-22T08:53:31Z"
+}
