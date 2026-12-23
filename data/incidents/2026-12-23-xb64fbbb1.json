@@ -1,0 +1,44 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "홈플러스는 2026년 12월 20일 오후 4시 30분 외부 공격자가 사내 정보 시스템에 불법으로 접근해 직원 개인정보가 유출된 것으로 파악하고 있으며, 사고 당일 침해 사실을 인지하고 관계 기관에 신고를 마친 것으로 전해졌다 (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-20",
+   "date_text": "12.20",
+   "label": "외부 공격자의 사내 정보 시스템 불법 접근 및 개인정보 유출 파악, 관계 기관 신고"
+  },
+  {
+   "date_iso": "2026-12-23",
+   "date_text": "12.23",
+   "label": "직원 대상 문자메시지로 유출 사실 안내 및 사과"
+  }
+ ],
+ "investigating": false,
+ "leaked_items_short": "이름·생년월일·휴대전화번호·해시 UID·암호화 비밀번호",
+ "leaked_items_text": "이름, 생년월일, 휴대전화번호, 해시 처리된 사용자 식별자(UID), 암호화된 비밀번호 (기사 기재)",
+ "notices": [],
+ "org_name": "홈플러스",
+ "reported_date": "2026-12-23",
+ "response_text": "홈플러스는 12월 23일 오후 직원들에게 문자메시지로 유출 사실을 알리고 사과했으며, 시스템 접근 통제 강화와 해외 IP 접속 차단 등 긴급 보안 조치를 시행했다. 직원들에게 같은 비밀번호를 쓰는 외부 서비스의 비밀번호 변경과 회사·관계기관 사칭 문자·전화·이메일 주의를 당부했다 (기사 기재)",
+ "scale_short": "재직 직원 전체 8600~8700명",
+ "scale_text": "재직 중인 직원 전체인 8600~8700명 (기사 기재). 고객 정보 유출은 현재까지 확인되지 않았다 (기사 기재)",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-23-xb64fbbb1",
+ "sources": [
+  {
+   "publisher": "biz.chosun.com",
+   "title": "홈플러스, 개인정보 유출 … 직원 8600여명 피해",
+   "url": "https://biz.chosun.com/distribution/channel/2026/12/23/JLA7RVZLR5FPDHHRWPWLMCTXH4/"
+  },
+  {
+   "publisher": "www.ytn.co.kr",
+   "title": "'임시휴업' 홈플러스도 직원 개인정보 유출",
+   "url": "https://www.ytn.co.kr/_ln/0102_202612231657024708"
+  }
+ ],
+ "target_text": "현재 재직 중인 홈플러스 직원 전체 (기사 기재)",
+ "title": "홈플러스 외부 해킹으로 재직 직원 개인정보 유출",
+ "updated_at": "2026-12-23T11:00:59Z"
+}

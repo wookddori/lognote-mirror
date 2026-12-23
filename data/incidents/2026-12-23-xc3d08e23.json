@@ -1,0 +1,44 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "리벨리온은 16일부터 17일 사이 외부 공격자가 탈취한 인증정보를 이용해 일부 정보시스템에 비인가 접근하는 보안 사고가 발생했다고 23일 밝혔다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-16",
+   "date_text": "12.16",
+   "label": "외부 공격자의 비인가 접근 발생(16~17일)"
+  },
+  {
+   "date_iso": "2026-12-23",
+   "date_text": "12.23",
+   "label": "리벨리온 보안 사고 및 개인정보 유출 공지"
+  }
+ ],
+ "investigating": false,
+ "leaked_items_short": "ID, 이름, 비밀번호 해시값, 이메일, 계정 생성·수정일자",
+ "leaked_items_text": "고객 ID, 이름, 비밀번호 해시값, 이메일 주소, 계정 생성일자, 계정 수정일자 등 6개 항목이 유출된 것으로 확인됐다. (기사 기재)",
+ "notices": [],
+ "org_name": "리벨리온",
+ "reported_date": "2026-12-23",
+ "response_text": "관련 계정 및 접근 권한을 차단하고 침해 시스템에 긴급 보안조치와 주요 시스템 보안 강화를 완료했다. 이용자에게 비밀번호 변경을 권고하고 의심 링크·연락 시 112 또는 118 신고를 안내했으며, 손해 발생 시 사실관계를 확인해 구제 절차를 안내하겠다고 밝혔다. (기사 기재)",
+ "scale_short": "피해 인원 미공개",
+ "scale_text": "정확한 피해 인원과 규모는 안내문에 기재되지 않았다. (기사 기재)",
+ "sector": "it",
+ "sector_tags": [],
+ "slug": "2026-12-23-xc3d08e23",
+ "sources": [
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "AI 반도체 스타트업 리벨리온, 외부 공격으로 ID·이름 등 개인정보 유출",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029635"
+  },
+  {
+   "publisher": "www.globale.co.kr",
+   "title": "리벨리온 시스템 비인가 접근···ID·이름·비밀번호 해시값 등 유출",
+   "url": "https://www.globale.co.kr/news/articleView.html?idxno=42454"
+  }
+ ],
+ "target_text": "리벨리온의 일부 정보시스템에 등록된 이용자(고객) 계정 정보 (기사 기재)",
+ "title": "리벨리온 탈취 인증정보 이용 비인가 접근으로 이용자 개인정보 유출",
+ "updated_at": "2026-12-23T11:00:59Z"
+}

@@ -2,6 +2,78 @@
  "items": [
   {
    "keywords": [
+    "한국신용카드결제(KOCES)"
+   ],
+   "org_name": "한국신용카드결제(KOCES)",
+   "sector": "finance",
+   "slug": "2026-12-23-xf93b8777",
+   "title": "한국신용카드결제 결제·정산 관리 시스템 해킹으로 카드번호 등 유출"
+  },
+  {
+   "keywords": [
+    "리벨리온"
+   ],
+   "org_name": "리벨리온",
+   "sector": "it",
+   "slug": "2026-12-23-xc3d08e23",
+   "title": "리벨리온 탈취 인증정보 이용 비인가 접근으로 이용자 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "홈플러스"
+   ],
+   "org_name": "홈플러스",
+   "sector": "service",
+   "slug": "2026-12-23-xb64fbbb1",
+   "title": "홈플러스 외부 해킹으로 재직 직원 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "피처링"
+   ],
+   "org_name": "피처링",
+   "sector": "service",
+   "slug": "2026-12-23-xab030439",
+   "title": "피처링 AI 활용 의심 비정상 접근으로 개인정보 일부 노출"
+  },
+  {
+   "keywords": [
+    "텝스관리위원회"
+   ],
+   "org_name": "텝스관리위원회",
+   "sector": "education",
+   "slug": "2026-12-23-x84dba5bd",
+   "title": "텝스(TEPS) 홈페이지 회원 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "이카이스(주)"
+   ],
+   "org_name": "이카이스(주)",
+   "sector": "service",
+   "slug": "2026-12-23-x7b4744d1",
+   "title": "이카이스 외국어 학습 플랫폼 마이풀(MYPOOL) 회원 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "KT클라우드"
+   ],
+   "org_name": "KT클라우드",
+   "sector": "it",
+   "slug": "2026-12-23-x73eb5d4b",
+   "title": "KT클라우드 기업용 그룹웨어 '비즈오피스' 해킹 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "나인뷰"
+   ],
+   "org_name": "나인뷰",
+   "sector": "education",
+   "slug": "2026-12-23-x3a70d6b7",
+   "title": "나인뷰 '나주다 스쿨' 홈페이지 해킹, 회원 7,017명 개인정보 유출"
+  },
+  {
+   "keywords": [
     "리드앤톡"
    ],
    "org_name": "리드앤톡",
@@ -20,12 +92,89 @@
   },
   {
    "keywords": [
+    "이케아",
+    "코리아(IKEA)"
+   ],
+   "org_name": "이케아 코리아(IKEA)",
+   "sector": "service",
+   "slug": "2026-12-22-xefda58f6",
+   "title": "이케아 코리아, 리뷰 서비스 협력업체 욧포(Yotpo) 시스템 무단 접근으로 고객정보 유출"
+  },
+  {
+   "keywords": [
+    "국립국제교육원(한국유학종합시스템)"
+   ],
+   "org_name": "국립국제교육원(한국유학종합시스템)",
+   "sector": "public",
+   "slug": "2026-12-22-xe039dfaa",
+   "title": "국립국제교육원 한국유학종합시스템 외부 해킹으로 회원 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "한국로렉스(롤렉스",
+    "스위스",
+    "본사",
+    "IT",
+    "시스템)"
+   ],
+   "org_name": "한국로렉스(롤렉스 스위스 본사 IT 시스템)",
+   "sector": "service",
+   "slug": "2026-12-22-xd5b3eb50",
+   "title": "한국로렉스, 스위스 본사 운영 IT 시스템 무단 접근으로 고객 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "스마트카라"
+   ],
+   "org_name": "스마트카라",
+   "sector": "service",
+   "slug": "2026-12-22-xc2bacdbb",
+   "title": "스마트카라 A/S 접수 관리 시스템 고객 개인정보 유출"
+  },
+  {
+   "keywords": [
     "뷰리드(마캉스)"
    ],
    "org_name": "뷰리드(마캉스)",
    "sector": "leisure",
    "slug": "2026-12-22-xad00c84b",
    "title": "뷰리드 마캉스 서버 외부 불법 접근 회원 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "캐치테이블"
+   ],
+   "org_name": "캐치테이블",
+   "sector": "service",
+   "slug": "2026-12-22-x770b28ea",
+   "title": "캐치테이블 매장 관리자 계정 무단 접속으로 고객 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "아디안(Ardian)"
+   ],
+   "org_name": "아디안(Ardian)",
+   "sector": "finance",
+   "slug": "2026-12-22-x55f12a65",
+   "title": "아디안(Ardian) 고객관계관리시스템 무단 접근, 한국 소재 정보주체 영향 가능성"
+  },
+  {
+   "keywords": [
+    "아이닉스소프트"
+   ],
+   "org_name": "아이닉스소프트",
+   "sector": "service",
+   "slug": "2026-12-22-x3f3d793f",
+   "title": "아이닉스소프트 홈페이지 서버 비인가 접근 정황 확인"
+  },
+  {
+   "keywords": [
+    "시프트원(폴폴)"
+   ],
+   "org_name": "시프트원(폴폴)",
+   "sector": "service",
+   "slug": "2026-12-22-x1db16427",
+   "title": "시프트원 폴폴 관리 기능 무단 접근으로 회원·문의 정보 조회"
   },
   {
    "keywords": [

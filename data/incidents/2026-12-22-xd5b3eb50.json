@@ -1,0 +1,59 @@
+{
+ "category": "vendor",
+ "confirmed_date": null,
+ "confirmed_text": "한국로렉스는 2026년 12월 22일 고객 안내문을 통해, 이달 초 스위스 본사(Rolex SA)가 운영하는 일부 IT 시스템에 신원 미상의 제3자가 무단 접근해 개인정보가 유출됐다고 밝혔다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": null,
+   "date_text": "12.초",
+   "label": "스위스 본사 운영 일부 IT 시스템에 제3자 무단 접근 발생"
+  },
+  {
+   "date_iso": "2026-12-22",
+   "date_text": "12.22",
+   "label": "한국로렉스, 고객에게 정보 침해사고 안내문 발송 및 감독기관 신고 사실 안내"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "성명, 생년월일, 전화번호, 주소, 이메일 주소 등",
+ "leaked_items_text": "유출 가능성이 있는 개인정보 항목은 성명, 생년월일, 전화번호, 주소, 이메일 주소 등이다. 비밀번호와 은행·결제 정보에는 접근이 이뤄지지 않았다고 안내했으며, 고객별로 실제 영향을 받은 항목은 일부일 수 있다고 했다. (기사 기재)",
+ "notices": [],
+ "org_name": "한국로렉스(롤렉스 스위스 본사 IT 시스템)",
+ "reported_date": "2026-12-22",
+ "response_text": "한국로렉스는 개인정보 보호 감독기관에 신고했고, 시스템 격리와 인증 정보 변경을 시행했으며 외부 보안 전문업체와 협력해 대응 중이라고 밝혔다. 현재까지 정보 악용 징후는 발견되지 않았다고 했으며, 피싱·신원 도용 등 2차 피해에 유의할 것을 고객에게 안내했다. 피해 고객은 손해배상 청구 또는 개인정보분쟁조정위원회 분쟁조정 신청이 가능하다고 안내했다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-22-xd5b3eb50",
+ "sources": [
+  {
+   "publisher": "www.yna.co.kr",
+   "title": "한국로렉스, 고객 개인정보 유출 …본사 위탁 IT시스템 무단 접근",
+   "url": "https://www.yna.co.kr/view/AKR20261222172200030?input=1195m"
+  },
+  {
+   "publisher": "view.asiae.co.kr",
+   "title": "한국로렉스 고객 개인정보 유출 …성명·생년월일·연락처 등 피해 가능...",
+   "url": "https://view.asiae.co.kr/article/2026122218431237893"
+  },
+  {
+   "publisher": "www.boannews.com",
+   "title": "명품 시계 롤렉스, 국내 고객 개인정보 유출... 본사 시스템 무단 접근",
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148181"
+  },
+  {
+   "publisher": "www.peoplewatch.co.kr",
+   "title": "명품 시계 롤렉스 해킹, 한국 고객도 영향권…생년월일·주소까지 유출 ...",
+   "url": "https://www.peoplewatch.co.kr/article/view/ppw202612220016"
+  },
+  {
+   "publisher": "www.ddaily.co.kr",
+   "title": "명품시계 롤렉스, 해킹에 털렸다…한국 고객도 피해 대상",
+   "url": "https://www.ddaily.co.kr/page/view/2026122216315575616"
+  }
+ ],
+ "target_text": "한국로렉스 고객 (기사 기재)",
+ "title": "한국로렉스, 스위스 본사 운영 IT 시스템 무단 접근으로 고객 개인정보 유출",
+ "updated_at": "2026-12-23T11:00:36Z"
+}

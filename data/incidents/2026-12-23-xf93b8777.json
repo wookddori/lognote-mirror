@@ -1,0 +1,69 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "한국신용카드결제 공지에 따르면 지난 12일 일부 가맹점의 업무 서비스에 이용되는 결제·정산 관리 시스템 '스마트RPA'의 관리자 계정이 탈취되어 개인정보와 개인신용정보가 유출되었다. 회사는 16일 사실을 확인하고 17일 금융감독원, 한국인터넷진흥원(KISA), 개인정보보호위원회에 신고했다. 암호화된 신용카드번호가 유출되고 시스템 내 복호화 관련 함수가 실행된 사실이 확인되었으며, 복호화된 카드번호의 유출 범위는 확인 중이다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-12",
+   "date_text": "12.12",
+   "label": "스마트RPA 관리자 계정 탈취"
+  },
+  {
+   "date_iso": "2026-12-16",
+   "date_text": "12.16",
+   "label": "한국신용카드결제, 사고 사실 확인"
+  },
+  {
+   "date_iso": "2026-12-17",
+   "date_text": "12.17",
+   "label": "금융감독원·KISA·개인정보보호위원회에 신고"
+  },
+  {
+   "date_iso": "2026-12-23",
+   "date_text": "12.23",
+   "label": "한국신용카드결제 공지로 유출 사실 알려짐"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "고객번호·이름·카드번호·휴대전화번호, 환자 이름·주소",
+ "leaked_items_text": "현재까지 확인된 유출 항목은 고객번호, 이름, 신용카드번호, 현금영수증 발급 관련 휴대전화번호이다. 병원에서는 환자 이름과 주소 등 일부 개인정보가 유출되었다. 카드 유효기간과 카드 뒷면 보안코드(CVC)는 현재까지 확인된 유출 항목에 포함되지 않았다. (기사 기재)",
+ "notices": [],
+ "org_name": "한국신용카드결제(KOCES)",
+ "reported_date": "2026-12-23",
+ "response_text": "회사는 탈취된 계정을 삭제하고 해외 IP 접속 차단과 접속 허용 IP 제한 등 긴급 보안 조치를 했다. 카드 회원에게는 카드사 협조로 개별 통지를 진행하고 해외 결제 차단과 이상거래탐지시스템(FDS) 강화 등을 추진하며, 시스템 취약점 점검과 모의해킹을 진행하고 서비스 지속 운영 여부를 검토 중이다. 피해 의료기관은 환자들에게 문자메시지로 유출 사실과 유의 사항을 안내했다. (기사 기재)",
+ "scale_short": "규모 확인 중, 다수 병원 환자 정보 포함",
+ "scale_text": "정확한 유출 규모와 대상은 확인 중이다. 결제 업무를 위탁한 다수 병원에서도 환자 정보가 일부 유출되었다. (기사 기재)",
+ "sector": "finance",
+ "sector_tags": [],
+ "slug": "2026-12-23-xf93b8777",
+ "sources": [
+  {
+   "publisher": "www.yna.co.kr",
+   "title": "한국신용카드결제 해킹으로 고객 카드번호 유출 …병원도 피해",
+   "url": "https://www.yna.co.kr/view/AKR20261223165100017?input=1195m"
+  },
+  {
+   "publisher": "biz.sbs.co.kr",
+   "title": "한국신용카드결제 해킹 피해 입어…고객 신용카드번호 유출",
+   "url": "https://biz.sbs.co.kr/article_hub/20000354732?division=NAVER"
+  },
+  {
+   "publisher": "news.sbs.co.kr",
+   "title": "한국신용카드결제 해킹으로 고객 카드번호 유출 …병원도 피해",
+   "url": "https://news.sbs.co.kr/news/endPage.do?cooper=NAVER&news_id=N1008907300&plink=ORI"
+  },
+  {
+   "publisher": "www.financialpost.co.kr",
+   "title": "한국신용카드결제 해킹...고객 카드번호 유출",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308508"
+  },
+  {
+   "publisher": "www.m-i.kr",
+   "title": "한국신용카드결제도 해킹…환자 개인정보 도 털렸다",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2034862"
+  }
+ ],
+ "target_text": "한국신용카드결제의 고객과, 결제 업무를 위탁한 다수 병원의 환자가 대상이다. 스마트RPA는 한우리아이티로부터 공급받아 자체 자산으로 보유한 시스템이며 한우리아이티가 외주 운영을 맡고 있다. (기사 기재)",
+ "title": "한국신용카드결제 결제·정산 관리 시스템 해킹으로 카드번호 등 유출",
+ "updated_at": "2026-12-23T11:00:58Z"
+}
