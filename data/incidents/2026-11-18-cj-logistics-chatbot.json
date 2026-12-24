@@ -41,9 +41,19 @@
    "publisher": "SR타임스",
    "title": "CJ대한통운, '오네' 챗봇 개인정보 유출 의심 정황…\"범위 확인중\"",
    "url": "http://www.srtimes.kr/news/articleView.html?idxno=218026"
+  },
+  {
+   "publisher": "www.digitaltoday.co.kr",
+   "title": "CJ대한통운, 챗봇 서비스 '오네' 통해 개인 정보 유출",
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722873"
+  },
+  {
+   "publisher": "www.newspost.kr",
+   "title": "CJ대한통운 챗봇 개인정보 유출 …전화번호는 극소수 이용자만 해당",
+   "url": "https://www.newspost.kr/news/articleView.html?idxno=228516"
   }
  ],
  "target_text": "'오네(O-NE)' 챗봇 서비스 서버 접속 기록과 일부 데이터베이스(기사 기재)",
  "title": "CJ대한통운 '오네' 챗봇 서버에 비정상 대량 접근, 유출 여부 조사 중",
- "updated_at": "2026-11-20T01:23:03Z"
+ "updated_at": "2026-12-24T04:32:29Z"
 }

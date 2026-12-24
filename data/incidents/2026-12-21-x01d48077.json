@@ -46,9 +46,14 @@
    "publisher": "www.dt.co.kr",
    "title": "언론사 또 ‘해킹 경보’…한경닷컴, 회원 정보유출 개별 통지중",
    "url": "https://www.dt.co.kr/article/12101706"
+  },
+  {
+   "publisher": "zdnet.co.kr",
+   "title": "한경닷컴, 통합회원 시스템 해킹에 개인정보 털려",
+   "url": "https://zdnet.co.kr/view/?no=20261221141524"
   }
  ],
  "target_text": "한경닷컴 통합회원 관리 시스템에 가입한 회원이다. 만 14세 미만 회원의 법정대리인 인증 정보도 포함된다. (기사 기재)",
  "title": "한경닷컴 통합회원 관리 시스템 회원 개인정보 유출",
- "updated_at": "2026-12-22T08:54:46Z"
+ "updated_at": "2026-12-24T04:32:29Z"
 }

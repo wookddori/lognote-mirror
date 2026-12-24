@@ -41,9 +41,14 @@
    "publisher": "www.dailysecu.com",
    "title": "NHN 자회사 와플랫도 해킹, AI 노인 돌봄 서비스 개인정보 유출",
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210166"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "NHN와플랫, API 해킹...이름·주소·생년월일 등 10종 유출",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028902"
   }
  ],
  "target_text": "NHN의 시니어케어 전문 자회사 엔에이치엔와플랫이 운영하는 AI 기반 노인 돌봄 서비스의 관리자 시스템이다. (기사 기재)",
  "title": "엔에이치엔와플랫 관리자 시스템 API 접근통제 취약점 악용 해킹으로 개인정보 유출",
- "updated_at": "2026-12-12T05:05:56Z"
+ "updated_at": "2026-12-24T04:32:29Z"
 }

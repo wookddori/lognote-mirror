@@ -41,9 +41,14 @@
    "publisher": "www.boannews.com",
    "title": "포항공대, 개인정보 유출... 대학 통합 계정·대학 소속 정보 등 2만여건 유출",
    "url": "https://www.boannews.com/news/articleView.html?idxno=147412"
+  },
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "[단독] 포항공대 해킹 피해 확대…개인정보 2만5,551건 추가 유출, 총 4만5,529건",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=209655"
   }
  ],
  "target_text": "연구장비지원포털과 IT서비스포털이 대상이다. 외부 공격자가 보안 취약점을 이용해 관리자 권한을 획득하고 시스템에 무단 접근한 것으로 기재되었다. (기사 기재)",
  "title": "포항공대 연구장비지원포털·IT서비스포털 해킹 개인정보 유출",
- "updated_at": "2026-11-20T06:50:03Z"
+ "updated_at": "2026-12-24T04:32:29Z"
 }

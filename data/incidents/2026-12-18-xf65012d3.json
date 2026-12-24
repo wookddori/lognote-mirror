@@ -46,9 +46,14 @@
    "publisher": "www.nbntv.co.kr",
    "title": "장로회신학대학교, 위탁업체 '자이닉스' 침해로 개인정보 유출",
    "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029324"
+  },
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "자이닉스 콘텐츠관리시스템 해킹…장로회신학대학교 개인정보 유출 피해",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210354"
   }
  ],
  "target_text": "e강의실과 연계해 강의 동영상과 학습자료를 관리하는 CMS 이용자이다. 학사정보시스템과 e강의실(LMS) 본체는 CMS와 분리돼 있다고 학교 측은 밝혔다. (기사 기재)",
  "title": "장로회신학대학교 e강의실 연계 CMS 외부 공격으로 이용자 개인정보 유출",
- "updated_at": "2026-12-20T23:57:06Z"
+ "updated_at": "2026-12-24T04:32:29Z"
 }

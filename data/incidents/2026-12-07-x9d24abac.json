@@ -56,9 +56,34 @@
    "publisher": "www.boannews.com",
    "title": "NHN두레이 이어 NHN클라우드 해킹... 엔비디아 GPU 드라이버 취약점 때문",
    "url": "https://www.boannews.com/news/articleView.html?idxno=147808"
+  },
+  {
+   "publisher": "www.jemin.com",
+   "title": "NHN클라우드 광주센터 해킹 피해…엔비디아 GPU 보안 취약점 뚫렸다",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=850560"
+  },
+  {
+   "publisher": "byline.network",
+   "title": "NHN클라우드 광주 데이터센터 해킹, 고객 가상 서버 외부 통신 확인",
+   "url": "https://byline.network/?p=9004111222630900"
+  },
+  {
+   "publisher": "www.fnnews.com",
+   "title": "NHN클라우드 광주 데이터센터 해킹 …\" 개인정보 유출 확인안돼\"",
+   "url": "https://www.fnnews.com/news/202612071603256456"
+  },
+  {
+   "publisher": "news.kbs.co.kr",
+   "title": "NHN클라우드 해킹 피해…외부인 무단 접속·악성코드 설치 확인",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731855"
+  },
+  {
+   "publisher": "www.seoul.co.kr",
+   "title": "NHN클라우드는 GPU 드라이버 뚫려 해킹… AI 소프트웨어 보안 ‘비상’",
+   "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/08/20261208002002?wlog_tag3=naver"
   }
  ],
  "target_text": "NHN클라우드 광주 데이터센터(광주 리전)의 컨테이너, 악성코드에 감염된 일부 하이퍼바이저, 그 위에서 구동되던 일부 고객 인스턴스(가상 서버)가 영향을 받았다. (기사 기재)",
  "title": "NHN클라우드 광주 데이터센터 침해사고",
- "updated_at": "2026-12-07T23:05:25Z"
+ "updated_at": "2026-12-24T04:32:29Z"
 }

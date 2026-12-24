@@ -51,9 +51,19 @@
    "publisher": "www.dailysecu.com",
    "title": "[단독] 망고페이 두 차례 해킹…결제·청구 고객 1,429명 개인정보 유출",
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209879"
+  },
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "망고페이, 잇단 해킹에 관리자 시스템 분리…가맹점 관리 시스템 전면 개편",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=209914"
+  },
+  {
+   "publisher": "www.boannews.com",
+   "title": "비대면 모바일 결제 ‘망고페이’ 3차례 해킹에 1400여건 개인정보 유출",
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147756"
   }
  ],
  "target_text": "문자 청구서·결제 서비스 망고페이의 결제·청구 고객, 가맹점 관리 서비스 회원, 가맹점·거래처 대표자가 대상이다. 1차는 서버 보안 취약점을 이용한 무단 접속(11월 16일 19시경~17일 03시경), 2차는 비밀번호 찾기 기능의 결함을 이용해 관리자 계정 비밀번호를 변경·탈취한 것(11월 27일 15시경~23시경)이다. (기사 기재)",
  "title": "엠피솔루션스 망고페이 두 차례 해킹, 결제·청구 고객 1,429명 개인정보 유출",
- "updated_at": "2026-12-02T03:18:35Z"
+ "updated_at": "2026-12-24T04:32:29Z"
 }

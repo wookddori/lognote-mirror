@@ -61,9 +61,14 @@
    "publisher": "news.kbs.co.kr",
    "title": "세종로컬푸드 개인정보 유출 정황…“2차 피해 주의”",
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732452"
+  },
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보·정산계좌 유출 등 공식 확인",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210203"
   }
  ],
  "target_text": "세종로컬푸드 및 2022년 서비스가 종료된 김포로컬푸드의 일반 회원, 판매자(생산자), 관리자 (기사 기재).",
  "title": "행복ICT 서버 침해, 회원·판매자·관리자 개인정보 DB 덤프 파일 생성 정황",
- "updated_at": "2026-12-07T23:05:25Z"
+ "updated_at": "2026-12-24T04:32:29Z"
 }

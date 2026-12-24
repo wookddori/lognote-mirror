@@ -46,9 +46,14 @@
    "publisher": "www.mt.co.kr",
    "title": "기아샵 고객 90만명 개인정보 유출 …차대·차량번호까지 털렸다",
    "url": "https://www.mt.co.kr/industry/2026/12/11/2026121117270828822"
+  },
+  {
+   "publisher": "wemakenews.co.kr",
+   "title": "페이코·티딜 이어 기아샵까지…NHN 보안망 줄줄이 뚫렸다",
+   "url": "https://wemakenews.co.kr/news/view.php?no=27076"
   }
  ],
  "target_text": "기아의 온라인 쇼핑몰 기아샵 고객이며, 시스템 운영은 NHN커머스가 담당한다. 클라우드 사업자의 서버 운영 설비를 통한 외부의 불법적인 접근으로 기아샵 서버에 보안 침해가 발생했다. 기아 자체 전산망에 대한 직접적인 침해는 아니다. (기사 기재)",
  "title": "기아샵 고객 약 90만명 개인정보 유출(NHN클라우드 해킹 여파)",
- "updated_at": "2026-12-12T05:05:56Z"
+ "updated_at": "2026-12-24T04:32:29Z"
 }

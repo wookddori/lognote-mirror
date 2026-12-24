@@ -66,9 +66,14 @@
    "publisher": "www.inews24.com",
    "title": "AI 학습 플랫폼 콴다, 11.5만명 추가 정보 유출 ⋯피해 규모 13배로",
    "url": "http://www.inews24.com/view/9991647"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "매스프레소, AI 학습 플랫폼 콴다 공격당해···주민등록번호 유출 無",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029283"
   }
  ],
  "target_text": "콴다 회원(학생 및 보호자)과 과외 선생님 관련 정보가 대상이며, 시험 대비 서비스, 서비스 이용 기록, AI 튜터 및 이용권, 과외 선생님 소개, 맞춤수업, 개발·테스트 서버 회원정보 사본 등 10개 서비스 영역에서 조회가 이뤄졌다. (기사 기재)",
  "title": "매스프레소 콴다 회원 12만4748명 개인정보 유출",
- "updated_at": "2026-12-24T04:28:55Z"
+ "updated_at": "2026-12-24T04:32:29Z"
 }

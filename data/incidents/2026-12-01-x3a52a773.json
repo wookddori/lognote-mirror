@@ -41,9 +41,19 @@
    "publisher": "news-s.kr",
    "title": "베스핀글로벌 '옵스나우' 해킹… 고객사 AWS·애저·GCP 인증 정보 유출",
    "url": "https://news-s.kr/view.html?id=L2612011338357154"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "옵스나우, 개인정보 ·클라우드 정보 유출 ···국제인증 석 달여 만",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028276"
+  },
+  {
+   "publisher": "www.job-post.co.kr",
+   "title": "옵스나우 해킹 3주째, 피해 규모 여전히 안갯속… 클라우드 인증 정보 유...",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=245580"
   }
  ],
  "target_text": "옵스나우가 운영하는 화이트라벨(W/L) 파트너사 전용 사이트 일부와 해당 사이트에 등록된 고객 정보. 회사 측은 접근이 확인된 범위가 일부 화이트라벨 사이트에 한정된다고 밝혔다. (기사 기재)",
  "title": "옵스나우 화이트라벨 파트너사 사이트 해킹, 클라우드 연동 정보 및 고객 개인정보 유출",
- "updated_at": "2026-12-02T03:18:35Z"
+ "updated_at": "2026-12-24T04:32:29Z"
 }

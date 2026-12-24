@@ -51,9 +51,24 @@
    "publisher": "www.sisafocus.co.kr",
    "title": "삼성증권, 고객 8241명 계좌·주소 등 개인정보 유출",
    "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=367929"
+  },
+  {
+   "publisher": "www.daejonilbo.com",
+   "title": "삼성증권도 뚫렸다… 8241명 계좌번호·운전면허번호 등 유출",
+   "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2315663"
+  },
+  {
+   "publisher": "www.busan.com",
+   "title": "삼성증권도 해킹, 8241명 정보 유출",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026112318104548261"
+  },
+  {
+   "publisher": "www.insightkorea.co.kr",
+   "title": "삼성증권, 고객 8000여 명 개인정보 유출 …증권가 보안 우려 확산",
+   "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=259506"
   }
  ],
  "target_text": "홈페이지 '고객의 소리(VOC)' 시스템에 불만이나 의견을 접수하며 첨부파일·캡처 화면을 올린 고객이다. VOC를 이용하지 않은 고객과는 무관하다고 회사 관계자가 설명했다 (기사 기재).",
  "title": "삼성증권 홈페이지 고객의 소리(VOC) 시스템 해킹, 고객 8241명 개인정보 유출",
- "updated_at": "2026-11-23T11:08:30Z"
+ "updated_at": "2026-12-24T04:32:29Z"
 }
