@@ -4,12 +4,12 @@
  "confirmed_text": "2025년 3월 4일 해킹 발생, 3월 5~6일 회사 공지(기사 기재)",
  "events": [
   {
-   "date_iso": null,
+   "date_iso": "2025-03-04",
    "date_text": "2025.03.04",
    "label": "홈페이지 공격으로 자료 파일 유출(기사 기재)"
   },
   {
-   "date_iso": null,
+   "date_iso": "2025-03-06",
    "date_text": "2025.03.06",
    "label": "회사 공지 및 보도(기사 기재)"
   }

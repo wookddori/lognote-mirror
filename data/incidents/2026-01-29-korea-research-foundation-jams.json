@@ -4,22 +4,22 @@
  "confirmed_text": "2025년 6월 6일 JAMS 비밀번호 찾기 기능의 취약점을 이용한 접근으로 개인정보 열람(기사 기재)",
  "events": [
   {
-   "date_iso": null,
+   "date_iso": "2025-06-06",
    "date_text": "2025.06.06",
    "label": "해커가 JAMS 취약점을 이용해 접근(기사 기재)"
   },
   {
-   "date_iso": null,
+   "date_iso": "2025-06-12",
    "date_text": "2025.06.12",
    "label": "한국연구재단 유출 통지, 일부 항목 누락(기사 기재)"
   },
   {
-   "date_iso": null,
+   "date_iso": "2025-06-17",
    "date_text": "2025.06.17",
    "label": "JAMS 회원 명의 도용 발생(기사 기재)"
   },
   {
-   "date_iso": null,
+   "date_iso": "2026-01-28",
    "date_text": "2026.01.28",
    "label": "개인정보위 전체회의 의결, 01.29 발표(기사 기재)"
   }

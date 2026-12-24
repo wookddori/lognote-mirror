@@ -4,22 +4,22 @@
  "confirmed_text": "2026년 8월 6일 외부기관 제보로 인지, 7일 공개. 유출 시점은 2025년 9월 2일로 기재(기사 기재)",
  "events": [
   {
-   "date_iso": null,
+   "date_iso": "2025-09-02",
    "date_text": "2025.09.02",
    "label": "유출 시점으로 기재(기사 기재)"
   },
   {
-   "date_iso": null,
+   "date_iso": "2026-08-06",
    "date_text": "2026.08.06",
    "label": "외부기관 제보로 인지(기사 기재)"
   },
   {
-   "date_iso": null,
+   "date_iso": "2026-08-07",
    "date_text": "2026.08.07",
    "label": "유출 사실 공개(기사 기재)"
   },
   {
-   "date_iso": null,
+   "date_iso": "2026-08-10",
    "date_text": "2026.08.10",
    "label": "당 대표 직무대행 공식 사과(기사 기재)"
   }

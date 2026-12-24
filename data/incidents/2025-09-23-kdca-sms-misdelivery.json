@@ -4,12 +4,12 @@
  "confirmed_text": "2025년 8월 1일 결과지 열람 링크가 담긴 문자가 잘못 발송됨(기사 기재)",
  "events": [
   {
-   "date_iso": null,
+   "date_iso": "2025-08-01",
    "date_text": "2025.08.01",
    "label": "문자 오발송 발생(기사 기재)"
   },
   {
-   "date_iso": null,
+   "date_iso": "2025-09-23",
    "date_text": "2025.09.23",
    "label": "관련 내용 보도(기사 기재)"
   }
