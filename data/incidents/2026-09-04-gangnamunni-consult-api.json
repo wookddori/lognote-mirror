@@ -36,9 +36,24 @@
    "publisher": "강남언니(힐링페이퍼)",
    "title": "개인정보 유출 안내 및 사과문",
    "url": "https://www.gangnamunni.com/discovery/site/stray-prong-71918885"
+  },
+  {
+   "publisher": "biz.chosun.com",
+   "title": "사진까지… 강남언니, 개인정보 유출 172만명 늘어",
+   "url": "https://biz.chosun.com/topics/topics_social/2026/12/11/XNQ3RXI3SBGEVGIAM4BGZFJBPE/"
+  },
+  {
+   "publisher": "www.mydaily.co.kr",
+   "title": "강남언니, 고객 172만명 개인정보 유출 …시술 정보·사진 포함",
+   "url": "https://www.mydaily.co.kr/page/view/2026121119391660968"
+  },
+  {
+   "publisher": "www.boannews.com",
+   "title": "강남언니, 시술 내역·사진도 유출... 7월에도 172만명 피해",
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147957"
   }
  ],
  "target_text": "일부 고객(공지 기재)",
  "title": "상담내역 조회 연동 기능(API) 비정상 접근으로 고객 정보 유출",
- "updated_at": "2026-12-18T03:00:08Z"
+ "updated_at": "2026-12-24T04:40:09Z"
 }

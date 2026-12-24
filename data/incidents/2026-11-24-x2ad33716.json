@@ -26,9 +26,14 @@
    "publisher": "www.boannews.com",
    "title": "‘rERP’ 해킹, 파장은?... 약한 고리 대학 노린 ‘산학연’ 전체 위기",
    "url": "https://www.boannews.com/news/articleView.html?idxno=147469"
+  },
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "대학 30여 곳 연쇄 해킹 여파…연구관리시스템 외부 접속 차단하고 2차 인증 도입 나선 대학들",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=209822"
   }
  ],
  "target_text": "전국 다수 대학의 산학협력단이 연구비 관리, 회계, 예산, 정산 업무에 공통으로 사용하는 연구행정통합시스템(rERP). rERP를 자체 구축 형태로 운영하는 대학이 주로 공격받은 것으로 알려졌다. (기사 기재)",
  "title": "국내 대학 연구행정통합시스템(rERP) 집중 공격 연쇄 해킹",
- "updated_at": "2026-11-24T12:05:25Z"
+ "updated_at": "2026-12-24T04:40:09Z"
 }

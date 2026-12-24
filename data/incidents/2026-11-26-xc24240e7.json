@@ -51,9 +51,24 @@
    "publisher": "www.job-post.co.kr",
    "title": "CJ올리브영, 개인정보 유출 ...핵심 금융·인증 정보 비유출?",
    "url": "https://www.job-post.co.kr/news/articleView.html?idxno=241357"
+  },
+  {
+   "publisher": "www.thelec.kr",
+   "title": "올리브영 고객·임직원 정보 유출 ...일부 암호화 안돼",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66033"
+  },
+  {
+   "publisher": "www.mt.co.kr",
+   "title": "정보 240만건 유출 된 올리브영...'인증 밖' 시스템 뚫렸다",
+   "url": "https://www.mt.co.kr/living/2026/11/28/2026112715044820766"
+  },
+  {
+   "publisher": "www.ggilbo.com",
+   "title": "올리브영, 개인정보 790명 유출 … 내 정보 도 털렸을까?",
+   "url": "https://www.ggilbo.com/news/articleView.html?idxno=1195956"
   }
  ],
  "target_text": "고객용 쇼핑 서비스가 아닌 회사 내부 업무시스템이 대상이었으며, 피해자는 임직원 639명, 협력사 관계자 106명, 일반 고객 45명이다 (기사 기재).",
  "title": "CJ올리브영 업무시스템 외부 비인가 접근으로 임직원·협력사·고객 790명 회원번호 유출",
- "updated_at": "2026-11-27T00:50:50Z"
+ "updated_at": "2026-12-24T04:40:09Z"
 }

@@ -61,9 +61,19 @@
    "publisher": "과학기술정보통신부",
    "title": "과기정통부, LG 계열사 대상 침해사고 조사 착수",
    "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188086"
+  },
+  {
+   "publisher": "www.g-enews.com",
+   "title": "NHN클라우드·LG CNS 잇단 사이버 침해…국가·기업 정보 자산 '위협'",
+   "url": "https://www.g-enews.com/view.php?ud=2026120810283035623d7a510102_1"
+  },
+  {
+   "publisher": "news.mtn.co.kr",
+   "title": "보안 투자 늘리고도 뚫렸다...LG CNS·NHN클라우드 해킹 , 보안관리 허점...",
+   "url": "https://news.mtn.co.kr/article/2026120816174762255"
   }
  ],
  "target_text": "LG CNS가 일부 LG 계열사에 제공하는 클라우드PC(가상 데스크톱 인프라) 통합 관리 서버이다. (기사 기재)",
  "title": "LG CNS 계열사 클라우드PC 관리 서버 외부 침해 정황",
- "updated_at": "2026-12-18T02:14:22Z"
+ "updated_at": "2026-12-24T04:40:09Z"
 }

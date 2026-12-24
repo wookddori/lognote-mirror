@@ -51,9 +51,24 @@
    "publisher": "www.globale.co.kr",
    "title": "한국수자원공사, 인사통합시스템 해킹으로 임직원 8,429건 유출 건, 상세...",
    "url": "https://www.globale.co.kr/news/articleView.html?idxno=42402"
+  },
+  {
+   "publisher": "www.shinailbo.co.kr",
+   "title": "수자원공사, 고객·직원 1만6600여명 개인정보 유출",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097002"
+  },
+  {
+   "publisher": "www.yna.co.kr",
+   "title": "수자원공사, 고객 이어 직원 정보 도 유출 …1만6천여명 피해",
+   "url": "https://www.yna.co.kr/view/AKR20261222089400063?input=1195m"
+  },
+  {
+   "publisher": "www.daejonilbo.com",
+   "title": "수자원공사, 고객·임직원 개인정보 잇따라 유출",
+   "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2322551"
   }
  ],
  "target_text": "전자조달시스템의 일부 소수 기업 고객과 기업체 직원, 지방상수도시스템 고객, 인사시스템의 내부 직원이 대상이다. (기사 기재)",
  "title": "한국수자원공사 전자조달·지방상수도·인사 시스템 고객 및 직원 정보 유출",
- "updated_at": "2026-12-24T04:32:29Z"
+ "updated_at": "2026-12-24T04:40:09Z"
 }

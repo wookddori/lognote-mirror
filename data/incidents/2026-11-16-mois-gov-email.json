@@ -36,9 +36,14 @@
    "publisher": "CWN뉴스",
    "title": "행정기관 업무용 이메일 300여개 노출…해킹 경로 추적",
    "url": "https://www.cwn.kr/news/articleView.html?idxno=61870"
+  },
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "[이슈] 행안부, 업무메일 300여 계정 해킹 당해…민원인도 유출 통지 받았나",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=209825"
   }
  ],
  "target_text": "국가정보자원관리원이 운영하는 행정업무용 이메일 시스템. 일부 지방정부의 취약한 네트워크를 거쳐 통합인증(SSO) 취약점이 악용된 것으로 파악됐다고 보도됨(기사 기재)",
  "title": "행정업무용 이메일 계정 300여 개 비정상 접속, 개인정보 유출 신고",
- "updated_at": "2026-11-20T01:26:18Z"
+ "updated_at": "2026-12-24T04:40:09Z"
 }

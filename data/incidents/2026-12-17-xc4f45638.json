@@ -56,9 +56,19 @@
    "publisher": "www.news1.kr",
    "title": "SC제일은행도 해킹 피해…고객 개인정보 유출",
    "url": "https://www.news1.kr/photos/8269273"
+  },
+  {
+   "publisher": "www.sedaily.com",
+   "title": "SC제일銀 해커, 주민번호로 예금 인출 시도",
+   "url": "https://www.sedaily.com/article/20129826"
+  },
+  {
+   "publisher": "www.sedaily.com",
+   "title": "SC제일銀 해커, 고객 정보 빼낸 뒤 출금 시도",
+   "url": "https://www.sedaily.com/article/20129952"
   }
  ],
  "target_text": "SC제일은행 인터넷뱅킹 부가서비스 이용 고객 (기사 기재)",
  "title": "SC제일은행 인터넷뱅킹 부가서비스 비정상 조회로 고객 236명 정보 유출",
- "updated_at": "2026-12-17T14:19:36Z"
+ "updated_at": "2026-12-24T04:40:09Z"
 }

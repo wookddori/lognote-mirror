@@ -36,9 +36,24 @@
    "publisher": "데일리시큐",
    "title": "[긴급 속보] 아키라 랜섬웨어 조직, LG에너지솔루션 내부자료 1.7TB 유출",
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=202488"
+  },
+  {
+   "publisher": "www.m-i.kr",
+   "title": "정부, LG엔솔·LG CNS 사이버 침해 사고 조사 나선다",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2028130"
+  },
+  {
+   "publisher": "news.kbs.co.kr",
+   "title": "LG엔솔 사이버 공격 받아 전세계 생산라인 중단",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732943"
+  },
+  {
+   "publisher": "www.asiaa.co.kr",
+   "title": "'사이버 공격' LG엔솔, 글로벌 공장 15곳 전체 가동 재개...셧다운 87시간...",
+   "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=275014"
   }
  ],
  "target_text": "미국 공장 관련 임직원·고객·협력사 자료(기사 기재)",
  "title": "랜섬웨어 조직 아키라, 내부 자료 1.7TB 탈취 주장",
- "updated_at": "2026-11-11T13:42:08Z"
+ "updated_at": "2026-12-24T04:40:09Z"
 }

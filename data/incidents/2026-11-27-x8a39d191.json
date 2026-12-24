@@ -61,9 +61,24 @@
    "publisher": "www.delighti.co.kr",
    "title": "우정사업본부, 우체국 개인정보 유출 피해 접수…실질적 피해 발생 시 ...",
    "url": "https://www.delighti.co.kr/news/articleView.html?idxno=125983"
+  },
+  {
+   "publisher": "news.kbs.co.kr",
+   "title": "인터넷우체국 해킹…등기 이용자 11만명 이상 정보 유출",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725155"
+  },
+  {
+   "publisher": "www.newsis.com",
+   "title": "73만명 집주소 털린 인터넷우체국 해킹… '초정밀 타깃 스미싱' 초비상",
+   "url": "https://www.newsis.com/view/NISX20261130_0003889587"
+  },
+  {
+   "publisher": "news.kbs.co.kr",
+   "title": "‘73만 명’ 개인정보 유출 …인터넷우체국 보안 취약점 조치 완료",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727186"
   }
  ],
  "target_text": "인터넷우체국 모바일의 '수취인 배달장소 변경서비스'를 이용하는 등기우편 수취인 고객이다. (기사 기재)",
  "title": "우정사업본부 인터넷우체국 모바일 해외 IP 해킹으로 등기우편 수취인 정보 유출",
- "updated_at": "2026-12-24T04:32:29Z"
+ "updated_at": "2026-12-24T04:40:09Z"
 }

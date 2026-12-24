@@ -41,9 +41,14 @@
    "publisher": "news.mtn.co.kr",
    "title": "[단독] SOOP 해킹당했다…회원 개인정보 ·인증 토큰 유출",
    "url": "https://news.mtn.co.kr/article/2026120912222223121"
+  },
+  {
+   "publisher": "it.chosun.com",
+   "title": "숲토어 제휴사 관리 기능 뚫려… 숲 이용자 668명 정보 유출",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002994"
   }
  ],
  "target_text": "SOOP이 운영하는 온라인 쇼핑몰 '숲토어'의 제휴사 관리 시스템 보안 취약점을 악용해 내부 데이터베이스에 접근했으며, SQL 인젝션 수법이 쓰인 것으로 확인됐다. (기사 기재)",
  "title": "SOOP 숲토어 제휴사 관리 시스템 SQL 인젝션 해킹으로 회원 정보 유출",
- "updated_at": "2026-12-09T08:05:55Z"
+ "updated_at": "2026-12-24T04:40:09Z"
 }

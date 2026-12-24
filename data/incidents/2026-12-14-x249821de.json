@@ -51,9 +51,24 @@
    "publisher": "www.news1.kr",
    "title": "'본죽' 본그룹, 랜섬웨어 공격…주문 중단·일부 매장 결제 차질",
    "url": "https://www.news1.kr/industry/distribution/6385860"
+  },
+  {
+   "publisher": "www.seoulfn.com",
+   "title": "본죽 운영 본아이에프 랜섬웨어 피해···전국 가맹점 영향",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=645762"
+  },
+  {
+   "publisher": "www.mdtoday.co.kr",
+   "title": "본죽, 랜섬웨어 공격에 임직원 개인정보 유출 …주민번호도 포함",
+   "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631881"
+  },
+  {
+   "publisher": "www.e-science.co.kr",
+   "title": "랜섬웨어에 개인정보 유출 우려...본아이에프 보안 관리 '빨간불'",
+   "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142384"
   }
  ],
  "target_text": "본죽·본도시락 등을 운영하는 본그룹의 서버와 외식 프랜차이즈 사업을 담당하는 본아이에프 일부 가맹점의 키오스크 및 POS 단말기가 대상이다. (기사 기재)",
  "title": "본그룹 랜섬웨어 공격, 일부 가맹점 키오스크·POS 사용 차질",
- "updated_at": "2026-12-14T04:57:23Z"
+ "updated_at": "2026-12-24T04:40:09Z"
 }

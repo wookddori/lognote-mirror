@@ -36,9 +36,19 @@
    "publisher": "www.vegannews.co.kr",
    "title": "스펙트라, 일부 서버 무단 접근 확인…이메일 유출 여부 조사",
    "url": "https://www.vegannews.co.kr/news/article.html?no=416876"
+  },
+  {
+   "publisher": "www.wolyo.co.kr",
+   "title": "[단독] 네이트, 고객 이메일 주소 유출 가능성...외부 상담 시스템서 침...",
+   "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321584"
+  },
+  {
+   "publisher": "www.newsway.co.kr",
+   "title": "네이트 고객 이메일 주소 유출 정황…외주업체 시스템 침해",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026120420305956363"
   }
  ],
  "target_text": "기업용 상담 및 AI 커뮤니케이션 솔루션 스펙트라의 사내 서버와 구독 서비스 운영 서버 일부, 해당 서비스의 상담 이용자(기사 기재).",
  "title": "스펙트라 서버 침해, 상담 서비스 이용자 연락처 유출 가능성",
- "updated_at": "2026-12-24T04:32:29Z"
+ "updated_at": "2026-12-24T04:40:09Z"
 }
