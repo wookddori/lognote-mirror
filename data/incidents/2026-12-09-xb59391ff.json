@@ -1,0 +1,34 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "KCC는 12월 5일 거래처 인터넷 주문 시스템 스마트파트너가 불법 접근을 받아 6만 2천여 명의 개인정보가 유출됐다고 밝혔다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-05",
+   "date_text": "12.05",
+   "label": "KCC가 거래처 인터넷 주문 시스템 불법 접근과 개인정보 유출을 공개(기사 기재)"
+  }
+ ],
+ "investigating": false,
+ "leaked_items_short": "이름, 연락처, 이메일 주소, 차량 번호",
+ "leaked_items_text": "이름, 연락처, 이메일 주소, 차량 번호. (기사 기재)",
+ "notices": [],
+ "org_name": "KCC",
+ "reported_date": "2026-12-09",
+ "response_text": "사고 인지 직후 해당 IP를 차단하고 서비스를 일시 중단했다. 외부 전문 기관을 통해 전사 시스템 조사를 진행 중이며 AI 기반 보안 점검 시스템 구축을 추진한다고 밝혔다. (기사 기재)",
+ "scale_short": "약 6만 2천 명",
+ "scale_text": "6만 2천여 명. (기사 기재)",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-09-xb59391ff",
+ "sources": [
+  {
+   "publisher": "www.gukjenews.com",
+   "title": "KCC 인터넷 주문 시스템 해킹…6만 2천여 명 개인정보 유출",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3776332"
+  }
+ ],
+ "target_text": "스마트파트너를 이용한 거래처 직원과 운송기사 등. (기사 기재)",
+ "title": "KCC 거래처 인터넷 주문 시스템 불법 접근으로 개인정보 유출",
+ "updated_at": "2026-12-24T07:05:35Z"
+}

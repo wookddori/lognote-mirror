@@ -1,0 +1,39 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "카페 모바일 주문·결제 플랫폼 패스오더(운영사 페이타랩)는 11월 23일 22시 48분부터 24일 14시 36분까지 외부 공격으로 회원 개인정보 일부가 유출됐다고 11월 26일 회원에게 안내했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-11-23",
+   "date_text": "11.23~24",
+   "label": "외부 공격자가 자동화 프로그램으로 서버에 비정상 반복 접속해 일부 정보를 조회(기사 기재)"
+  },
+  {
+   "date_iso": "2026-11-26",
+   "date_text": "11.26",
+   "label": "회원에게 개인정보 유출 안내 문자 발송(기사 기재)"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "휴대폰 번호, 닉네임, 프로필 이미지, 포인트·스탬프 잔액",
+ "leaked_items_text": "휴대폰 번호, 닉네임, 프로필 이미지, 매장 포인트와 스탬프 잔액, 패스머니 포인트 잔액. 이름, 비밀번호, 결제 카드 정보, 이메일 주소는 유출되지 않았다고 회사가 설명했다. (기사 기재)",
+ "notices": [],
+ "org_name": "패스오더(페이타랩)",
+ "reported_date": "2026-11-26",
+ "response_text": "외부 공격을 차단하고 보안 수정 조치를 적용했으며 관계 기관에 신고했다. 현재까지 계정 탈취나 포인트 부정 사용 피해는 확인되지 않았다고 밝혔다. 보상·이벤트 명목 문자 메시지의 링크에 접속하지 말 것을 당부했다. (기사 기재)",
+ "scale_short": "규모 미공개",
+ "scale_text": "기사에 유출 규모가 적혀 있지 않다.",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-11-26-xab2cac2b",
+ "sources": [
+  {
+   "publisher": "www.consumernews.co.kr",
+   "title": "[단독] 패스오더, 휴대폰 번호·프로필 이미지 등 고객 개인정보 유출",
+   "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=769180"
+  }
+ ],
+ "target_text": "패스오더 회원. (기사 기재)",
+ "title": "패스오더 외부 공격으로 고객 휴대폰 번호·포인트 정보 유출",
+ "updated_at": "2026-12-24T07:05:34Z"
+}
