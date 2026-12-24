@@ -14,7 +14,7 @@
    "label": "선관위가 개인정보위에 유출 신고(기사 기재)"
   }
  ],
- "investigating": true,
+ "investigating": false,
  "leaked_items_short": "유권자 이름·성별",
  "leaked_items_text": "유권자 이름, 성별 등이 적힌 선거인명부 대조전표(기사 기재)",
  "notices": [],
@@ -35,5 +35,5 @@
  ],
  "target_text": "잠실7동 제2투표소에서 임시 배부된 대조전표 대상 유권자(기사 기재)",
  "title": "6·3 선거 잠실7동 투표소 대조전표 외부 노출",
- "updated_at": "2026-11-09T03:11:35Z"
+ "updated_at": "2026-12-24T04:45:05Z"
 }

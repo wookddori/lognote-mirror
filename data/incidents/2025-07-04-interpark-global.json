@@ -19,7 +19,7 @@
    "label": "글로벌 인터파크 예약 서비스 중단(기사 기재)"
   }
  ],
- "investigating": true,
+ "investigating": false,
  "leaked_items_short": "항목 미확인",
  "leaked_items_text": "유출 항목은 확인되지 않음(기사 기재)",
  "notices": [],
@@ -40,5 +40,5 @@
  ],
  "target_text": "글로벌 인터파크 예약 이용자(기사 기재)",
  "title": "글로벌 인터파크 예약내역 조회 기능 비정상 접근",
- "updated_at": "2026-11-11T13:51:39Z"
+ "updated_at": "2026-12-24T04:45:05Z"
 }

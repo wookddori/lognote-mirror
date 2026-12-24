@@ -14,7 +14,7 @@
    "label": "의료영상시스템 정상 복구(기사 기재)"
   }
  ],
- "investigating": true,
+ "investigating": false,
  "leaked_items_short": "유출 여부 미확인",
  "leaked_items_text": "개인정보 유출 여부는 확인되지 않았고 분석 중(기사 기재)",
  "notices": [],
@@ -40,5 +40,5 @@
  ],
  "target_text": "의료영상시스템(PACS)(기사 기재)",
  "title": "랜섬웨어 공격으로 의료영상시스템 장애 후 복구",
- "updated_at": "2026-11-11T13:42:08Z"
+ "updated_at": "2026-12-24T04:45:05Z"
 }

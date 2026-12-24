@@ -9,7 +9,7 @@
    "label": "중요 문서 대량 유출 보도(기사 기재)"
   }
  ],
- "investigating": true,
+ "investigating": false,
  "leaked_items_short": "중요 문서",
  "leaked_items_text": "중요 문서(기사 기재)",
  "notices": [],
@@ -30,5 +30,5 @@
  ],
  "target_text": "국토교통부 문서(기사 기재)",
  "title": "중요 문서 대량 유출, 세종시 쓰레기장 조사로 확인",
- "updated_at": "2026-11-10T10:38:15Z"
+ "updated_at": "2026-12-24T04:45:05Z"
 }

@@ -25971,7 +25971,7 @@
      "label": "강사·멘토에게 재발방지 대책 공문 발송(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "이름·연락처·계좌번호 등",
    "leaked_items_text": "이름, 이메일, 전화번호, 암호화된 비밀번호, 주소, 직무·직책, 배송 메모, 추가로 은행명·계좌번호·여권번호·카드번호 일부 등. 주민등록번호는 기사별 서술이 달라 확인 중(기사 기재)",
    "notices": [],
@@ -25997,7 +25997,7 @@
    ],
    "target_text": "패스트캠퍼스, 콜로소, 제로베이스 등 8개 브랜드의 일반 회원, 강사, 기업 고객(기사 기재)",
    "title": "깃허브 마스터 계정 키 탈취로 개인정보 유출, 계좌번호 등 추가 유출 가능성",
-   "updated_at": "2026-12-18T03:00:08Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -26010,7 +26010,7 @@
      "label": "랜섬웨어 조직이 다크웹에 자료 게시(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "재무·인사·품질·거래처 문서(주장)",
    "leaked_items_text": "공격 조직 주장 기준 재무 자료, 직원 신분증·급여·인사 문서, 판매·품질 보고서, 협력사·고객사 문서 등(기사 기재)",
    "notices": [],
@@ -26036,7 +26036,7 @@
    ],
    "target_text": "반도체 장비 부품 세정·코팅 상장사 코미코(기사 기재)",
    "title": "랜섬웨어 조직이 내부 문건 확보 주장, 다크웹 게시",
-   "updated_at": "2026-11-11T13:51:39Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "insider",
@@ -26088,7 +26088,7 @@
      "label": "선관위가 개인정보위에 유출 신고(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "유권자 이름·성별",
    "leaked_items_text": "유권자 이름, 성별 등이 적힌 선거인명부 대조전표(기사 기재)",
    "notices": [],
@@ -26109,7 +26109,7 @@
    ],
    "target_text": "잠실7동 제2투표소에서 임시 배부된 대조전표 대상 유권자(기사 기재)",
    "title": "6·3 선거 잠실7동 투표소 대조전표 외부 노출",
-   "updated_at": "2026-11-09T03:11:35Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -26127,7 +26127,7 @@
      "label": "홈페이지에 유출 사실 공지(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "이름·연락처·주소 등",
    "leaked_items_text": "이름, 휴대전화번호, 이메일, 주소, 성별, 아이디, 암호화된 비밀번호 등. 기사별로 연계정보(CI) 또는 생년월일 언급(기사 기재)",
    "notices": [],
@@ -26153,7 +26153,7 @@
    ],
    "target_text": "CU POST 온라인 회원, 수하인 등 제3자 정보는 제외라고 회사 설명(기사 기재)",
    "title": "CU POST 회원 개인정보 유출",
-   "updated_at": "2026-11-08T23:38:04Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -26563,7 +26563,7 @@
      "label": "수사 확대 보도(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "주소·가족관계·차적 정보 등",
    "leaked_items_text": "주소, 가족관계, 4대보험, 차적조회 정보 등이 홍보 문구에 언급됨, 기관별 확정 항목은 기사에 없음(기사 기재)",
    "notices": [],
@@ -26589,7 +26589,7 @@
    ],
    "target_text": "행정안전부, 국토교통부, 국민건강보험공단 등 공공기관, 시중은행 등 금융기관, 통신사, 택배업체(기사 기재)",
    "title": "보복 대행 일당 개인정보 입수 정황, 공공기관·금융기관 등 40여 곳 압수수색",
-   "updated_at": "2026-11-08T23:38:04Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -26890,7 +26890,7 @@
      "label": "랜섬웨어 조직 공격 보도(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "확인되지 않음",
    "leaked_items_text": "제목에서 확인되지 않음",
    "notices": [],
@@ -26911,7 +26911,7 @@
    ],
    "target_text": "현대엘리베이터(기사 기재)",
    "title": "랜섬웨어 조직 공격 피해, 이후 6곳 추가 공격 보도",
-   "updated_at": "2026-11-11T13:42:08Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "insider",
@@ -26924,7 +26924,7 @@
      "label": "중요 문서 대량 유출 보도(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "중요 문서",
    "leaked_items_text": "중요 문서(기사 기재)",
    "notices": [],
@@ -26945,7 +26945,7 @@
    ],
    "target_text": "국토교통부 문서(기사 기재)",
    "title": "중요 문서 대량 유출, 세종시 쓰레기장 조사로 확인",
-   "updated_at": "2026-11-10T10:38:15Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "unknown",
@@ -27122,17 +27122,22 @@
      "date_iso": "2026-03-13",
      "date_text": "03.13",
      "label": "교사노조가 교육부·개인정보보호위원회에 조사 요구(기사 기재)"
+    },
+    {
+     "date_iso": "2026-12-09",
+     "date_text": "12.09",
+     "label": "개인정보보호위원회 전체회의에서 과징금 17억2,200만원, 시정명령, 공표명령 의결(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "이름·연락처·학교 등",
-   "leaked_items_text": "이름, 생년월일, 성별, 휴대전화번호, 학교 정보(기사 기재)",
+   "leaked_items_text": "아이디, 이름, 성별, 생년월일, 이메일, 휴대전화 번호, 근무 학교 이름과 주소, 교장 이름, 담임 여부, 담당 학년·반, 임용 연도 등이 유출됐다. (기사 기재)",
    "notices": [],
    "org_name": "아이스크림미디어",
    "reported_date": "2026-03-16",
-   "response_text": "교육부가 2차 피해 대비 학부모 대상 주의 공문 발송, 교사노조가 관계기관에 조사 요구(기사 기재)",
-   "scale_short": "미공개(제목 17만명)",
-   "scale_text": "기사 제목에 교사 17만명 표기, 확정 규모는 본문에 없음",
+   "response_text": "교육부가 2차 피해 대비 학부모 대상 주의 공문 발송, 교사노조가 관계기관에 조사 요구(기사 기재) 개인정보보호위원회는 2026년 12월 9일 전체회의에서 안전조치 의무 위반(관리자 페이지 외부 접근 미통제, 안전한 인증수단 미적용, 접속기록 미보관)을 이유로 과징금 17억2,200만원과 시정명령, 처분 사실 공표명령을 의결했고 10일 밝혔다. 사고는 2025년 6월에 발생했고, 한국인터넷진흥원이 다른 침해사고를 조사하던 중 유출 정황을 발견해 통보하면서 2026년 3월에 인지했다. (기사 기재)",
+   "scale_short": "교사 개인정보 약 45만 건",
+   "scale_text": "개인정보보호위원회는 교사 개인정보 약 45만 건이 유출된 것으로 확인했다. 당초 20만 건 안팎으로 파악했으나 디지털 포렌식으로 접속 기록을 복구해 늘었으며, 약 8시간 동안 관리자 페이지에 약 46만 회 접근한 것으로 나타났다. (기사 기재)",
    "sector": "education",
    "sector_tags": [],
    "slug": "2026-03-16-icecream-media",
@@ -27160,7 +27165,7 @@
    ],
    "target_text": "교사 회원(기사 기재)",
    "title": "교사 회원 개인정보 유출",
-   "updated_at": "2026-12-24T04:40:09Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -27217,7 +27222,7 @@
      "label": "자회사 해킹 정황, 해커가 내부 자료 탈취 주장(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "내부 자료",
    "leaked_items_text": "내부 자료(기사 기재)",
    "notices": [],
@@ -27238,7 +27243,7 @@
    ],
    "target_text": "아주홀딩스(아주약품) 관련(기사 기재)",
    "title": "자회사 해킹 정황, 해커가 내부 자료 탈취 주장",
-   "updated_at": "2026-11-11T13:42:08Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -27319,7 +27324,7 @@
      "label": "랜섬웨어 해킹 피해 보도(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "확인되지 않음",
    "leaked_items_text": "제목에서 확인되지 않음",
    "notices": [],
@@ -27340,7 +27345,7 @@
    ],
    "target_text": "성우(기사 기재)",
    "title": "2차전지 부품 제조사 랜섬웨어 해킹 피해",
-   "updated_at": "2026-11-11T13:42:08Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -27387,7 +27392,7 @@
      "label": "킬린 조직에 정보 유출 보도(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "확인되지 않음",
    "leaked_items_text": "제목에서 확인되지 않음",
    "notices": [],
@@ -27408,7 +27413,7 @@
    ],
    "target_text": "피에스테크놀러지(기사 기재)",
    "title": "랜섬웨어 조직 킬린에 정보 유출",
-   "updated_at": "2026-11-11T13:42:08Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -27421,7 +27426,7 @@
      "label": "홈페이지 해킹으로 회원 개인정보 유출 가능성 확인(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "회원 개인정보",
    "leaked_items_text": "회원 개인정보(기사 기재)",
    "notices": [],
@@ -27442,7 +27447,7 @@
    ],
    "target_text": "뇌신경과학회 관련(기사 기재)",
    "title": "홈페이지 해킹으로 회원 개인정보 유출 가능성 확인",
-   "updated_at": "2026-11-11T12:45:53Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -27455,7 +27460,7 @@
      "label": "해킹 정황 보도(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "협력 문서",
    "leaked_items_text": "KAI 협력 문서(노출 가능성, 기사 기재)",
    "notices": [],
@@ -27476,7 +27481,7 @@
    ],
    "target_text": "율곡, KAI 협력 문서(기사 기재)",
    "title": "항공기 부품업체 해킹 정황, KAI 협력 문서 외부 노출 우려",
-   "updated_at": "2026-11-11T13:42:08Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -27770,7 +27775,7 @@
      "label": "의료영상시스템 정상 복구(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "유출 여부 미확인",
    "leaked_items_text": "개인정보 유출 여부는 확인되지 않았고 분석 중(기사 기재)",
    "notices": [],
@@ -27796,7 +27801,7 @@
    ],
    "target_text": "의료영상시스템(PACS)(기사 기재)",
    "title": "랜섬웨어 공격으로 의료영상시스템 장애 후 복구",
-   "updated_at": "2026-11-11T13:42:08Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -27814,7 +27819,7 @@
      "label": "당일 오후 복구(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "유출 없음(병원 설명)",
    "leaked_items_text": "병원은 환자 개인정보 유출이 없었다고 설명(기사 기재)",
    "notices": [],
@@ -27835,7 +27840,7 @@
    ],
    "target_text": "병원 영상 저장·전송 시스템(기사 기재)",
    "title": "랜섬웨어 공격으로 영상검사 시스템 장애, 당일 복구",
-   "updated_at": "2026-11-11T13:42:08Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -28191,7 +28196,7 @@
      "label": "교육부 사이버안전센터 통보, 보도(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "게시물·작성자 정보 일부",
    "leaked_items_text": "공지사항 게시물(게시일, 작성자명, 암호화된 비밀번호, 작성자 IP, 이메일 항목이 샘플에 포함)(기사 기재)",
    "notices": [],
@@ -28217,7 +28222,7 @@
    ],
    "target_text": "충북대 수의과대학 홈페이지 게시물 작성자(기사 기재)",
    "title": "수의과대학 웹사이트 해킹, 해커가 다크웹 포럼에 판매 게시",
-   "updated_at": "2026-11-11T13:42:08Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -28240,7 +28245,7 @@
      "label": "학교 조사 중 입장 보도(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "범위 미확인(650GB 탈취 주장)",
    "leaked_items_text": "랜섬웨어 그룹은 내부 자료 650GB 탈취와 구성원 정보 목록 일부 공개를 주장, 유출 범위는 확인되지 않음(기사 기재)",
    "notices": [],
@@ -28266,7 +28271,7 @@
    ],
    "target_text": "학사정보시스템 및 대학 구성원 정보(기사 기재)",
    "title": "랜섬웨어 공격으로 학사정보시스템 피해, 자료 탈취 주장",
-   "updated_at": "2026-11-11T13:42:08Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -28794,7 +28799,7 @@
      "label": "해커 조직 공격 피해 보도(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "확인되지 않음",
    "leaked_items_text": "제목에서 확인되지 않음",
    "notices": [],
@@ -28815,7 +28820,7 @@
    ],
    "target_text": "심텍(기사 기재)",
    "title": "해커 조직 연쇄 공격 피해 보도",
-   "updated_at": "2026-11-11T13:42:08Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -28887,7 +28892,7 @@
      "label": "랜섬웨어 공격 보도(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "주민번호·주소·성별 등(미확정)",
    "leaked_items_text": "공격자 접근 가능성이 거론된 항목은 주민등록번호, 주소, 성별 등(기사 기재)",
    "notices": [],
@@ -28908,7 +28913,7 @@
    ],
    "target_text": "헌혈자(기사 기재)",
    "title": "혈액공급기관 랜섬웨어 공격, 헌혈자 정보 보유 주장",
-   "updated_at": "2026-11-11T13:42:08Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "unknown",
@@ -29126,7 +29131,7 @@
      "label": "랜섬웨어 감염으로 내부 데이터 탈취, 개인정보 포함(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "내부 데이터, 성명 등 개인정보",
    "leaked_items_text": "내부 데이터, 성명 등 개인정보(기사 기재)",
    "notices": [],
@@ -29152,7 +29157,7 @@
    ],
    "target_text": "AIP자산운용 관련(기사 기재)",
    "title": "랜섬웨어 감염으로 내부 데이터 탈취, 개인정보 포함",
-   "updated_at": "2026-11-11T12:45:53Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -29405,7 +29410,7 @@
      "label": "랜섬웨어 감염 보도(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "확인되지 않음",
    "leaked_items_text": "제목에서 확인되지 않음",
    "notices": [],
@@ -29426,7 +29431,7 @@
    ],
    "target_text": "GJ텍(기사 기재)",
    "title": "랜섬웨어 감염",
-   "updated_at": "2026-11-10T10:38:15Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "unknown",
@@ -29699,7 +29704,7 @@
      "label": "오전 11시 30분경 백업으로 복구(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "유출 여부 기사에 없음",
    "leaked_items_text": "정보 유출 여부는 기사에 없음",
    "notices": [],
@@ -30000,7 +30005,7 @@
    ],
    "target_text": "예스24 홈페이지·앱 이용자(기사 기재)",
    "title": "랜섬웨어 재공격으로 홈페이지·앱 약 7시간 중단(2차, 8월)",
-   "updated_at": "2026-11-10T09:35:24Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -30018,7 +30023,7 @@
      "label": "홈페이지 접속 장애 시작(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "미공개",
    "leaked_items_text": "탈취 데이터 내용은 공개되지 않음(기사 기재)",
    "notices": [],
@@ -30044,7 +30049,7 @@
    ],
    "target_text": "공식 홈페이지와 스페셜포스 게임 사이트(기사 기재)",
    "title": "랜섬웨어 공격으로 홈페이지 접속 장애, KISA 기술지원 미동의",
-   "updated_at": "2026-11-11T13:42:08Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -30140,7 +30145,7 @@
      "label": "글로벌 인터파크 예약 서비스 중단(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "항목 미확인",
    "leaked_items_text": "유출 항목은 확인되지 않음(기사 기재)",
    "notices": [],
@@ -30161,7 +30166,7 @@
    ],
    "target_text": "글로벌 인터파크 예약 이용자(기사 기재)",
    "title": "글로벌 인터파크 예약내역 조회 기능 비정상 접근",
-   "updated_at": "2026-11-11T13:51:39Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "unknown",
@@ -30369,7 +30374,7 @@
      "label": "랜섬웨어 조직의 지속 공격 보도(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "확인되지 않음",
    "leaked_items_text": "제목에서 확인되지 않음",
    "notices": [],
@@ -30390,7 +30395,7 @@
    ],
    "target_text": "쿼드마이너(기사 기재)",
    "title": "랜섬웨어 조직의 지속 공격 피해",
-   "updated_at": "2026-11-10T10:38:15Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "unknown",
@@ -30583,7 +30588,7 @@
      "label": "인증서 탈취 피해 보도(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "인증서",
    "leaked_items_text": "인증서(기사 기재)",
    "notices": [],
@@ -30604,7 +30609,7 @@
    ],
    "target_text": "CJ올리브네트웍스 인증서(기사 기재)",
    "title": "인증서 탈취 피해, 북한 김수키 의심 보도",
-   "updated_at": "2026-11-10T10:38:15Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -30715,7 +30720,7 @@
      "label": "보도(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "미확인",
    "leaked_items_text": "유출 항목은 기사에 없음",
    "notices": [],
@@ -30736,7 +30741,7 @@
    ],
    "target_text": "고객 개인정보 보유 전산시스템(기사 기재)",
    "title": "전산시스템 악성코드 감염, 고객정보 유출 가능성 배제 못함",
-   "updated_at": "2026-11-09T03:11:35Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   },
   {
    "category": "hacking",
@@ -31062,7 +31067,7 @@
      "label": "랜섬웨어 피해, 자회사 데이터 유출 보도(기사 기재)"
     }
    ],
-   "investigating": true,
+   "investigating": false,
    "leaked_items_short": "자회사 데이터",
    "leaked_items_text": "자회사 데이터(기사 기재)",
    "notices": [],
@@ -31083,7 +31088,7 @@
    ],
    "target_text": "신성델타테크와 자회사(기사 기재)",
    "title": "랜섬웨어 피해, 자회사 데이터 유출",
-   "updated_at": "2026-11-11T13:51:39Z"
+   "updated_at": "2026-12-24T04:45:05Z"
   }
  ],
  "schema_version": 1

@@ -19,7 +19,7 @@
    "label": "학교 조사 중 입장 보도(기사 기재)"
   }
  ],
- "investigating": true,
+ "investigating": false,
  "leaked_items_short": "범위 미확인(650GB 탈취 주장)",
  "leaked_items_text": "랜섬웨어 그룹은 내부 자료 650GB 탈취와 구성원 정보 목록 일부 공개를 주장, 유출 범위는 확인되지 않음(기사 기재)",
  "notices": [],
@@ -45,5 +45,5 @@
  ],
  "target_text": "학사정보시스템 및 대학 구성원 정보(기사 기재)",
  "title": "랜섬웨어 공격으로 학사정보시스템 피해, 자료 탈취 주장",
- "updated_at": "2026-11-11T13:42:08Z"
+ "updated_at": "2026-12-24T04:45:05Z"
 }

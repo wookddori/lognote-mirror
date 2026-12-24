@@ -14,7 +14,7 @@
    "label": "오전 11시 30분경 백업으로 복구(기사 기재)"
   }
  ],
- "investigating": true,
+ "investigating": false,
  "leaked_items_short": "유출 여부 기사에 없음",
  "leaked_items_text": "정보 유출 여부는 기사에 없음",
  "notices": [],
@@ -315,5 +315,5 @@
  ],
  "target_text": "예스24 홈페이지·앱 이용자(기사 기재)",
  "title": "랜섬웨어 재공격으로 홈페이지·앱 약 7시간 중단(2차, 8월)",
- "updated_at": "2026-11-10T09:35:24Z"
+ "updated_at": "2026-12-24T04:45:05Z"
 }

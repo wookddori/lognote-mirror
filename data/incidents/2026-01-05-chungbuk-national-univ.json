@@ -14,7 +14,7 @@
    "label": "교육부 사이버안전센터 통보, 보도(기사 기재)"
   }
  ],
- "investigating": true,
+ "investigating": false,
  "leaked_items_short": "게시물·작성자 정보 일부",
  "leaked_items_text": "공지사항 게시물(게시일, 작성자명, 암호화된 비밀번호, 작성자 IP, 이메일 항목이 샘플에 포함)(기사 기재)",
  "notices": [],
@@ -40,5 +40,5 @@
  ],
  "target_text": "충북대 수의과대학 홈페이지 게시물 작성자(기사 기재)",
  "title": "수의과대학 웹사이트 해킹, 해커가 다크웹 포럼에 판매 게시",
- "updated_at": "2026-11-11T13:42:08Z"
+ "updated_at": "2026-12-24T04:45:05Z"
 }

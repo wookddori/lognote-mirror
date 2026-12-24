@@ -14,7 +14,7 @@
    "label": "당일 오후 복구(기사 기재)"
   }
  ],
- "investigating": true,
+ "investigating": false,
  "leaked_items_short": "유출 없음(병원 설명)",
  "leaked_items_text": "병원은 환자 개인정보 유출이 없었다고 설명(기사 기재)",
  "notices": [],
@@ -35,5 +35,5 @@
  ],
  "target_text": "병원 영상 저장·전송 시스템(기사 기재)",
  "title": "랜섬웨어 공격으로 영상검사 시스템 장애, 당일 복구",
- "updated_at": "2026-11-11T13:42:08Z"
+ "updated_at": "2026-12-24T04:45:05Z"
 }

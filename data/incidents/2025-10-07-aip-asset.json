@@ -9,7 +9,7 @@
    "label": "랜섬웨어 감염으로 내부 데이터 탈취, 개인정보 포함(기사 기재)"
   }
  ],
- "investigating": true,
+ "investigating": false,
  "leaked_items_short": "내부 데이터, 성명 등 개인정보",
  "leaked_items_text": "내부 데이터, 성명 등 개인정보(기사 기재)",
  "notices": [],
@@ -35,5 +35,5 @@
  ],
  "target_text": "AIP자산운용 관련(기사 기재)",
  "title": "랜섬웨어 감염으로 내부 데이터 탈취, 개인정보 포함",
- "updated_at": "2026-11-11T12:45:53Z"
+ "updated_at": "2026-12-24T04:45:05Z"
 }

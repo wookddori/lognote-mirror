@@ -9,7 +9,7 @@
    "label": "해킹 정황 보도(기사 기재)"
   }
  ],
- "investigating": true,
+ "investigating": false,
  "leaked_items_short": "협력 문서",
  "leaked_items_text": "KAI 협력 문서(노출 가능성, 기사 기재)",
  "notices": [],
@@ -30,5 +30,5 @@
  ],
  "target_text": "율곡, KAI 협력 문서(기사 기재)",
  "title": "항공기 부품업체 해킹 정황, KAI 협력 문서 외부 노출 우려",
- "updated_at": "2026-11-11T13:42:08Z"
+ "updated_at": "2026-12-24T04:45:05Z"
 }

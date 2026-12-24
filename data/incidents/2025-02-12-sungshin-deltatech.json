@@ -9,7 +9,7 @@
    "label": "랜섬웨어 피해, 자회사 데이터 유출 보도(기사 기재)"
   }
  ],
- "investigating": true,
+ "investigating": false,
  "leaked_items_short": "자회사 데이터",
  "leaked_items_text": "자회사 데이터(기사 기재)",
  "notices": [],
@@ -30,5 +30,5 @@
  ],
  "target_text": "신성델타테크와 자회사(기사 기재)",
  "title": "랜섬웨어 피해, 자회사 데이터 유출",
- "updated_at": "2026-11-11T13:51:39Z"
+ "updated_at": "2026-12-24T04:45:05Z"
 }

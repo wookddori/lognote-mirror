@@ -9,7 +9,7 @@
    "label": "자회사 해킹 정황, 해커가 내부 자료 탈취 주장(기사 기재)"
   }
  ],
- "investigating": true,
+ "investigating": false,
  "leaked_items_short": "내부 자료",
  "leaked_items_text": "내부 자료(기사 기재)",
  "notices": [],
@@ -30,5 +30,5 @@
  ],
  "target_text": "아주홀딩스(아주약품) 관련(기사 기재)",
  "title": "자회사 해킹 정황, 해커가 내부 자료 탈취 주장",
- "updated_at": "2026-11-11T13:42:08Z"
+ "updated_at": "2026-12-24T04:45:05Z"
 }

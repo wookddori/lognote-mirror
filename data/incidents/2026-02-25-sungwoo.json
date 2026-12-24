@@ -9,7 +9,7 @@
    "label": "랜섬웨어 해킹 피해 보도(기사 기재)"
   }
  ],
- "investigating": true,
+ "investigating": false,
  "leaked_items_short": "확인되지 않음",
  "leaked_items_text": "제목에서 확인되지 않음",
  "notices": [],
@@ -30,5 +30,5 @@
  ],
  "target_text": "성우(기사 기재)",
  "title": "2차전지 부품 제조사 랜섬웨어 해킹 피해",
- "updated_at": "2026-11-11T13:42:08Z"
+ "updated_at": "2026-12-24T04:45:05Z"
 }

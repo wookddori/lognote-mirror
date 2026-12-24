@@ -14,7 +14,7 @@
    "label": "홈페이지에 유출 사실 공지(기사 기재)"
   }
  ],
- "investigating": true,
+ "investigating": false,
  "leaked_items_short": "이름·연락처·주소 등",
  "leaked_items_text": "이름, 휴대전화번호, 이메일, 주소, 성별, 아이디, 암호화된 비밀번호 등. 기사별로 연계정보(CI) 또는 생년월일 언급(기사 기재)",
  "notices": [],
@@ -40,5 +40,5 @@
  ],
  "target_text": "CU POST 온라인 회원, 수하인 등 제3자 정보는 제외라고 회사 설명(기사 기재)",
  "title": "CU POST 회원 개인정보 유출",
- "updated_at": "2026-11-08T23:38:04Z"
+ "updated_at": "2026-12-24T04:45:05Z"
 }
