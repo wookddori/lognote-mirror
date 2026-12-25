@@ -1,0 +1,39 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "케이씨에 따르면 12월 16일 오후 1시경 외부의 불법 침입으로 업무 시스템이 랜섬웨어에 감염돼 개인정보가 유출됐으며, 회사는 12월 23일 오후 5시경 유출 사실을 인지했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-16",
+   "date_text": "12.16",
+   "label": "업무 시스템 랜섬웨어 감염, 개인정보 유출"
+  },
+  {
+   "date_iso": "2026-12-23",
+   "date_text": "12.23",
+   "label": "케이씨, 유출 사실 인지"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름, 생년월일, 사번, 로그인 ID, 비밀번호",
+ "leaked_items_text": "유출이 확인된 항목은 이름, 생년월일, 사번, 로그인 ID, 비밀번호 등 5개다. (기사 기재)",
+ "notices": [],
+ "org_name": "케이씨(KC)",
+ "reported_date": "2026-12-24",
+ "response_text": "케이씨는 침해 시스템 격리, 불법 IP 접근 차단, 외부 서비스 접속 차단 조치를 했고, 외부 접속 재개 시 모든 계정의 비밀번호를 초기화할 방침이다. 유출이 확인된 정보주체에게 개별 통지를 진행 중이며, 한국인터넷진흥원(KISA)에 침해사고 및 개인정보 유출을 신고했다. 관련 손실이 접수되면 확인 후 내부 보상 절차에 따라 처리하겠다고 밝혔다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "industry",
+ "sector_tags": [],
+ "slug": "2026-12-24-x4a66aad3",
+ "sources": [
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "케이씨, 업무 시스템 랜섬웨어 감염···로그인 ID·비밀번호 등 유출",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029681"
+  }
+ ],
+ "target_text": "개별 통지 안내에는 과거 임직원 및 임직원 가족 등 유효한 연락처를 확인할 수 없는 정보주체에 대해 홈페이지 게시로 통지를 갈음한다는 내용이 있다. (기사 기재)",
+ "title": "케이씨 업무 시스템 랜섬웨어 감염으로 개인정보 유출",
+ "updated_at": "2026-12-25T23:22:51Z"
+}

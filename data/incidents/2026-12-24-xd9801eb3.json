@@ -1,0 +1,44 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "웅진은 12월 17일 오전 11시경 SAP B1 Help서비스 서버의 리소스 과부하를 점검하던 중 악성코드 감염을 확인했다. 현재까지 조사 결과 개인정보가 실제로 유출된 사실은 확인되지 않았으나, 유출 등의 가능성을 배제할 수 없다고 안내했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-17",
+   "date_text": "12.17",
+   "label": "SAP B1 Help서비스 서버 점검 중 악성코드 감염 확인"
+  },
+  {
+   "date_iso": "2026-12-24",
+   "date_text": "12.24",
+   "label": "게시 일자가 12월 28일로 표기된 침해 공지의 공개 노출 확인"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름, 휴대폰번호, 이메일(유출 가능성)",
+ "leaked_items_text": "유출 가능성이 안내된 항목은 이용자가 시스템 이용 시 등록한 이름, 휴대폰번호, 이메일 등 3종이다. (기사 기재)",
+ "notices": [],
+ "org_name": "웅진",
+ "reported_date": "2026-12-24",
+ "response_text": "웅진은 개인정보 보호법 제34조 제2항에 따라 유출 가능성을 우선 안내했다. 악성코드 최초 설치 시점, 침입 경로, 개인정보 조회·반출 여부는 조사 중이다. (기사 기재)",
+ "scale_short": "대상 인원수 미기재",
+ "scale_text": "공지문에 전체 유출 가능 대상 인원수는 기재되지 않았다. (기사 기재)",
+ "sector": "it",
+ "sector_tags": [],
+ "slug": "2026-12-24-xd9801eb3",
+ "sources": [
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "[단독] 웅진, 이름·휴대전화·이메일 유출 가능성…24일에 28일 공지",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029728"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "웅진그룹, 계열사 이어 지주사까지 뚫려···임직원 성명·사번 유출",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029727"
+  }
+ ],
+ "target_text": "SAP B1 Help서비스(기업용 IT 고객 지원 서비스) 이용자 (기사 기재)",
+ "title": "웅진 SAP B1 Help 서비스 서버 악성코드 감염, 개인정보 유출 가능성 안내",
+ "updated_at": "2026-12-25T23:22:53Z"
+}

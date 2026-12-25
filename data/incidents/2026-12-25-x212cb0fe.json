@@ -1,0 +1,34 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "삼성소리샘복지관은 24일 내부 전산시스템에서 랜섬웨어 감염 의심 정황을 확인했다고 밝혔다. 개인정보의 외부 유출 여부와 구체적인 범위는 확인되지 않았으며, 개인정보 침해 가능성을 배제할 수 없는 상황이라고 안내했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-24",
+   "date_text": "12.24",
+   "label": "내부 전산시스템에서 랜섬웨어 감염 의심 정황 확인"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": null,
+ "leaked_items_text": null,
+ "notices": [],
+ "org_name": "삼성소리샘복지관",
+ "reported_date": "2026-12-25",
+ "response_text": "복지관은 선제 안내문을 게시했으며, 추가 악용 방지와 사고 경위 파악을 위한 조치를 진행 중이라고 설명했다. 추가로 확인되는 사항은 신속하게 안내하겠다고 밝혔다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "public",
+ "sector_tags": [],
+ "slug": "2026-12-25-x212cb0fe",
+ "sources": [
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "삼성소리샘복지관, 전산 랜섬웨어 의심··· 개인정보 유출 조사 中",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029738"
+  }
+ ],
+ "target_text": "사회복지법인 서울삼성원이 운영하는 청각장애인 복지기관 삼성소리샘복지관의 내부 전산시스템. (기사 기재)",
+ "title": "삼성소리샘복지관 내부 전산시스템 랜섬웨어 감염 의심 정황",
+ "updated_at": "2026-12-25T23:23:08Z"
+}

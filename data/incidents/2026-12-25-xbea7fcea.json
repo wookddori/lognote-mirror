@@ -1,0 +1,64 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "관세청과 한국관세정보원이 운영하는 여행자 휴대품 세관신고 웹에서 22일 비정상 외부 접근이 확인돼 차단됐다. 한국관세정보원은 개인정보 일부 유출을 확인해 개인정보보호위원회에 신고했다. 접근에는 AI 기술이 활용된 것으로 추정되며, 정확한 유출 규모와 사고 경위는 조사 중이다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-22",
+   "date_text": "12.22",
+   "label": "여행자 세관신고 웹 비정상 외부 접근 확인 및 차단"
+  },
+  {
+   "date_iso": "2026-12-24",
+   "date_text": "12.24",
+   "label": "관세청 긴급대책회의 개최"
+  },
+  {
+   "date_iso": "2026-12-25",
+   "date_text": "12.25",
+   "label": "유출 의심 대상자에게 개별 안내 발송"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름, 생년월일, 여권번호 앞 3자리, 신고 내역 일부 등",
+ "leaked_items_text": "유출 추정 항목은 이름, 생년월일, 여권번호 앞 3자리(뒤 6자리는 마스킹), 일부 세관신고 내역, 동반 가족 수, 승무원 여부다. (기사 기재)",
+ "notices": [],
+ "org_name": "관세청",
+ "reported_date": "2026-12-25",
+ "response_text": "비정상 접속을 차단하고 보완 조치를 했다. 관세청은 24일 긴급대책회의를 열고 긴급대응팀 구성과 비상근무에 들어갔으며, 25일 유출 의심 대상자에게 알림톡을 발송했다. 국가정보원과 한국인터넷진흥원(KISA)에 합동 점검을 요청했다(일부 기사는 요청할 방침으로 보도). (기사 기재)",
+ "scale_short": "약 86만 명(추정)",
+ "scale_text": "약 86만 명의 개인정보가 유출된 것으로 추정되며, 정확한 규모는 조사 중이다. (기사 기재)",
+ "sector": "public",
+ "sector_tags": [],
+ "slug": "2026-12-25-xbea7fcea",
+ "sources": [
+  {
+   "publisher": "www.ppss.kr",
+   "title": "관세청마저 뚫렸다…여행자 86만명 개인정보 유출 추정",
+   "url": "https://www.ppss.kr/news/articleView.html?idxno=328657"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "관세청, 세관신고 웹 뚫렸다…86만 명 이름·생년월일 유출 추정",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029737"
+  },
+  {
+   "publisher": "www.itdaily.kr",
+   "title": "관세청 세관신고 웹 해킹…86만 명 개인정보 유출 추정",
+   "url": "https://www.itdaily.kr/news/articleView.html?idxno=243956"
+  },
+  {
+   "publisher": "www.kookje.co.kr",
+   "title": "관세청 웹 해킹에 86만명 정보유출 추정…이름·여권번호 등(종합)",
+   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261225.99099008608"
+  },
+  {
+   "publisher": "www.newscj.com",
+   "title": "관세청도 AI 해킹 당했다… 여행자 세관신고 웹 해킹(종합)",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3460658"
+  }
+ ],
+ "target_text": "여행자 휴대품 세관신고 웹 이용 여행자. 해당 시스템은 2021년 개설됐으며 약 5년간 축적된 개인정보가 조사 대상에 포함됐다. (기사 기재)",
+ "title": "관세청 여행자 휴대품 세관신고 웹 비정상 접근, 약 86만 명 개인정보 유출 추정",
+ "updated_at": "2026-12-25T23:23:07Z"
+}

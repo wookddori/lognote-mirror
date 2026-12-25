@@ -1,0 +1,44 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "2026년 12월 25일 브라이언임팩트 공식 홈페이지의 사이트 제목·설명 등이 \"Hacked by CoupDeGrace\" 문구로 변조됐고, 포털 검색 결과에도 해당 문구가 표시됐다. 재단은 홈페이지 공지를 통해 제목과 설명이 변조된 사실을 알렸다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-25",
+   "date_text": "12.25",
+   "label": "오후 7시 7분 뉴스S, 홈페이지 제목 변조 확인"
+  },
+  {
+   "date_iso": "2026-12-25",
+   "date_text": "12.25",
+   "label": "재단, 홈페이지에 복구 및 보안 업데이트 완료 공지"
+  },
+  {
+   "date_iso": "2026-12-25",
+   "date_text": "12.25",
+   "label": "오후 11시 54분 뉴스S, 제목·설명 정상 복구 확인"
+  }
+ ],
+ "investigating": false,
+ "leaked_items_short": null,
+ "leaked_items_text": null,
+ "notices": [],
+ "org_name": "브라이언임팩트",
+ "reported_date": "2026-12-25",
+ "response_text": "재단은 12월 25일 밤 팝업 공지에서 홈페이지를 정상 복구하고 관련 보안 업데이트를 완료했다고 밝혔다. 또한 해당 홈페이지는 회원가입·로그인 기능이 없는 공개 정보 제공 사이트로 별도의 개인정보를 보관하지 않는다고 밝혔다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "public",
+ "sector_tags": [],
+ "slug": "2026-12-25-x0dae19b6",
+ "sources": [
+  {
+   "publisher": "news-s.kr",
+   "title": "[단독] 김범수 재단 '브라이언임팩트' 홈페이지 해킹된 듯… \"Hacked by Co...",
+   "url": "https://news-s.kr/view.html?id=L26122519123836d2"
+  }
+ ],
+ "target_text": "브라이언임팩트 공식 홈페이지(brianimpact.org)의 사이트 제목, 검색 노출용 설명, 소셜미디어 미리보기 제목·설명, 구조화 데이터의 페이지 이름이 변조됐다. 화면의 본문·사진·메뉴는 정상 작동했다. (기사 기재)",
+ "title": "브라이언임팩트 공식 홈페이지 제목·설명 변조",
+ "updated_at": "2026-12-25T23:23:09Z"
+}

@@ -1,0 +1,34 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "12월 24일 오후 2시 52분부터 3시 34분까지 42분간 외부인이 플릿튠 시스템에 무단으로 접근해 개인정보를 내려받았다. 시스템의 조회 기능을 비정상적으로 호출하는 방식으로 개인정보를 빼낸 것으로 파악됐다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-24",
+   "date_text": "12.24",
+   "label": "외부인 시스템 무단 접근 및 개인정보 내려받기(14:52~15:34)"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름, 전화번호, 이메일, 회사명, 문의 내용",
+ "leaked_items_text": "유출 항목은 이름, 전화번호, 이메일, 회사명, 문의 내용 등 5개이며, 회사 측은 비밀번호는 유출되지 않았다고 설명했다. (기사 기재)",
+ "notices": [],
+ "org_name": "플릿튠",
+ "reported_date": "2026-12-24",
+ "response_text": "플릿튠은 공격에 사용된 IP와 해외 접속을 차단하고 해당 보안 취약점을 보완했으며, 한국인터넷진흥원(KISA)과 개인정보보호위원회에 신고했다고 밝혔다. 정확한 경위와 추가 피해 여부는 계속 조사 중이라고 밝혔다. (기사 기재)",
+ "scale_short": "미공개",
+ "scale_text": "구체적인 피해 인원과 유출 규모는 공개되지 않았다. (기사 기재)",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-24-xed227da2",
+ "sources": [
+  {
+   "publisher": "www.cnbnews.com",
+   "title": "플릿튠, 개인정보 유출 …외부인 42분간 시스템 무단 접근",
+   "url": "https://www.cnbnews.com/news/articleView.html?idxno=1030339"
+  }
+ ],
+ "target_text": null,
+ "title": "플릿튠, 시스템 무단 접근으로 개인정보 유출",
+ "updated_at": "2026-12-25T23:23:06Z"
+}

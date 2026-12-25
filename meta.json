@@ -1,17 +1,17 @@
 {
- "content_hash": "6a40a7aab8eaa97458ab031a1e01a0cef620042c20f166e9cd14cd34f52f42c6",
- "incident_count": 629,
+ "content_hash": "a23ff71fc3884d951c09dfe766870e8f21f27487d6e3bacd6aef6166079bb7ea",
+ "incident_count": 648,
  "last_checked_at": "2026-12-25T23:00:00Z",
  "schema_version": 1,
  "sector_counts": {
-  "education": 70,
-  "finance": 100,
-  "industry": 39,
-  "it": 70,
+  "education": 71,
+  "finance": 101,
+  "industry": 41,
+  "it": 76,
   "leisure": 51,
   "medical": 28,
-  "public": 98,
-  "service": 173
+  "public": 102,
+  "service": 178
  },
  "target": "public"
 }

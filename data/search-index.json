@@ -2,6 +2,87 @@
  "items": [
   {
    "keywords": [
+    "케이에스넷(KSNET)"
+   ],
+   "org_name": "케이에스넷(KSNET)",
+   "sector": "finance",
+   "slug": "2026-12-25-xd99ac151",
+   "title": "케이에스넷 'WEBEDI' 서비스 비인가 접근으로 카드번호·유효기간 3,066건 유출"
+  },
+  {
+   "keywords": [
+    "관세청"
+   ],
+   "org_name": "관세청",
+   "sector": "public",
+   "slug": "2026-12-25-xbea7fcea",
+   "title": "관세청 여행자 휴대품 세관신고 웹 비정상 접근, 약 86만 명 개인정보 유출 추정"
+  },
+  {
+   "keywords": [
+    "커리어넷"
+   ],
+   "org_name": "커리어넷",
+   "sector": "service",
+   "slug": "2026-12-25-xa243e6d6",
+   "title": "커리어넷 취업포털 '커리어'·AI 직무역량검사 'C16' 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "대원엔터테인먼트(채널J)"
+   ],
+   "org_name": "대원엔터테인먼트(채널J)",
+   "sector": "service",
+   "slug": "2026-12-25-x46b73430",
+   "title": "대원엔터테인먼트 채널J 홈페이지 관리자 페이지 외부 접근 가능 상태 노출"
+  },
+  {
+   "keywords": [
+    "네이버클라우드"
+   ],
+   "org_name": "네이버클라우드",
+   "sector": "it",
+   "slug": "2026-12-25-x37137076",
+   "title": "네이버클라우드 사이버 침해사고 발생"
+  },
+  {
+   "keywords": [
+    "부산교통공사"
+   ],
+   "org_name": "부산교통공사",
+   "sector": "public",
+   "slug": "2026-12-25-x2e53f9fa",
+   "title": "부산교통공사 부산도시철도 모바일 앱 외부 불법 접근, 개인정보 유출 여부 조사"
+  },
+  {
+   "keywords": [
+    "삼성소리샘복지관"
+   ],
+   "org_name": "삼성소리샘복지관",
+   "sector": "public",
+   "slug": "2026-12-25-x212cb0fe",
+   "title": "삼성소리샘복지관 내부 전산시스템 랜섬웨어 감염 의심 정황"
+  },
+  {
+   "keywords": [
+    "중원대학교"
+   ],
+   "org_name": "중원대학교",
+   "sector": "education",
+   "slug": "2026-12-25-x203a1457",
+   "title": "중원대학교 학사 DB 외부 서버 조회 확인, 개인정보 11개 항목 유출 추정"
+  },
+  {
+   "keywords": [
+    "브라이언임팩트"
+   ],
+   "org_name": "브라이언임팩트",
+   "sector": "public",
+   "slug": "2026-12-25-x0dae19b6",
+   "title": "브라이언임팩트 공식 홈페이지 제목·설명 변조"
+  },
+  {
+   "keywords": [
     "은행연합회"
    ],
    "org_name": "은행연합회",
@@ -20,6 +101,51 @@
   },
   {
    "keywords": [
+    "플릿튠"
+   ],
+   "org_name": "플릿튠",
+   "sector": "service",
+   "slug": "2026-12-24-xed227da2",
+   "title": "플릿튠, 시스템 무단 접근으로 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "예지솔루션"
+   ],
+   "org_name": "예지솔루션",
+   "sector": "service",
+   "slug": "2026-12-24-xe4c123eb",
+   "title": "예지솔루션 홈페이지 서버 외부 비정상 접근 침해사고"
+  },
+  {
+   "keywords": [
+    "웅진"
+   ],
+   "org_name": "웅진",
+   "sector": "it",
+   "slug": "2026-12-24-xd9801eb3",
+   "title": "웅진 SAP B1 Help 서비스 서버 악성코드 감염, 개인정보 유출 가능성 안내"
+  },
+  {
+   "keywords": [
+    "클루커스"
+   ],
+   "org_name": "클루커스",
+   "sector": "it",
+   "slug": "2026-12-24-xc5c184fc",
+   "title": "클루커스 사내 업무시스템 외부 접근으로 마케팅 연락처 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "삼환기업"
+   ],
+   "org_name": "삼환기업",
+   "sector": "industry",
+   "slug": "2026-12-24-xa79df636",
+   "title": "삼환기업 사내 서버 랜섬웨어 침해, 개인정보 훼손·유출 가능성 안내"
+  },
+  {
+   "keywords": [
     "델인터내셔널"
    ],
    "org_name": "델인터내셔널",
@@ -29,12 +155,57 @@
   },
   {
    "keywords": [
+    "티맥스티베로"
+   ],
+   "org_name": "티맥스티베로",
+   "sector": "it",
+   "slug": "2026-12-24-x82ac7b5f",
+   "title": "티맥스티베로 사내 업무용 시스템(GTIMS) 비인가 DB 조회, 임직원·협력사 계정 정보 유출 가능성"
+  },
+  {
+   "keywords": [
+    "아이디에스앤트러스트(IDS&TRUST)"
+   ],
+   "org_name": "아이디에스앤트러스트(IDS&TRUST)",
+   "sector": "it",
+   "slug": "2026-12-24-x81319056",
+   "title": "아이디에스앤트러스트 ERP 시스템 침해, 개인정보 유출 가능성"
+  },
+  {
+   "keywords": [
     "더화이트커뮤니케이션(TWC)"
    ],
    "org_name": "더화이트커뮤니케이션(TWC)",
    "sector": "it",
    "slug": "2026-12-24-x551e1a44",
    "title": "더화이트커뮤니케이션(TWC) 내부 개발용 PC 외부 침입으로 상담 서비스 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "케이씨(KC)"
+   ],
+   "org_name": "케이씨(KC)",
+   "sector": "industry",
+   "slug": "2026-12-24-x4a66aad3",
+   "title": "케이씨 업무 시스템 랜섬웨어 감염으로 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "글로우데이즈(글로우픽)"
+   ],
+   "org_name": "글로우데이즈(글로우픽)",
+   "sector": "service",
+   "slug": "2026-12-24-x2a53adec",
+   "title": "글로우픽 관리자 시스템 외부 접근으로 회원 계정 117만여 개 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "자인원"
+   ],
+   "org_name": "자인원",
+   "sector": "it",
+   "slug": "2026-12-24-x18e9e09c",
+   "title": "자인원 HR·채용 솔루션 시스템 무단 침입으로 고객 개인정보 유출"
   },
   {
    "keywords": [

@@ -1,0 +1,39 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "네이버클라우드에서 12월 23일 침해사고가 발생했다. 공격 경로, 침해 대상 시스템, 피해 규모, 고객사 정보 및 개인정보 유출 여부는 아직 확인되지 않았으며, 현재까지 고객사 시스템 침해나 정보유출도 확인되지 않았다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-23",
+   "date_text": "12.23",
+   "label": "네이버클라우드 침해사고 발생"
+  },
+  {
+   "date_iso": "2026-12-24",
+   "date_text": "12.24",
+   "label": "개인정보보호위원회에 침해사고 신고"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": null,
+ "leaked_items_text": null,
+ "notices": [],
+ "org_name": "네이버클라우드",
+ "reported_date": "2026-12-25",
+ "response_text": "네이버클라우드는 12월 24일 개인정보보호위원회에 침해사고 사실을 신고했다. 한국인터넷진흥원(KISA) 관계자는 관련 조사를 진행하고 있다고 밝혔다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "it",
+ "sector_tags": [],
+ "slug": "2026-12-25-x37137076",
+ "sources": [
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210496"
+  }
+ ],
+ "target_text": null,
+ "title": "네이버클라우드 사이버 침해사고 발생",
+ "updated_at": "2026-12-25T23:23:08Z"
+}

@@ -1,0 +1,59 @@
+{
+ "category": "misconfig",
+ "confirmed_date": null,
+ "confirmed_text": "대원엔터테인먼트가 운영하는 채널J의 홈페이지 관리자 페이지가 12월 21일 오후 1시경부터 23일 오전 10시까지 약 45시간 동안 외부에서 접근 가능한 상태였다. 홈페이지 로그인 방식 변경 과정에서 관리자 인증 절차가 정상 작동하지 않은 것이 원인이다. 외부인의 실제 접속 및 회원정보 열람 여부는 조사 중이다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-01",
+   "date_text": "12.1",
+   "label": "홈페이지 회원제 서비스 종료 및 전체 회원정보 파기 계획 발표"
+  },
+  {
+   "date_iso": "2026-12-21",
+   "date_text": "12.21",
+   "label": "오후 1시경부터 관리자 페이지 외부 접근 가능 상태 발생"
+  },
+  {
+   "date_iso": "2026-12-23",
+   "date_text": "12.23",
+   "label": "오전 10시 관리자 페이지 복구 및 외부 접근 차단"
+  },
+  {
+   "date_iso": "2026-12-24",
+   "date_text": "12.24",
+   "label": "오후 5시 16분 개인정보보호위원회 신고 완료"
+  },
+  {
+   "date_iso": "2026-12-24",
+   "date_text": "12.24",
+   "label": "오후 6시 24분 홈페이지에 사과문 게시"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름·생년월일·성별·연락처·주소·이메일(유출 가능성)",
+ "leaked_items_text": "유출 가능성이 있는 개인정보는 이름, 생년월일, 성별, 연락처, 주소, 이메일 등 6개 항목이다. (기사 기재)",
+ "notices": [],
+ "org_name": "대원엔터테인먼트(채널J)",
+ "reported_date": "2026-12-25",
+ "response_text": "채널J는 12월 23일 오전 10시 관리자 페이지를 복구하고 외부 접근을 차단했으며, 접속 기록을 확보해 조사하고 있다. 24일 오후 5시 16분 개인정보보호위원회에 신고를 완료했고, 오후 6시 24분 홈페이지에 사과문을 게시했다. 회원제 서비스 종료는 조사 마무리 시까지 연기하기로 했다. 사칭 문자·전화·이메일 주의도 당부했다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-25-x46b73430",
+ "sources": [
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210492"
+  },
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210493"
+  }
+ ],
+ "target_text": "채널J 홈페이지 회원 (기사 기재)",
+ "title": "대원엔터테인먼트 채널J 홈페이지 관리자 페이지 외부 접근 가능 상태 노출",
+ "updated_at": "2026-12-25T23:22:53Z"
+}

@@ -1,0 +1,34 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "디지털 마케팅 광고대행사 예지솔루션은 홈페이지 서버에 대한 외부의 비정상적인 접근으로 침해사고를 확인했다고 안내했다. 공지문에는 발생·인지 일시와 접근 경로·수법이 기재되지 않았다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-18",
+   "date_text": "12.18",
+   "label": "홈페이지 보안 침해사고 관련 안내"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "개인정보 유출 확인되지 않음",
+ "leaked_items_text": "공지 시점 기준 홈페이지 이용자의 개인정보 유출 사실은 확인되지 않았다. (기사 기재)",
+ "notices": [],
+ "org_name": "예지솔루션",
+ "reported_date": "2026-12-24",
+ "response_text": "예지솔루션은 긴급 보안 조치, 신규 서버 이전, 보안 강화 조치를 진행했고 한국인터넷진흥원(KISA)에 침해사고 신고를 완료했다. 정확한 원인과 관련 범위를 조사 중이며, 회사를 사칭한 전화·문자메시지·이메일에 유의해 달라고 안내했다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-24-xe4c123eb",
+ "sources": [
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "예지솔루션, 보안 침해사고··· 개인정보 유출 미확인",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029714"
+  }
+ ],
+ "target_text": "예지솔루션 홈페이지 서버 (기사 기재)",
+ "title": "예지솔루션 홈페이지 서버 외부 비정상 접근 침해사고",
+ "updated_at": "2026-12-25T23:22:51Z"
+}

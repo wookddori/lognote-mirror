@@ -1,0 +1,39 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "대웅제약 그룹사인 아이디에스앤트러스트는 12월 11일 전사적자원관리(ERP) 시스템에서 침해 정황을 발견했다고 홈페이지에 안내했다. 개인정보가 외부로 유출됐을 가능성이 있으며, 실제 반출 여부는 확인되지 않았다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-11",
+   "date_text": "12.11",
+   "label": "ERP 시스템에서 침해 정황 발견"
+  },
+  {
+   "date_iso": "2026-12-24",
+   "date_text": "12.24",
+   "label": "데일리시큐, 홈페이지 침해사고 안내문 확인 보도"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "성명·사번·소속·이메일·전화번호 등(가능성)",
+ "leaked_items_text": "유출 가능 항목은 전·현직 임직원의 성명, 사번, 소속, 재직 상태, 입·퇴사일, 이메일, 전화번호와 협력사·거래처 관계자의 성명, 이메일, 휴대전화번호 등이다. (기사 기재)",
+ "notices": [],
+ "org_name": "아이디에스앤트러스트(IDS&TRUST)",
+ "reported_date": "2026-12-24",
+ "response_text": "회사는 감염된 서버를 분리하고 신규 서버 구축과 데이터 복구 등 긴급 대응 조치를 했으며, 한국인터넷진흥원(KISA)에 침해사고를 신고했다. (기사 기재)",
+ "scale_short": "피해 인원 미확인",
+ "scale_text": "전체 피해 인원은 확인되지 않았다. (기사 기재)",
+ "sector": "it",
+ "sector_tags": [],
+ "slug": "2026-12-24-x81319056",
+ "sources": [
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "대웅제약 그룹사 아이디에스앤트러스트 ERP 시스템 침해…임직원·협력사 개인정보 유출 가능성",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210474"
+  }
+ ],
+ "target_text": "전·현직 임직원과 협력사·거래처 관계자가 대상이다. (기사 기재)",
+ "title": "아이디에스앤트러스트 ERP 시스템 침해, 개인정보 유출 가능성",
+ "updated_at": "2026-12-25T23:22:52Z"
+}
