@@ -1,0 +1,64 @@
+{
+ "category": "vendor",
+ "confirmed_date": null,
+ "confirmed_text": "토스는 이용 중인 보안 솔루션 회사의 침해사고로 인해 자사 시스템에 2차 침해가 발생해 계열사 및 제휴업체 임직원의 개인정보가 유출됐다고 홈페이지에 공지했다. 해당 업체는 미국 보안업체 나이트폴(Nightfall)로 보도됐다. 12월 24일 오전 4시 47분부터 9시 30분까지 토스가 외부업체에 부여한 접근키를 이용한 무단 접근이 이뤄졌고, 공격자는 사내 업무 도구에서 임직원 정보를 조회한 것으로 파악됐다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-24",
+   "date_text": "12.24",
+   "label": "접근키를 이용한 무단 접근(오전 4시 47분~9시 30분)"
+  },
+  {
+   "date_iso": "2026-12-24",
+   "date_text": "12.24",
+   "label": "토스, 보안 솔루션 업체 공지로 사고 인지(오후 5시 2분)"
+  },
+  {
+   "date_iso": "2026-12-27",
+   "date_text": "12.27",
+   "label": "토스, 홈페이지에 임직원 개인정보 유출 공지"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름, 회사명, 회사 이메일, 프로필 사진 등",
+ "leaked_items_text": "홈페이지 공지 기준 계열사 임직원은 이름, 회사명, 회사 이메일 주소, 프로필 사진, 내부관리번호 등이며, 제휴업체 임직원은 이름, 회사명, 회사 이메일 주소, 계정 아이디, 프로필 사진 등이다. 일부 개별 통지에는 계열사 임직원의 개인 이메일 주소, 휴대전화번호, 성별 등과 제휴업체 임직원의 개인 연락처가 포함된 것으로 보도됐다. 실제 노출 정보는 개인마다 다를 수 있다. (기사 기재)",
+ "notices": [],
+ "org_name": "토스",
+ "reported_date": "2026-12-27",
+ "response_text": "토스는 12월 24일 오후 5시 2분 보안 솔루션 업체의 공지를 통해 사고를 인지한 뒤 연동을 해제하고, 탈취된 접근키를 폐기했으며, 공격자의 것으로 의심되는 IP를 차단했다. 개인정보보호위원회와 한국인터넷진흥원(KISA)에 신고했고, 출처가 불분명한 문자·이메일·전화에 주의를 당부하며 피해 구제 절차를 안내했다. 토스는 현재까지 토스 앱과 금융서비스 시스템이 침해된 정황은 확인되지 않았다고 밝혔으며, 피해 범위를 조사 중이다. (기사 기재)",
+ "scale_short": "계열사·제휴업체 임직원 4507명",
+ "scale_text": "계열사 및 제휴업체 임직원 4507명의 개인정보가 유출됐다. 일부 기사는 4500여명으로 보도했다. 홈페이지 공지에는 피해 인원이 명시되지 않았다. (기사 기재)",
+ "sector": "finance",
+ "sector_tags": [],
+ "slug": "2026-12-27-xd8c64aeb",
+ "sources": [
+  {
+   "publisher": "www.topstarnews.net",
+   "title": "토스 4507명 정보 유출 … 개인 연락처도 포함",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311048"
+  },
+  {
+   "publisher": "www.fnnews.com",
+   "title": "토스, 임직원 개인정보 유출 … 외부업체 해킹 여파",
+   "url": "https://www.fnnews.com/news/202612271806521008"
+  },
+  {
+   "publisher": "biz.newdaily.co.kr",
+   "title": "믿었던 보안업체가 뚫렸다 … 토스 임직원 4500명 개인정보 유출",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750100.html"
+  },
+  {
+   "publisher": "www.globale.co.kr",
+   "title": "토스, 보안 솔루션 사고 여파로 임직원·제휴사 정보 유출",
+   "url": "https://www.globale.co.kr/news/articleView.html?idxno=42492"
+  },
+  {
+   "publisher": "www.newsian.co.kr",
+   "title": "토스, 외부 보안업체 해킹에 임직원·제휴사 직원 정보 유출",
+   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103918"
+  }
+ ],
+ "target_text": "토스 계열사 전·현직 임직원과 일부 제휴업체 직원이 대상이다. (기사 기재)",
+ "title": "토스, 외부 보안 솔루션 업체 해킹으로 계열사·제휴업체 임직원 개인정보 유출",
+ "updated_at": "2026-12-27T13:01:23Z"
+}

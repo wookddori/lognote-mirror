@@ -2,6 +2,78 @@
  "items": [
   {
    "keywords": [
+    "지키다"
+   ],
+   "org_name": "지키다",
+   "sector": "it",
+   "slug": "2026-12-27-xf80efa0f",
+   "title": "지키다(ZIKIDA) 클라우드 운영 시스템 비인가 접근으로 이용자 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "토스"
+   ],
+   "org_name": "토스",
+   "sector": "finance",
+   "slug": "2026-12-27-xd8c64aeb",
+   "title": "토스, 외부 보안 솔루션 업체 해킹으로 계열사·제휴업체 임직원 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "삼성전자"
+   ],
+   "org_name": "삼성전자",
+   "sector": "industry",
+   "slug": "2026-12-27-xbe7c3dad",
+   "title": "삼성전자, 협력사 해킹으로 개인정보 1625건 유출"
+  },
+  {
+   "keywords": [
+    "스카이랩스"
+   ],
+   "org_name": "스카이랩스",
+   "sector": "medical",
+   "slug": "2026-12-27-xb5b31ae6",
+   "title": "스카이랩스, 외부 비정상 접근으로 환자 리포트 343건 유출"
+  },
+  {
+   "keywords": [
+    "오리온"
+   ],
+   "org_name": "오리온",
+   "sector": "industry",
+   "slug": "2026-12-27-x4d05ae1a",
+   "title": "오리온 협력사 상생협력포털·내부 시스템 외부 공격으로 개인정보 2440건 유출"
+  },
+  {
+   "keywords": [
+    "디케이테크인"
+   ],
+   "org_name": "디케이테크인",
+   "sector": "it",
+   "slug": "2026-12-26-xf0dda556",
+   "title": "디케이테크인 스마트민원행정 시연용 서비스·스마트마을방송 관리자 시스템 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "하이로컬"
+   ],
+   "org_name": "하이로컬",
+   "sector": "service",
+   "slug": "2026-12-26-xb0d357fc",
+   "title": "하이로컬, 외부 무단 접근으로 회원·트레이너 지원자 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "광주과학기술원(GIST)"
+   ],
+   "org_name": "광주과학기술원(GIST)",
+   "sector": "education",
+   "slug": "2026-12-26-x2e25f43a",
+   "title": "광주과학기술원 슈퍼컴퓨팅센터 AI 플랫폼 해킹으로 이용자 329명 개인정보 유출"
+  },
+  {
+   "keywords": [
     "케이에스넷(KSNET)"
    ],
    "org_name": "케이에스넷(KSNET)",

@@ -1,0 +1,59 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "오리온은 지난 23~24일 협력사 소통용 '상생협력포털시스템'과 일부 내부 시스템이 외부 공격을 받아 개인정보가 유출된 사실을 확인했다고 27일 밝혔다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-23",
+   "date_text": "12.23",
+   "label": "23~24일 상생협력포털시스템·일부 내부 시스템에 외부 공격 발생"
+  },
+  {
+   "date_iso": "2026-12-27",
+   "date_text": "12.27",
+   "label": "오리온, 개인정보 2440건 유출 사실 발표"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "성명·생년월일·휴대전화번호·주소·주민등록번호 등",
+ "leaked_items_text": "협력사 기본정보 등록, 입찰 등록, 신규 거래 제안 과정에서 기재된 성명·생년월일·휴대전화번호·이메일·주소·주민등록번호 등과 내부 임직원 연락처가 유출됐다. (기사 기재)",
+ "notices": [],
+ "org_name": "오리온",
+ "reported_date": "2026-12-27",
+ "response_text": "오리온은 관련 서버를 격리하고 도용된 클라우드 접근 권한을 회수했다. 피해 협력사와 개인에게 유출 사실과 2차 피해 예방 방안을 개별 통지하고 홈페이지에 공지했다. 관계기관에 침해사고를 신고했으며 접속 기록 등 관련 자료를 조사하고 있다. (기사 기재)",
+ "scale_short": "개인정보 2440건(임직원 연락처 65건 포함)",
+ "scale_text": "확인된 개인정보 유출 규모는 총 2440건이며, 내부 임직원 연락처 65건이 포함됐다. (기사 기재)",
+ "sector": "industry",
+ "sector_tags": [],
+ "slug": "2026-12-27-x4d05ae1a",
+ "sources": [
+  {
+   "publisher": "www.delighti.co.kr",
+   "title": "오리온 해킹 공격에 개인정보 2440건 유출 …협력사·임직원 정보 포함",
+   "url": "https://www.delighti.co.kr/news/articleView.html?idxno=127418"
+  },
+  {
+   "publisher": "www.asiatime.co.kr",
+   "title": "오리온 협력사 포털 해킹… 개인정보 2440건 유출",
+   "url": "https://www.asiatime.co.kr/article/20261227500054"
+  },
+  {
+   "publisher": "www.sisafocus.co.kr",
+   "title": "오리온, 협력사 개인정보 유출 …이름·주민등록번호 등 2440건",
+   "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369520"
+  },
+  {
+   "publisher": "www.pinpointnews.co.kr",
+   "title": "오리온, 상생협력포털 해킹 피해…외부 공격에 개인정보 총 2440건 유출",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518070"
+  },
+  {
+   "publisher": "www.todaykorea.co.kr",
+   "title": "오리온, 외부 공격에 개인정보 2440건 유출 ···주민등록번호까지",
+   "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=411055"
+  }
+ ],
+ "target_text": "상생협력포털에 제출된 일부 첨부파일과 게시글에 개인정보가 기재된 협력사 관계자·개인, 그리고 오리온 내부 임직원이다. (기사 기재)",
+ "title": "오리온 협력사 상생협력포털·내부 시스템 외부 공격으로 개인정보 2440건 유출",
+ "updated_at": "2026-12-27T13:01:23Z"
+}

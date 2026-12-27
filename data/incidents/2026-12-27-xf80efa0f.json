@@ -1,0 +1,39 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "개인정보 보호·컴플라이언스 플랫폼 '지키다(ZIKIDA)'의 클라우드 환경 운영 시스템에 23일 오전 2시 15분 전후 외부 비인가 접근이 발생해 개인정보 일부가 유출됐다. 회사는 같은 날 오후 4시경 유출 사실을 인지했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-23",
+   "date_text": "12.23",
+   "label": "오전 2시 15분 전후 클라우드 운영 시스템에 외부 비인가 접근 발생"
+  },
+  {
+   "date_iso": "2026-12-23",
+   "date_text": "12.23",
+   "label": "오후 4시경 지키다가 유출 사실 인지"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름, 이메일주소, 휴대전화번호",
+ "leaked_items_text": "이름, 이메일주소, 휴대전화번호 등 3종이며, 개인별로 실제 유출 항목은 다르다. (기사 기재)",
+ "notices": [],
+ "org_name": "지키다",
+ "reported_date": "2026-12-27",
+ "response_text": "지키다는 관련 시스템 가동을 중단하고 비인가 접근 경로를 차단했으며, 로그 백업과 취약점 분석 등 유출 원인 분석을 진행한다고 밝혔다. 관련 시스템의 접근권한·보안 설정을 점검하고 침해사고 신고와 개인정보 유출 신고를 마쳤으며, 이용자에게 스미싱·피싱 주의를 당부했다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "it",
+ "sector_tags": [],
+ "slug": "2026-12-27-xf80efa0f",
+ "sources": [
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "개인정보 지킨다던 지키다(ZIKIDA)가 뚫렸다…이름·휴대전화번호 유출",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029748"
+  }
+ ],
+ "target_text": "지키다 이용자 (기사 기재)",
+ "title": "지키다(ZIKIDA) 클라우드 운영 시스템 비인가 접근으로 이용자 개인정보 유출",
+ "updated_at": "2026-12-27T13:01:23Z"
+}

@@ -3,6 +3,423 @@
   {
    "category": "hacking",
    "confirmed_date": null,
+   "confirmed_text": "개인정보 보호·컴플라이언스 플랫폼 '지키다(ZIKIDA)'의 클라우드 환경 운영 시스템에 23일 오전 2시 15분 전후 외부 비인가 접근이 발생해 개인정보 일부가 유출됐다. 회사는 같은 날 오후 4시경 유출 사실을 인지했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-23",
+     "date_text": "12.23",
+     "label": "오전 2시 15분 전후 클라우드 운영 시스템에 외부 비인가 접근 발생"
+    },
+    {
+     "date_iso": "2026-12-23",
+     "date_text": "12.23",
+     "label": "오후 4시경 지키다가 유출 사실 인지"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름, 이메일주소, 휴대전화번호",
+   "leaked_items_text": "이름, 이메일주소, 휴대전화번호 등 3종이며, 개인별로 실제 유출 항목은 다르다. (기사 기재)",
+   "notices": [],
+   "org_name": "지키다",
+   "reported_date": "2026-12-27",
+   "response_text": "지키다는 관련 시스템 가동을 중단하고 비인가 접근 경로를 차단했으며, 로그 백업과 취약점 분석 등 유출 원인 분석을 진행한다고 밝혔다. 관련 시스템의 접근권한·보안 설정을 점검하고 침해사고 신고와 개인정보 유출 신고를 마쳤으며, 이용자에게 스미싱·피싱 주의를 당부했다. (기사 기재)",
+   "scale_short": null,
+   "scale_text": null,
+   "sector": "it",
+   "sector_tags": [],
+   "slug": "2026-12-27-xf80efa0f",
+   "sources": [
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "개인정보 지킨다던 지키다(ZIKIDA)가 뚫렸다…이름·휴대전화번호 유출",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029748"
+    }
+   ],
+   "target_text": "지키다 이용자 (기사 기재)",
+   "title": "지키다(ZIKIDA) 클라우드 운영 시스템 비인가 접근으로 이용자 개인정보 유출",
+   "updated_at": "2026-12-27T13:01:23Z"
+  },
+  {
+   "category": "vendor",
+   "confirmed_date": null,
+   "confirmed_text": "토스는 이용 중인 보안 솔루션 회사의 침해사고로 인해 자사 시스템에 2차 침해가 발생해 계열사 및 제휴업체 임직원의 개인정보가 유출됐다고 홈페이지에 공지했다. 해당 업체는 미국 보안업체 나이트폴(Nightfall)로 보도됐다. 12월 24일 오전 4시 47분부터 9시 30분까지 토스가 외부업체에 부여한 접근키를 이용한 무단 접근이 이뤄졌고, 공격자는 사내 업무 도구에서 임직원 정보를 조회한 것으로 파악됐다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-24",
+     "date_text": "12.24",
+     "label": "접근키를 이용한 무단 접근(오전 4시 47분~9시 30분)"
+    },
+    {
+     "date_iso": "2026-12-24",
+     "date_text": "12.24",
+     "label": "토스, 보안 솔루션 업체 공지로 사고 인지(오후 5시 2분)"
+    },
+    {
+     "date_iso": "2026-12-27",
+     "date_text": "12.27",
+     "label": "토스, 홈페이지에 임직원 개인정보 유출 공지"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름, 회사명, 회사 이메일, 프로필 사진 등",
+   "leaked_items_text": "홈페이지 공지 기준 계열사 임직원은 이름, 회사명, 회사 이메일 주소, 프로필 사진, 내부관리번호 등이며, 제휴업체 임직원은 이름, 회사명, 회사 이메일 주소, 계정 아이디, 프로필 사진 등이다. 일부 개별 통지에는 계열사 임직원의 개인 이메일 주소, 휴대전화번호, 성별 등과 제휴업체 임직원의 개인 연락처가 포함된 것으로 보도됐다. 실제 노출 정보는 개인마다 다를 수 있다. (기사 기재)",
+   "notices": [],
+   "org_name": "토스",
+   "reported_date": "2026-12-27",
+   "response_text": "토스는 12월 24일 오후 5시 2분 보안 솔루션 업체의 공지를 통해 사고를 인지한 뒤 연동을 해제하고, 탈취된 접근키를 폐기했으며, 공격자의 것으로 의심되는 IP를 차단했다. 개인정보보호위원회와 한국인터넷진흥원(KISA)에 신고했고, 출처가 불분명한 문자·이메일·전화에 주의를 당부하며 피해 구제 절차를 안내했다. 토스는 현재까지 토스 앱과 금융서비스 시스템이 침해된 정황은 확인되지 않았다고 밝혔으며, 피해 범위를 조사 중이다. (기사 기재)",
+   "scale_short": "계열사·제휴업체 임직원 4507명",
+   "scale_text": "계열사 및 제휴업체 임직원 4507명의 개인정보가 유출됐다. 일부 기사는 4500여명으로 보도했다. 홈페이지 공지에는 피해 인원이 명시되지 않았다. (기사 기재)",
+   "sector": "finance",
+   "sector_tags": [],
+   "slug": "2026-12-27-xd8c64aeb",
+   "sources": [
+    {
+     "publisher": "www.topstarnews.net",
+     "title": "토스 4507명 정보 유출 … 개인 연락처도 포함",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311048"
+    },
+    {
+     "publisher": "www.fnnews.com",
+     "title": "토스, 임직원 개인정보 유출 … 외부업체 해킹 여파",
+     "url": "https://www.fnnews.com/news/202612271806521008"
+    },
+    {
+     "publisher": "biz.newdaily.co.kr",
+     "title": "믿었던 보안업체가 뚫렸다 … 토스 임직원 4500명 개인정보 유출",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750100.html"
+    },
+    {
+     "publisher": "www.globale.co.kr",
+     "title": "토스, 보안 솔루션 사고 여파로 임직원·제휴사 정보 유출",
+     "url": "https://www.globale.co.kr/news/articleView.html?idxno=42492"
+    },
+    {
+     "publisher": "www.newsian.co.kr",
+     "title": "토스, 외부 보안업체 해킹에 임직원·제휴사 직원 정보 유출",
+     "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103918"
+    }
+   ],
+   "target_text": "토스 계열사 전·현직 임직원과 일부 제휴업체 직원이 대상이다. (기사 기재)",
+   "title": "토스, 외부 보안 솔루션 업체 해킹으로 계열사·제휴업체 임직원 개인정보 유출",
+   "updated_at": "2026-12-27T13:01:23Z"
+  },
+  {
+   "category": "vendor",
+   "confirmed_date": null,
+   "confirmed_text": "삼성전자 디바이스솔루션(DS) 부문 협력사의 소스코드 저장소가 해킹돼 삼성전자 클라우드 시스템 접속에 사용되는 인증서가 12월 6일 외부로 유출됐다. 해커는 이 인증서로 마이크로소프트 '엔트라 ID(Entra ID)'와 '쉐어포인트(SharePoint)'에 접속해 문서 파일을 내려받았다. 개인정보 유출은 12월 6일 오전 1시 11분부터 8일 오전 6시 24분까지 이어졌다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-06",
+     "date_text": "12.6",
+     "label": "협력사 저장소 해킹으로 인증서 유출, 개인정보 유출 시작"
+    },
+    {
+     "date_iso": "2026-12-08",
+     "date_text": "12.8",
+     "label": "개인정보 유출 종료(오전 6시 24분)"
+    },
+    {
+     "date_iso": "2026-12-09",
+     "date_text": "12.9",
+     "label": "삼성전자, 유출 사실 인지"
+    },
+    {
+     "date_iso": "2026-12-10",
+     "date_text": "12.10",
+     "label": "외부 로그인 차단 시작"
+    },
+    {
+     "date_iso": "2026-12-11",
+     "date_text": "12.11",
+     "label": "삼성전자, 관계 당국에 유출 신고"
+    },
+    {
+     "date_iso": "2026-12-23",
+     "date_text": "12.23",
+     "label": "개인정보보호위원회 조사 착수"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름, 휴대전화·회사 전화번호, 계정 ID",
+   "leaked_items_text": "직원 이름과 휴대전화 번호 145개, 이름이 없는 휴대전화 번호 830개, 회사 전화번호 642개, 응대자 성명 7개, 계정 ID 1개. (기사 기재)",
+   "notices": [],
+   "org_name": "삼성전자",
+   "reported_date": "2026-12-27",
+   "response_text": "삼성전자는 12월 9일 유출 사실을 인지하고 11일 개인정보보호위원회에 신고했다. 인증서 교체, 비인가 인증 차단, 외부 로그인 차단, 실시간 이상행위 탐지·관제 체계 적용 조치를 했다. 접속키(운영용 개인키)를 사내에서 생성·보관하도록 지침을 바꿨고, 해당 협력사에 보안 실사와 교육을 실시한 것으로 알려졌다. 개인정보위는 12월 23일 조사에 착수했다. (기사 기재)",
+   "scale_short": "1625건",
+   "scale_text": "개인정보 총 1625건(휴대전화 번호 975개, 회사 전화번호 642개 포함). (기사 기재)",
+   "sector": "industry",
+   "sector_tags": [],
+   "slug": "2026-12-27-xbe7c3dad",
+   "sources": [
+    {
+     "publisher": "www.boannews.com",
+     "title": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출... 개인정보위 조사 착수",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=148255"
+    },
+    {
+     "publisher": "biz.newdaily.co.kr",
+     "title": "협력사 뚫리자 삼성전자 임직원 정보 샜다 … 1625건 유출 에 개인정보 위...",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750101.html"
+    },
+    {
+     "publisher": "it.chosun.com",
+     "title": "[단독] 삼성전자, 개인정보 1600건 유출 … 개보위 조사 착수",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004123"
+    },
+    {
+     "publisher": "www.womaneconomy.co.kr",
+     "title": "삼성전자 개인정보 1625건 유출 ···클라우드 어떻게 뚫렸나",
+     "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262821"
+    },
+    {
+     "publisher": "www.fnnews.com",
+     "title": "삼성전자 협력사 해킹에 개인정보 1625건 유출",
+     "url": "https://www.fnnews.com/news/202612271721011758"
+    }
+   ],
+   "target_text": "삼성전자 임직원 등의 개인정보가 유출됐다. 협력사 직원인지 삼성전자 내부 직원인지는 특정되지 않았다. (기사 기재)",
+   "title": "삼성전자, 협력사 해킹으로 개인정보 1625건 유출",
+   "updated_at": "2026-12-27T13:01:23Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "스카이랩스는 12월 23일 정기 보안 모니터링 과정에서 외부 비정상 접근으로 데이터가 유출된 사실을 확인했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-23",
+     "date_text": "12.23",
+     "label": "정기 보안 모니터링 중 데이터 유출 확인"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "환자 리포트(환자 성명 미포함, 회사 설명)",
+   "leaked_items_text": "유출 데이터는 환자 리포트다. 회사는 리포트에 환자 성명이 포함되지 않았으며 해당 자료만으로는 특정 개인이나 의료기관을 식별할 수 없다고 설명했다. 리포트의 구체적인 건강정보 항목은 공개되지 않았다. (기사 기재)",
+   "notices": [],
+   "org_name": "스카이랩스",
+   "reported_date": "2026-12-27",
+   "response_text": "회사는 침해 접속을 차단하고 관련 취약점 긴급 패치와 기능 수정을 완료했으며 한국인터넷진흥원(KISA)에 신고했다. 유출 범위와 추가 피해 여부를 내부 조사하고 있으며, 2차 피해에 대한 추가 검증과 전사 데이터 관리체계·접근권한 전수 점검 방침을 밝혔다. (기사 기재)",
+   "scale_short": "환자 리포트 343건",
+   "scale_text": "환자 리포트 총 343건이 유출됐다. 실제 피해 환자 수와 관련 의료기관 규모는 공개되지 않았다. (기사 기재)",
+   "sector": "medical",
+   "sector_tags": [],
+   "slug": "2026-12-27-xb5b31ae6",
+   "sources": [
+    {
+     "publisher": "www.dailysecu.com",
+     "title": "의료기기 기업 스카이랩스 해킹…환자 리포트 343건 유출",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210525"
+    }
+   ],
+   "target_text": "웨어러블 의료기기 전문기업 스카이랩스(Sky Labs)의 환자 리포트 데이터가 유출됐다. 최초 침입 시점, 공격 경로, 악용된 취약점 종류, 침해 시스템은 공개되지 않았다. (기사 기재)",
+   "title": "스카이랩스, 외부 비정상 접근으로 환자 리포트 343건 유출",
+   "updated_at": "2026-12-27T13:01:24Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "오리온은 지난 23~24일 협력사 소통용 '상생협력포털시스템'과 일부 내부 시스템이 외부 공격을 받아 개인정보가 유출된 사실을 확인했다고 27일 밝혔다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-23",
+     "date_text": "12.23",
+     "label": "23~24일 상생협력포털시스템·일부 내부 시스템에 외부 공격 발생"
+    },
+    {
+     "date_iso": "2026-12-27",
+     "date_text": "12.27",
+     "label": "오리온, 개인정보 2440건 유출 사실 발표"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "성명·생년월일·휴대전화번호·주소·주민등록번호 등",
+   "leaked_items_text": "협력사 기본정보 등록, 입찰 등록, 신규 거래 제안 과정에서 기재된 성명·생년월일·휴대전화번호·이메일·주소·주민등록번호 등과 내부 임직원 연락처가 유출됐다. (기사 기재)",
+   "notices": [],
+   "org_name": "오리온",
+   "reported_date": "2026-12-27",
+   "response_text": "오리온은 관련 서버를 격리하고 도용된 클라우드 접근 권한을 회수했다. 피해 협력사와 개인에게 유출 사실과 2차 피해 예방 방안을 개별 통지하고 홈페이지에 공지했다. 관계기관에 침해사고를 신고했으며 접속 기록 등 관련 자료를 조사하고 있다. (기사 기재)",
+   "scale_short": "개인정보 2440건(임직원 연락처 65건 포함)",
+   "scale_text": "확인된 개인정보 유출 규모는 총 2440건이며, 내부 임직원 연락처 65건이 포함됐다. (기사 기재)",
+   "sector": "industry",
+   "sector_tags": [],
+   "slug": "2026-12-27-x4d05ae1a",
+   "sources": [
+    {
+     "publisher": "www.delighti.co.kr",
+     "title": "오리온 해킹 공격에 개인정보 2440건 유출 …협력사·임직원 정보 포함",
+     "url": "https://www.delighti.co.kr/news/articleView.html?idxno=127418"
+    },
+    {
+     "publisher": "www.asiatime.co.kr",
+     "title": "오리온 협력사 포털 해킹… 개인정보 2440건 유출",
+     "url": "https://www.asiatime.co.kr/article/20261227500054"
+    },
+    {
+     "publisher": "www.sisafocus.co.kr",
+     "title": "오리온, 협력사 개인정보 유출 …이름·주민등록번호 등 2440건",
+     "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369520"
+    },
+    {
+     "publisher": "www.pinpointnews.co.kr",
+     "title": "오리온, 상생협력포털 해킹 피해…외부 공격에 개인정보 총 2440건 유출",
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518070"
+    },
+    {
+     "publisher": "www.todaykorea.co.kr",
+     "title": "오리온, 외부 공격에 개인정보 2440건 유출 ···주민등록번호까지",
+     "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=411055"
+    }
+   ],
+   "target_text": "상생협력포털에 제출된 일부 첨부파일과 게시글에 개인정보가 기재된 협력사 관계자·개인, 그리고 오리온 내부 임직원이다. (기사 기재)",
+   "title": "오리온 협력사 상생협력포털·내부 시스템 외부 공격으로 개인정보 2440건 유출",
+   "updated_at": "2026-12-27T13:01:23Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "디케이테크인은 12월 21일 스마트민원행정 서비스의 시연용(데모) 버전과 스마트마을방송 관리자 시스템에 대한 외부의 불법적인 접근으로 개인정보가 유출된 사실을 확인하고 24일 공지했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-21",
+     "date_text": "12.21",
+     "label": "개인정보 유출 사실 확인"
+    },
+    {
+     "date_iso": "2026-12-24",
+     "date_text": "12.24",
+     "label": "개인정보 유출 공지"
+    }
+   ],
+   "investigating": false,
+   "leaked_items_short": "이름·생년월일·휴대전화번호·아이디·이메일·비밀번호 등",
+   "leaked_items_text": "스마트민원행정 시연용 서비스에서는 이름, 생년월일, 휴대전화번호, 카카오톡 채널 이용자 식별값, 지역 정보가 유출됐다. 스마트마을방송 관리자 시스템에서는 성명, 아이디, 이메일, 휴대전화번호, 부서, 직위, 비밀번호와 일부 관리자의 권한그룹 및 유선전화번호가 유출됐다. (기사 기재)",
+   "notices": [],
+   "org_name": "디케이테크인",
+   "reported_date": "2026-12-26",
+   "response_text": "디케이테크인은 무단 접근 경로를 차단하고 추가 유출 및 재발 방지를 위한 보안조치를 시행 중이라고 밝혔다. 스마트마을방송 관리자에게는 동일한 비밀번호를 사용하는 다른 서비스의 비밀번호 변경을 권고했고, 서비스 재개 이후 관리자 계정 비밀번호 교체와 접속 기록, 방송 및 설정 변경 이력 확인도 권고했다. (기사 기재)",
+   "scale_short": null,
+   "scale_text": null,
+   "sector": "it",
+   "sector_tags": [],
+   "slug": "2026-12-26-xf0dda556",
+   "sources": [
+    {
+     "publisher": "www.dailysecu.com",
+     "title": "[단독] 카카오 자회사 디케이테크인 또 해킹…스마트민원행정·마을방송 관리자 비밀번호 유출",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210500"
+    }
+   ],
+   "target_text": "스마트민원행정 시연용 서비스 이용자와 스마트마을방송 관리자의 개인정보가 유출됐다. (기사 기재)",
+   "title": "디케이테크인 스마트민원행정 시연용 서비스·스마트마을방송 관리자 시스템 개인정보 유출",
+   "updated_at": "2026-12-27T13:01:22Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "하이로컬은 2026년 12월 21일 사고를 인지했으며, 신원이 확인되지 않은 외부 공격자가 시스템에 무단 접근해 내부 백업 파일을 내려받고 트레이너 지원서와 일부 회원 정보를 조회했다고 밝혔다. 유출은 한국 시간 2026년 12월 21일 오후 8시 30분경부터 22일 오전 1시 30분경까지 이어졌다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-21",
+     "date_text": "12.21",
+     "label": "하이로컬, 사고 인지"
+    },
+    {
+     "date_iso": "2026-12-21",
+     "date_text": "12.21",
+     "label": "오후 8시 30분경부터 유출(22일 오전 1시 30분경까지)"
+    },
+    {
+     "date_iso": "2026-12-22",
+     "date_text": "12.22",
+     "label": "한국인터넷진흥원(KISA)에 침해사고 신고"
+    },
+    {
+     "date_iso": "2026-12-23",
+     "date_text": "12.23",
+     "label": "개인정보보호위원회에 개인정보 유출 신고"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름·이메일·전화번호·페이팔 계정 정보 등",
+   "leaked_items_text": "일반 회원은 이메일 주소, 이름, 전화번호, 생일, 성별, 국가, 최근 접속 IP 주소, 직접 입력한 글, 일부 노트와 메시지 내용이 포함됐다. 일부 회원은 암호화된 비밀번호, 페이팔(PayPal) 계정 정보, 정산 관련 정보(세부 항목 확인 중)까지 유출됐다. 트레이너 지원자는 이름, 이메일 주소, 전화번호, 생년월일, 성별, 국가, 사용 언어, 자기소개서, 지원 상태, 페이팔 계정 정보, 음성 메시지 링크가 유출 항목이다. (기사 기재)",
+   "notices": [],
+   "org_name": "하이로컬",
+   "reported_date": "2026-12-26",
+   "response_text": "하이로컬은 무단 접근을 차단하고 전 회원을 로그아웃 처리했으며, 공격에 쓰인 취약점을 수정했다고 밝혔다. 12월 22일 한국인터넷진흥원(KISA)에 침해사고를, 12월 23일 개인정보보호위원회에 개인정보 유출을 신고했다. 이용자에게는 비밀번호 변경, 페이팔 로그인 기록·거래 내역 점검(페이팔 계정 정보 등록자), 출처가 불분명한 링크 주의를 안내했다. (기사 기재)",
+   "scale_short": null,
+   "scale_text": null,
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-26-xb0d357fc",
+   "sources": [
+    {
+     "publisher": "www.globale.co.kr",
+     "title": "하이로컬, 개인정보 유출 ···백업 파일 내려받고 일부 회원 정보 조회",
+     "url": "https://www.globale.co.kr/news/articleView.html?idxno=42488"
+    }
+   ],
+   "target_text": "하이로컬 일반 회원, 일부 회원, 트레이너 지원자가 대상이다. (기사 기재)",
+   "title": "하이로컬, 외부 무단 접근으로 회원·트레이너 지원자 개인정보 유출",
+   "updated_at": "2026-12-27T13:01:22Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "광주과학기술원 슈퍼컴퓨팅센터 AI 플랫폼(OpenHPC)에 외부 공격자가 12월 20일 오후 5시 45분부터 6시 15분까지 약 30분간 불법 접근해 회원정보 데이터베이스를 무단 복사했다. 복사본의 외부 반출 여부는 조사 중이며, 침투 경로와 악용된 취약점은 공개되지 않았다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-20",
+     "date_text": "12.20",
+     "label": "외부 공격자의 불법 접근 및 회원정보 DB 무단 복사"
+    },
+    {
+     "date_iso": "2026-12-21",
+     "date_text": "12.21",
+     "label": "침해 정황 인지 및 긴급 차단 조치"
+    },
+    {
+     "date_iso": "2026-12-22",
+     "date_text": "12.22",
+     "label": "개인정보보호위원회 등 관계기관 신고"
+    },
+    {
+     "date_iso": "2026-12-22",
+     "date_text": "12.22",
+     "label": "피해 시스템 전체 네트워크 차단"
+    },
+    {
+     "date_iso": "2026-12-24",
+     "date_text": "12.24",
+     "label": "홈페이지에 개인정보 유출 공지 및 사과"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름, 아이디, 비밀번호 변환값, 휴대전화번호, 이메일, 소속 등",
+   "leaked_items_text": "이름, 아이디, 비밀번호 변환값, 휴대전화번호, 이메일 주소, 소속 등이며 이용자별로 유출 항목은 다를 수 있다. 연구자산의 유출 여부는 현재까지 확인되지 않았다. (기사 기재)",
+   "notices": [],
+   "org_name": "광주과학기술원(GIST)",
+   "reported_date": "2026-12-26",
+   "response_text": "광주과학기술원은 의심 접속 차단, 의심 계정 비활성화 및 권한 회수, 관리자 인증정보 변경, 서버 인증키 교체를 실시했다. 12월 22일 개인정보보호위원회 등 관계기관에 신고하고 피해 시스템 전체의 네트워크를 차단했으며, 24일 홈페이지에 유출 사실을 공지하고 사과했다. 작업공간 이용자에게는 추가 관련 항목과 대응 방법을 개별 통지하고 있으며, 안전성 점검 후 서비스를 재개할 방침이다. (기사 기재)",
+   "scale_short": "329명",
+   "scale_text": "탈퇴 회원을 포함한 이용자 329명 (기사 기재)",
+   "sector": "education",
+   "sector_tags": [],
+   "slug": "2026-12-26-x2e25f43a",
+   "sources": [
+    {
+     "publisher": "www.dailysecu.com",
+     "title": "광주과학기술원 AI 플랫폼 해킹…이용자 329명 개인정보 유출",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210497"
+    }
+   ],
+   "target_text": "광주과학기술원이 운영하는 슈퍼컴퓨팅센터 AI 플랫폼(OpenHPC)의 이용자(탈퇴 회원 포함) (기사 기재)",
+   "title": "광주과학기술원 슈퍼컴퓨팅센터 AI 플랫폼 해킹으로 이용자 329명 개인정보 유출",
+   "updated_at": "2026-12-27T13:01:22Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
    "confirmed_text": "지급결제(VAN·PG) 기업 케이에스넷이 일부 가맹점에 제공하는 'WEBEDI' 서비스에서 카드번호와 카드 유효기간 3,066건이 유출된 사실이 확인됐다. 회사는 외부 공격자가 WEBEDI 서비스의 인증 관련 취약점을 이용해 비인가 접근한 것으로 확인됐다고 설명했다. 유출 발생 추정 기간은 11월 22일 오전 1시 50분부터 11월 24일 오전 2시 5분까지이며, 회사는 12월 22일 오후 5시 52분 유출 사실을 인지했다고 밝혔다. (기사 기재)",
    "events": [
     {
