@@ -1,0 +1,44 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "티맥스소프트는 권한 없는 외부인이 관계사가 운영하는 웹 서비스의 검색 기능을 통해 데이터베이스를 비인가 조회한 것으로 파악했으며, 개인정보 유출 가능성이 있다고 공지했다. 실제 외부 반출 여부와 정확한 침해 경위는 조사 중이다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-21",
+   "date_text": "12.21",
+   "label": "오후 11시 3분경부터 침해사고 발생 의심"
+  },
+  {
+   "date_iso": "2026-12-22",
+   "date_text": "12.22",
+   "label": "관계사로부터 침해사고 발생 사실 전달받음, 오후 9시경 인지"
+  },
+  {
+   "date_iso": "2026-12-24",
+   "date_text": "12.24",
+   "label": "개인정보 유출 가능성 관련 내용 공지"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름·사번·회사 이메일·휴대전화번호·해시 비밀번호(가능성)",
+ "leaked_items_text": "유출 가능성이 있는 개인정보는 이름, 사번, 회사 이메일, 휴대전화번호, 단방향 해시 처리된 비밀번호 등 총 5개 항목이다. (기사 기재)",
+ "notices": [],
+ "org_name": "티맥스소프트",
+ "reported_date": "2026-12-27",
+ "response_text": "티맥스소프트는 관련 사이트 운영 중단, DB 계정 접근 권한 회수, 비밀번호 변경 등의 조치를 했고, 한국인터넷진흥원(KISA)에 침해사고를 신고하고 원인분석을 신청했다. 사내 계정과 같은 비밀번호를 쓰는 외부 서비스의 비밀번호 변경과 사칭 전화·문자·이메일 주의를 당부했다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "it",
+ "sector_tags": [],
+ "slug": "2026-12-27-x7b844392",
+ "sources": [
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210530"
+  }
+ ],
+ "target_text": null,
+ "title": "티맥스소프트, 관계사 운영 웹 서비스 DB 비인가 조회로 개인정보 유출 가능성 안내",
+ "updated_at": "2026-12-28T03:41:50Z"
+}

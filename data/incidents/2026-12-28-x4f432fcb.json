@@ -1,0 +1,49 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "한국수산회는 12월 23일 서버 점검 과정에서 수산식품 수출지원 플랫폼의 외부 침입 정황을 확인했고, 개인정보 유출 가능성을 안내했다. 개인정보가 실제로 유출됐는지는 확인되지 않았다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-11-26",
+   "date_text": "11.26",
+   "label": "개인정보 유출 의심 기간 시작"
+  },
+  {
+   "date_iso": "2026-12-23",
+   "date_text": "12.23",
+   "label": "서버 점검 중 외부 침입 정황 확인(유출 의심 기간 종료일)"
+  },
+  {
+   "date_iso": "2026-12-25",
+   "date_text": "12.25",
+   "label": "플랫폼 공지사항으로 개인정보 유출 가능성 안내"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름, 휴대전화번호, 이메일 주소(유출 가능성)",
+ "leaked_items_text": "유출 가능성이 있는 항목은 이름(성명), 휴대전화번호, 이메일 주소 3개다. (기사 기재)",
+ "notices": [],
+ "org_name": "한국수산회",
+ "reported_date": "2026-12-28",
+ "response_text": "한국수산회는 외부 접근 경로를 차단하고 긴급 보안조치를 실시했으며 한국인터넷진흥원(KISA)에 신고했다. 유출 여부와 범위를 확인 중이며, 유출이 확정되면 추가 안내하겠다고 밝혔다. (기사 기재)",
+ "scale_short": "인원·건수 미공개",
+ "scale_text": "피해 대상 인원과 건수는 공개되지 않았다. (기사 기재)",
+ "sector": "public",
+ "sector_tags": [],
+ "slug": "2026-12-28-x4f432fcb",
+ "sources": [
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "한국수산회 수산식품 수출지원 플랫폼 침해…28일간 개인정보 유출 가능성",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210537"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "한국수산회, 서버 점검 중 외부 침입 정황…28일간 유출 의심",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029761"
+  }
+ ],
+ "target_text": "수산식품 수출지원 플랫폼 이용자가 대상이다. 유출 의심 기간은 11월 26일부터 12월 23일까지 28일간이다. (기사 기재)",
+ "title": "한국수산회 수산식품 수출지원 플랫폼 외부 침입 정황, 개인정보 유출 가능성 안내",
+ "updated_at": "2026-12-28T03:41:50Z"
+}

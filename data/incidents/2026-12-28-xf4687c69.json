@@ -1,0 +1,54 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "위라이드는 12월 4일 홈페이지 서버 점검 과정에서 허가받지 않은 파일이 설치된 사실을 확인했다. 가장 이른 설치 흔적은 올해 6월 무렵이며 일부 파일은 서버에서 실행된 흔적이 있다. 회원정보가 담긴 데이터를 외부로 내려받은 기록은 현재까지 확인되지 않았고, 회사는 유출 가능성을 배제할 수 없어 안내했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": null,
+   "date_text": "6월",
+   "label": "허가받지 않은 파일의 가장 이른 설치 흔적 시점"
+  },
+  {
+   "date_iso": "2026-12-04",
+   "date_text": "12.4",
+   "label": "서버 점검 중 비인가 파일 확인, KISA 침해사고 신고"
+  },
+  {
+   "date_iso": "2026-12-07",
+   "date_text": "12.7",
+   "label": "홈페이지에 개인정보 유출 가능성 안내 게시"
+  },
+  {
+   "date_iso": "2026-12-09",
+   "date_text": "12.9",
+   "label": "예약 취소 시 수수료 없는 전액 환불 추가 공지"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름·이메일·전화번호·암호화 비밀번호 등(가능성)",
+ "leaked_items_text": "유출 가능성이 있는 항목은 이름, 이메일 주소, 전화번호, 암호화된 비밀번호다. 주문·예약·문의를 이용한 일부 고객은 주소, 예약정보, 환불내역, 문의 내용, 접속·알림 관련 기술정보가 포함될 수 있다. (기사 기재)",
+ "notices": [],
+ "org_name": "위라이드",
+ "reported_date": "2026-12-28",
+ "response_text": "위라이드는 의심 파일 격리, 공격 경로 차단, 증거 보존 조치를 했고 서버 및 결제·이메일 연동 비밀번호와 인증키를 교체하고 새 서버로 이전할 예정이다. 12월 4일 한국인터넷진흥원(KISA)에 침해사고를 신고했고, 12월 7일부터 홈페이지에 안내했다. 12월 9일에는 예약 취소를 원하는 고객에게 수수료 없이 전액 환불하겠다고 공지했다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "leisure",
+ "sector_tags": [],
+ "slug": "2026-12-28-xf4687c69",
+ "sources": [
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "서울전차 운영사 위라이드, 홈페이지 침해사고…6개월 전부터 비인가 파일 설치 흔적",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210535"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "위라이드, 서울전차 연락처·주소 등 개인정보 유출 우려",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029764"
+  }
+ ],
+ "target_text": "서울 도심 체험 관광 서비스 서울전차(Seoul Tram)의 회원과, 주문·예약·문의 서비스를 이용한 일부 고객이다. (기사 기재)",
+ "title": "서울전차 운영사 위라이드 홈페이지 서버 침해, 개인정보 유출 가능성 안내",
+ "updated_at": "2026-12-28T03:41:49Z"
+}
