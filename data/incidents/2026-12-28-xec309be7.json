@@ -1,0 +1,59 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "GC녹십자는 외부 사이버 공격으로 일부 내부 업무 문서가 유출된 사실을 확인했다고 12월 28일 밝혔다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-28",
+   "date_text": "12.28",
+   "label": "인크랜섬의 GC녹십자 자료 탈취 주장 보도"
+  },
+  {
+   "date_iso": "2026-12-28",
+   "date_text": "12.28",
+   "label": "GC녹십자, 일부 내부 업무 문서 유출 확인 발표"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "일부 내부 업무 문서 (개인정보 유출 정황 미확인)",
+ "leaked_items_text": "현재까지 유출이 확인된 자료는 일부 내부 업무 문서다. 회사는 개인정보, 주요 의약품 연구개발·제조공정 관련 핵심 기술정보, 공동개발사 기밀자료의 유출 정황은 현재까지 확인되지 않았다고 밝혔다. (기사 기재)",
+ "notices": [],
+ "org_name": "GC녹십자",
+ "reported_date": "2026-12-28",
+ "response_text": "회사는 사고 인지 직후 보안 취약 구간에 대한 보완 조치를 마쳤으며, 외부 보안 전문기관과 함께 정확한 유출 범위와 규모를 조사하고 있다. (기사 기재)",
+ "scale_short": "조사 중 (공격 조직 주장 1.72TB)",
+ "scale_text": "정확한 유출 범위와 규모는 조사 중이다. 랜섬웨어 조직 인크랜섬은 파일 239만1157개, 1.72테라바이트(TB)를 탈취했다고 주장했으며, 회사는 이 유출 규모가 객관적으로 검증된 수치가 아니라고 밝혔다. (기사 기재)",
+ "sector": "medical",
+ "sector_tags": [],
+ "slug": "2026-12-28-xec309be7",
+ "sources": [
+  {
+   "publisher": "www.socialvalue.kr",
+   "title": "GC녹십자, 해커 조직 ‘239만개 파일 탈취’ 주장…신약 연구개발 자료...",
+   "url": "https://www.socialvalue.kr/news/view/1065606606745341"
+  },
+  {
+   "publisher": "www.shinailbo.co.kr",
+   "title": "GC녹십자, 사이버 공격에 내부 문서 유출 …\"핵심 정보 유출 정황 없어\"",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100142"
+  },
+  {
+   "publisher": "www.srtimes.kr",
+   "title": "GC녹십자, 해킹 피해 발생…일부 내부 문서 유출",
+   "url": "http://www.srtimes.kr/news/articleView.html?idxno=221494"
+  },
+  {
+   "publisher": "biz.chosun.com",
+   "title": "GC녹십자도 해킹 피해…해커 조직, 내부 자료 공개 예고",
+   "url": "https://biz.chosun.com/science-chosun/bio/2026/12/28/AIGWES3UG5AXPNPHNSUCZRNQYM/"
+  },
+  {
+   "publisher": "www.g-enews.com",
+   "title": "GC녹십자 덮친 랜섬웨어…신약 핵심 기술 정보 는",
+   "url": "https://www.g-enews.com/view.php?ud=202612281627506059b065b72042_1"
+  }
+ ],
+ "target_text": "GC녹십자의 내부 업무 문서가 유출 대상이다. (기사 기재)",
+ "title": "GC녹십자, 외부 사이버 공격으로 일부 내부 업무 문서 유출",
+ "updated_at": "2026-12-28T11:01:05Z"
+}

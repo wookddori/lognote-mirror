@@ -1,0 +1,39 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "프렌들리AI는 지난 22일 외부 사이버 공격에 따른 보안사고 발생 사실을 확인했다. 공격자는 지난 17일 외부 오픈소스 소프트웨어의 취약점을 악용해 운영 시스템에 침입한 뒤 고객 정보를 복사해 외부로 전송한 것으로 확인됐다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-17",
+   "date_text": "12.17",
+   "label": "공격자, 오픈소스 취약점 악용해 운영 시스템 침입"
+  },
+  {
+   "date_iso": "2026-12-22",
+   "date_text": "12.22",
+   "label": "프렌들리AI, 보안사고 발생 사실 확인"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이메일, 이름, API 키 생성 일시, 토큰 사용량 등",
+ "leaked_items_text": "이메일 주소, 이름, 서비스 이용 고객의 API 키 생성 일시, AI 토큰 사용량, GPU 대여 시작 일시 등이 유출됐다. 회사 측 설명에 따르면 비밀번호, API 키, 고객이 업로드한 모델은 유출되지 않았으며, 결제 카드·은행 계좌 정보와 AI 요청·응답 내용은 저장하지 않는다. (기사 기재)",
+ "notices": [],
+ "org_name": "프렌들리AI",
+ "reported_date": "2026-12-28",
+ "response_text": "프렌들리AI는 접근 차단 등 대응조치를 하고 개인정보보호위원회에 신고한 뒤 고객에게 유출 사실을 안내하고 사과했다. 회사는 조사를 계속하고 있으며 추가 보안 조치를 시행하고 있다고 밝혔다. (기사 기재)",
+ "scale_short": "규모 미공개",
+ "scale_text": "구체적인 피해 규모는 공개되지 않았다. (기사 기재)",
+ "sector": "it",
+ "sector_tags": [],
+ "slug": "2026-12-28-x3fa0e026",
+ "sources": [
+  {
+   "publisher": "www.aitimes.com",
+   "title": "프렌들리AI도 해킹 피해...고객 정보 유출 , 긴급 차단 조치",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218923"
+  }
+ ],
+ "target_text": "생성형 AI 추론·학습·배포 통합 플랫폼 '프렌들리 스위트(Friendli Suite)' 고객 (기사 기재)",
+ "title": "프렌들리AI, 외부 해킹으로 '프렌들리 스위트' 고객정보 유출",
+ "updated_at": "2026-12-28T11:01:05Z"
+}

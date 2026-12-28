@@ -1,0 +1,64 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "이랜드월드가 운영하는 이랜드몰의 고객 상담용 챗봇 시스템에 12월 24일 오전 1시 19분부터 2시 41분까지 외부 비인가 접근이 발생했다. 회원번호 등 일부 정보가 조회됐을 가능성이 확인됐으며, 회사 관계자는 현재까지 고객 정보 유출이 확인된 것은 아니라고 밝혔다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-24",
+   "date_text": "12.24",
+   "label": "오전 1시 19분~2시 41분 챗봇 시스템 외부 비인가 접근 발생"
+  },
+  {
+   "date_iso": "2026-12-24",
+   "date_text": "12.24",
+   "label": "오전 10시 5분쯤 정황 인지, 챗봇 시스템 접속 차단"
+  },
+  {
+   "date_iso": "2026-12-28",
+   "date_text": "12.28",
+   "label": "이랜드몰, 비인가 접근 관련 공지 게시"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "회원 개별번호·ID 등 조회 가능성(조사 중)",
+ "leaked_items_text": "회원 개별번호, 아이디(ID) 등이 비인가 접근 대상이며 일부 개인정보의 조회 가능성이 확인됐다. 구체적인 유출 항목은 조사 중이다. (기사 기재)",
+ "notices": [],
+ "org_name": "이랜드월드(이랜드몰)",
+ "reported_date": "2026-12-28",
+ "response_text": "이랜드몰은 12월 24일 오전 10시 5분쯤 정황을 인지한 뒤 챗봇 시스템 접속을 차단했고, 관계기관 신고와 보안 조치에 착수했다. 28일 공지를 통해 사칭 전화·문자·이메일 등 2차 피해 주의를 안내했으며 고객센터에서 문의와 피해 신고를 받는다. (기사 기재)",
+ "scale_short": "미확인",
+ "scale_text": "정확한 유출 범위와 피해 인원은 아직 집계되지 않았다. (기사 기재)",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-28-xbdf1602d",
+ "sources": [
+  {
+   "publisher": "www.m-i.kr",
+   "title": "이랜드몰, 챗봇 시스템 비인가 접근 발생… 개인정보 유출 가능성",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2035969"
+  },
+  {
+   "publisher": "daily.hankooki.com",
+   "title": "이랜드몰, 문의 챗봇 비인가 접속…\" 유출 가능성 조사 중\"",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1439414"
+  },
+  {
+   "publisher": "www.the-biz.co.kr",
+   "title": "고객 상담 챗봇마저 뚫렸다… 이랜드몰, 유출 여부 조사",
+   "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734238"
+  },
+  {
+   "publisher": "weekly.hankooki.com",
+   "title": "이랜드몰, 챗봇에 비인가 접근 발생…\"고객 정보 유출 가능성 확인 중\"",
+   "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200871"
+  },
+  {
+   "publisher": "www.news1.kr",
+   "title": "이랜드몰, 고객 개인정보 유출 정황…챗봇에 비인가 접속 확인",
+   "url": "https://www.news1.kr/industry/distribution/6400408"
+  }
+ ],
+ "target_text": "이랜드몰 고객 상담용 챗봇 시스템 (기사 기재)",
+ "title": "이랜드몰 고객 상담용 챗봇 시스템 외부 비인가 접근",
+ "updated_at": "2026-12-28T11:01:05Z"
+}

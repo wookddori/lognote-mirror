@@ -11,12 +11,48 @@
   },
   {
    "keywords": [
+    "GC녹십자"
+   ],
+   "org_name": "GC녹십자",
+   "sector": "medical",
+   "slug": "2026-12-28-xec309be7",
+   "title": "GC녹십자, 외부 사이버 공격으로 일부 내부 업무 문서 유출"
+  },
+  {
+   "keywords": [
     "블루칩스"
    ],
    "org_name": "블루칩스",
    "sector": "service",
    "slug": "2026-12-28-xe0c66d4a",
    "title": "블루칩스 기프트코인, 외부인 무단 접속으로 회원·매장 정보 유출"
+  },
+  {
+   "keywords": [
+    "이랜드월드(이랜드몰)"
+   ],
+   "org_name": "이랜드월드(이랜드몰)",
+   "sector": "service",
+   "slug": "2026-12-28-xbdf1602d",
+   "title": "이랜드몰 고객 상담용 챗봇 시스템 외부 비인가 접근"
+  },
+  {
+   "keywords": [
+    "이랜드몰"
+   ],
+   "org_name": "이랜드몰",
+   "sector": "service",
+   "slug": "2026-12-28-x8cb514c5",
+   "title": "이랜드몰 챗봇 시스템 외부 비인가 접근, 개인정보 유출 여부 조사"
+  },
+  {
+   "keywords": [
+    "동원F&B"
+   ],
+   "org_name": "동원F&B",
+   "sector": "industry",
+   "slug": "2026-12-28-x5cd6ef34",
+   "title": "동원F&B 콜센터 대행업체 서버 해킹으로 고객 전화번호 5168개 유출"
   },
   {
    "keywords": [
@@ -29,12 +65,48 @@
   },
   {
    "keywords": [
+    "교보증권"
+   ],
+   "org_name": "교보증권",
+   "sector": "finance",
+   "slug": "2026-12-28-x4e6fd7e2",
+   "title": "교보증권 홈페이지 비정상 접근으로 고객 857명 개인정보 유출"
+  },
+  {
+   "keywords": [
     "더프롭"
    ],
    "org_name": "더프롭",
    "sector": "service",
    "slug": "2026-12-28-x4612b8c3",
    "title": "더프롭 렌탈 관리 시스템 비인가 접근으로 고객·근무자 정보 유출"
+  },
+  {
+   "keywords": [
+    "프렌들리AI"
+   ],
+   "org_name": "프렌들리AI",
+   "sector": "it",
+   "slug": "2026-12-28-x3fa0e026",
+   "title": "프렌들리AI, 외부 해킹으로 '프렌들리 스위트' 고객정보 유출"
+  },
+  {
+   "keywords": [
+    "한국결제네트웍스"
+   ],
+   "org_name": "한국결제네트웍스",
+   "sector": "finance",
+   "slug": "2026-12-28-x2dc4f7c3",
+   "title": "한국결제네트웍스 스마트RPA 해킹, 거래정보 35만4537건 유출"
+  },
+  {
+   "keywords": [
+    "대한의사협회"
+   ],
+   "org_name": "대한의사협회",
+   "sector": "medical",
+   "slug": "2026-12-28-x06938900",
+   "title": "대한의사협회 홈페이지 해킹으로 회원정보 유출"
   },
   {
    "keywords": [

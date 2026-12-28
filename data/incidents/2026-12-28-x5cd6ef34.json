@@ -1,0 +1,59 @@
+{
+ "category": "vendor",
+ "confirmed_date": null,
+ "confirmed_text": "동원F&B는 콜센터 서비스 대행업체 매트릭스클라우드의 서버가 해킹돼 고객 전화번호 5168개가 유출됐다고 12월 28일 밝혔다. 12월 25일 오전 11시 36분께 외부 공격자가 해당 서버에 무단 접근해 음성·텍스트 변환(STT) 처리 기록을 조회했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-25",
+   "date_text": "12.25",
+   "label": "외부 공격자가 매트릭스클라우드 서버에 무단 접근"
+  },
+  {
+   "date_iso": "2026-12-28",
+   "date_text": "12.28",
+   "label": "동원F&B, 고객 전화번호 유출 사실 공개"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "전화번호, 통화 날짜, 통화 식별번호",
+ "leaked_items_text": "고객 전화번호, 통화 날짜, 통화 식별번호 등이 유출됐다. 매트릭스클라우드 조사 결과 고객 이름, 주소, 상담 내용, 녹음 음성은 유출되지 않았다. (기사 기재)",
+ "notices": [],
+ "org_name": "동원F&B",
+ "reported_date": "2026-12-28",
+ "response_text": "매트릭스클라우드는 침입 경로를 차단하고 한국인터넷진흥원(KISA)에 유출 사실을 신고했다. 동원F&B는 대상 고객에게 개별 안내할 예정이며, 스미싱·사칭 전화 등 2차 피해에 주의해 달라고 당부했다. 관계기관 조사에 협조하고 보안 관리를 강화하겠다고 밝혔다. (기사 기재)",
+ "scale_short": "전화번호 5168개",
+ "scale_text": "고객 전화번호 5168개 (기사 기재)",
+ "sector": "industry",
+ "sector_tags": [],
+ "slug": "2026-12-28-x5cd6ef34",
+ "sources": [
+  {
+   "publisher": "www.busan.com",
+   "title": "동원F&B 고객 전화번호 5168개 유출",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026122818014116225"
+  },
+  {
+   "publisher": "www.businesspost.co.kr",
+   "title": "동원F&B 고객 전화번호 5168개 유출 , 콜센터 대행업체 서버 해킹당해",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455464"
+  },
+  {
+   "publisher": "www.sisafocus.co.kr",
+   "title": "동원F&B, 콜센터 업체 서버 해킹…고객 전화번호 5168개 유출",
+   "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369592"
+  },
+  {
+   "publisher": "www.socialvalue.kr",
+   "title": "동원F&B, 콜센터 대행업체 해킹으로 고객 전화번호 5168개 유출",
+   "url": "https://www.socialvalue.kr/news/view/1065604257559414"
+  },
+  {
+   "publisher": "view.asiae.co.kr",
+   "title": "동원F&B 고객 전화번호 5168개 유출 …콜센터 대행사 해킹",
+   "url": "https://view.asiae.co.kr/article/2026122818175050673"
+  }
+ ],
+ "target_text": "동원F&B 고객. 동원F&B는 대상 고객에게 문자메시지 등으로 개별 안내할 예정이다. (기사 기재)",
+ "title": "동원F&B 콜센터 대행업체 서버 해킹으로 고객 전화번호 5168개 유출",
+ "updated_at": "2026-12-28T11:01:04Z"
+}

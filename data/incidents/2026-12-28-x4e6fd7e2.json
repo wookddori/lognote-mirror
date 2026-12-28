@@ -1,0 +1,59 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "교보증권은 12월 25일 홈페이지 비로그인 웹 서비스에 외부 IP의 비정상 접근이 발생한 것을 인지하고, 자체 조사에서 일부 고객의 개인·신용정보 유출을 확인했다고 밝혔다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-25",
+   "date_text": "12.25",
+   "label": "홈페이지 비로그인 웹 서비스에 외부 IP의 비정상 접근 발생"
+  },
+  {
+   "date_iso": "2026-12-28",
+   "date_text": "12.28",
+   "label": "교보증권, 개인정보 유출 사실 공개 및 사과"
+  }
+ ],
+ "investigating": false,
+ "leaked_items_short": "ID·전화번호, 일부 고객명·주소·이메일 등",
+ "leaked_items_text": "공통 유출 항목은 아이디(ID)와 전화번호이며, 일부 고객은 고객명, 암호화된 고유식별번호, 계좌명, 주소, 이메일 등이 함께 포함됐다. (기사 기재)",
+ "notices": [],
+ "org_name": "교보증권",
+ "reported_date": "2026-12-28",
+ "response_text": "교보증권은 관련 서버 접근 차단, 해당 서비스 일시 중단, 취약점 점검과 긴급 보안 조치를 시행했다. 대상 고객에게 문자와 이메일로 통지했으며, 이상거래 탐지·모니터링을 강화하고 전담 피해 신고센터를 운영하고 있다. (기사 기재)",
+ "scale_short": "857명",
+ "scale_text": "고객 857명 (기사 기재)",
+ "sector": "finance",
+ "sector_tags": [],
+ "slug": "2026-12-28-x4e6fd7e2",
+ "sources": [
+  {
+   "publisher": "www.paxetv.com",
+   "title": "교보증권도 홈페이지 해킹…고객·임직원 992명 정보 노출",
+   "url": "http://www.paxetv.com/news/articleView.html?idxno=290467"
+  },
+  {
+   "publisher": "www.ajunews.com",
+   "title": "교보증권도 뚫렸다…고객·임직원 992명 개인정보 유출",
+   "url": "https://www.ajunews.com/view/20261228180137947"
+  },
+  {
+   "publisher": "www.mdtoday.co.kr",
+   "title": "교보증권도 뚫렸다…고객 857명 개인정보 유출",
+   "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633983"
+  },
+  {
+   "publisher": "www.youthdaily.co.kr",
+   "title": "교보증권도 해킹 사고…고객·임직원 992명 개인정보 유출",
+   "url": "https://www.youthdaily.co.kr/news/article.html?no=231742"
+  },
+  {
+   "publisher": "www.dt.co.kr",
+   "title": "교보증권도 뚫렸다…고객·임직원 992명 개인정보 유출",
+   "url": "https://www.dt.co.kr/article/12102825"
+  }
+ ],
+ "target_text": "유출 대상은 교보증권 고객 총 857명이다. (기사 기재)",
+ "title": "교보증권 홈페이지 비정상 접근으로 고객 857명 개인정보 유출",
+ "updated_at": "2026-12-28T11:01:04Z"
+}

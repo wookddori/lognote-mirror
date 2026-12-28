@@ -57,6 +57,65 @@
   {
    "category": "hacking",
    "confirmed_date": null,
+   "confirmed_text": "GC녹십자는 외부 사이버 공격으로 일부 내부 업무 문서가 유출된 사실을 확인했다고 12월 28일 밝혔다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-28",
+     "date_text": "12.28",
+     "label": "인크랜섬의 GC녹십자 자료 탈취 주장 보도"
+    },
+    {
+     "date_iso": "2026-12-28",
+     "date_text": "12.28",
+     "label": "GC녹십자, 일부 내부 업무 문서 유출 확인 발표"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "일부 내부 업무 문서 (개인정보 유출 정황 미확인)",
+   "leaked_items_text": "현재까지 유출이 확인된 자료는 일부 내부 업무 문서다. 회사는 개인정보, 주요 의약품 연구개발·제조공정 관련 핵심 기술정보, 공동개발사 기밀자료의 유출 정황은 현재까지 확인되지 않았다고 밝혔다. (기사 기재)",
+   "notices": [],
+   "org_name": "GC녹십자",
+   "reported_date": "2026-12-28",
+   "response_text": "회사는 사고 인지 직후 보안 취약 구간에 대한 보완 조치를 마쳤으며, 외부 보안 전문기관과 함께 정확한 유출 범위와 규모를 조사하고 있다. (기사 기재)",
+   "scale_short": "조사 중 (공격 조직 주장 1.72TB)",
+   "scale_text": "정확한 유출 범위와 규모는 조사 중이다. 랜섬웨어 조직 인크랜섬은 파일 239만1157개, 1.72테라바이트(TB)를 탈취했다고 주장했으며, 회사는 이 유출 규모가 객관적으로 검증된 수치가 아니라고 밝혔다. (기사 기재)",
+   "sector": "medical",
+   "sector_tags": [],
+   "slug": "2026-12-28-xec309be7",
+   "sources": [
+    {
+     "publisher": "www.socialvalue.kr",
+     "title": "GC녹십자, 해커 조직 ‘239만개 파일 탈취’ 주장…신약 연구개발 자료...",
+     "url": "https://www.socialvalue.kr/news/view/1065606606745341"
+    },
+    {
+     "publisher": "www.shinailbo.co.kr",
+     "title": "GC녹십자, 사이버 공격에 내부 문서 유출 …\"핵심 정보 유출 정황 없어\"",
+     "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100142"
+    },
+    {
+     "publisher": "www.srtimes.kr",
+     "title": "GC녹십자, 해킹 피해 발생…일부 내부 문서 유출",
+     "url": "http://www.srtimes.kr/news/articleView.html?idxno=221494"
+    },
+    {
+     "publisher": "biz.chosun.com",
+     "title": "GC녹십자도 해킹 피해…해커 조직, 내부 자료 공개 예고",
+     "url": "https://biz.chosun.com/science-chosun/bio/2026/12/28/AIGWES3UG5AXPNPHNSUCZRNQYM/"
+    },
+    {
+     "publisher": "www.g-enews.com",
+     "title": "GC녹십자 덮친 랜섬웨어…신약 핵심 기술 정보 는",
+     "url": "https://www.g-enews.com/view.php?ud=202612281627506059b065b72042_1"
+    }
+   ],
+   "target_text": "GC녹십자의 내부 업무 문서가 유출 대상이다. (기사 기재)",
+   "title": "GC녹십자, 외부 사이버 공격으로 일부 내부 업무 문서 유출",
+   "updated_at": "2026-12-28T11:01:05Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
    "confirmed_text": "선결제·기프트카드 관리 플랫폼 기프트코인을 운영하는 블루칩스는 26일 공지를 통해 2025년 9월부터 2026년 12월까지 세 차례에 걸쳐 외부인의 부정 접속이 발생했다고 밝혔다. 12월 23일에는 회원 검색·매장 조회 기능을 통해 정보가 탈취됐고, 11월 8일에는 과거 관리자 계정으로 거래내역 파일이 내려받아졌다. 2025년 9월 30일에는 관리자 계정을 포함한 5개 계정에서 부정 로그인이 발생했고, 한 계정에서 100GCO 포인트가 다른 전화번호로 이전됐다. (기사 기재)",
    "events": [
     {
@@ -106,6 +165,188 @@
   {
    "category": "hacking",
    "confirmed_date": null,
+   "confirmed_text": "이랜드월드가 운영하는 이랜드몰의 고객 상담용 챗봇 시스템에 12월 24일 오전 1시 19분부터 2시 41분까지 외부 비인가 접근이 발생했다. 회원번호 등 일부 정보가 조회됐을 가능성이 확인됐으며, 회사 관계자는 현재까지 고객 정보 유출이 확인된 것은 아니라고 밝혔다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-24",
+     "date_text": "12.24",
+     "label": "오전 1시 19분~2시 41분 챗봇 시스템 외부 비인가 접근 발생"
+    },
+    {
+     "date_iso": "2026-12-24",
+     "date_text": "12.24",
+     "label": "오전 10시 5분쯤 정황 인지, 챗봇 시스템 접속 차단"
+    },
+    {
+     "date_iso": "2026-12-28",
+     "date_text": "12.28",
+     "label": "이랜드몰, 비인가 접근 관련 공지 게시"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "회원 개별번호·ID 등 조회 가능성(조사 중)",
+   "leaked_items_text": "회원 개별번호, 아이디(ID) 등이 비인가 접근 대상이며 일부 개인정보의 조회 가능성이 확인됐다. 구체적인 유출 항목은 조사 중이다. (기사 기재)",
+   "notices": [],
+   "org_name": "이랜드월드(이랜드몰)",
+   "reported_date": "2026-12-28",
+   "response_text": "이랜드몰은 12월 24일 오전 10시 5분쯤 정황을 인지한 뒤 챗봇 시스템 접속을 차단했고, 관계기관 신고와 보안 조치에 착수했다. 28일 공지를 통해 사칭 전화·문자·이메일 등 2차 피해 주의를 안내했으며 고객센터에서 문의와 피해 신고를 받는다. (기사 기재)",
+   "scale_short": "미확인",
+   "scale_text": "정확한 유출 범위와 피해 인원은 아직 집계되지 않았다. (기사 기재)",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-28-xbdf1602d",
+   "sources": [
+    {
+     "publisher": "www.m-i.kr",
+     "title": "이랜드몰, 챗봇 시스템 비인가 접근 발생… 개인정보 유출 가능성",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2035969"
+    },
+    {
+     "publisher": "daily.hankooki.com",
+     "title": "이랜드몰, 문의 챗봇 비인가 접속…\" 유출 가능성 조사 중\"",
+     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1439414"
+    },
+    {
+     "publisher": "www.the-biz.co.kr",
+     "title": "고객 상담 챗봇마저 뚫렸다… 이랜드몰, 유출 여부 조사",
+     "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734238"
+    },
+    {
+     "publisher": "weekly.hankooki.com",
+     "title": "이랜드몰, 챗봇에 비인가 접근 발생…\"고객 정보 유출 가능성 확인 중\"",
+     "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200871"
+    },
+    {
+     "publisher": "www.news1.kr",
+     "title": "이랜드몰, 고객 개인정보 유출 정황…챗봇에 비인가 접속 확인",
+     "url": "https://www.news1.kr/industry/distribution/6400408"
+    }
+   ],
+   "target_text": "이랜드몰 고객 상담용 챗봇 시스템 (기사 기재)",
+   "title": "이랜드몰 고객 상담용 챗봇 시스템 외부 비인가 접근",
+   "updated_at": "2026-12-28T11:01:05Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "이랜드가 운영하는 공식 온라인 매장 이랜드몰은 고객 문의 응대 챗봇 시스템에 외부인이 무단으로 접근한 정황을 확인했다고 28일 밝혔다. 24일 오전 1시 19분부터 오전 2시 41분까지 외부의 비인가 접근에 따른 고객정보 조회 요청 이력이 파악됐으며, 개인정보 유출 여부는 조사 중이다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-24",
+     "date_text": "12.24",
+     "label": "챗봇 시스템에 외부 비인가 접근, 고객정보 조회 요청 이력(01:19~02:41)"
+    },
+    {
+     "date_iso": "2026-12-28",
+     "date_text": "12.28",
+     "label": "이랜드몰, 고객 안내 문자 발송 및 유출 여부 조사 중이라고 발표"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "회원번호, 아이디(확인 중)",
+   "leaked_items_text": "회원번호, 아이디(ID)가 유출 여부 확인 대상이다. 회사는 상세 항목을 파악 중이며 확정되는 대로 다시 공지할 예정이다. (기사 기재)",
+   "notices": [],
+   "org_name": "이랜드몰",
+   "reported_date": "2026-12-28",
+   "response_text": "이랜드몰은 챗봇을 즉시 차단하고 관계 기관에 신고해 조사를 진행하고 있으며, 고객 안내 문자를 발송했다. 사칭 스미싱·피싱 전화·문자·링크(URL) 주의와 타 사이트에서 쓰는 동일 비밀번호 변경을 당부했다. (기사 기재)",
+   "scale_short": null,
+   "scale_text": null,
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-28-x8cb514c5",
+   "sources": [
+    {
+     "publisher": "www.businesspost.co.kr",
+     "title": "이랜드몰 고객 개인정보 유출 정황, 고객 상담 챗봇에 외부인 무단 접속",
+     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455463"
+    },
+    {
+     "publisher": "www.yna.co.kr",
+     "title": "이랜드몰 \"챗봇에 외부인 무단 접근… 개인정보 유출 여부 조사\"",
+     "url": "https://www.yna.co.kr/view/AKR20261228150700030?input=1195m"
+    },
+    {
+     "publisher": "www.slist.kr",
+     "title": "이랜드몰 \"챗봇에 외부인 무단 접근… 개인정보 유출 여부 조사\"",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=793169"
+    },
+    {
+     "publisher": "www.etnews.com",
+     "title": "이랜드몰, 고객 상담 챗봇에 외부인 무단 침입… 개인정보 유출 여부 조...",
+     "url": "https://www.etnews.com/20261228000433"
+    },
+    {
+     "publisher": "www.boannews.com",
+     "title": "이랜드몰 고객 문의용 챗봇 해킹... 고객 개인정보 유출 가능성",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=148286"
+    }
+   ],
+   "target_text": "이랜드몰 고객 문의 응대 챗봇 시스템 내 일부 고객정보 (기사 기재)",
+   "title": "이랜드몰 챗봇 시스템 외부 비인가 접근, 개인정보 유출 여부 조사",
+   "updated_at": "2026-12-28T11:01:04Z"
+  },
+  {
+   "category": "vendor",
+   "confirmed_date": null,
+   "confirmed_text": "동원F&B는 콜센터 서비스 대행업체 매트릭스클라우드의 서버가 해킹돼 고객 전화번호 5168개가 유출됐다고 12월 28일 밝혔다. 12월 25일 오전 11시 36분께 외부 공격자가 해당 서버에 무단 접근해 음성·텍스트 변환(STT) 처리 기록을 조회했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-25",
+     "date_text": "12.25",
+     "label": "외부 공격자가 매트릭스클라우드 서버에 무단 접근"
+    },
+    {
+     "date_iso": "2026-12-28",
+     "date_text": "12.28",
+     "label": "동원F&B, 고객 전화번호 유출 사실 공개"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "전화번호, 통화 날짜, 통화 식별번호",
+   "leaked_items_text": "고객 전화번호, 통화 날짜, 통화 식별번호 등이 유출됐다. 매트릭스클라우드 조사 결과 고객 이름, 주소, 상담 내용, 녹음 음성은 유출되지 않았다. (기사 기재)",
+   "notices": [],
+   "org_name": "동원F&B",
+   "reported_date": "2026-12-28",
+   "response_text": "매트릭스클라우드는 침입 경로를 차단하고 한국인터넷진흥원(KISA)에 유출 사실을 신고했다. 동원F&B는 대상 고객에게 개별 안내할 예정이며, 스미싱·사칭 전화 등 2차 피해에 주의해 달라고 당부했다. 관계기관 조사에 협조하고 보안 관리를 강화하겠다고 밝혔다. (기사 기재)",
+   "scale_short": "전화번호 5168개",
+   "scale_text": "고객 전화번호 5168개 (기사 기재)",
+   "sector": "industry",
+   "sector_tags": [],
+   "slug": "2026-12-28-x5cd6ef34",
+   "sources": [
+    {
+     "publisher": "www.busan.com",
+     "title": "동원F&B 고객 전화번호 5168개 유출",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026122818014116225"
+    },
+    {
+     "publisher": "www.businesspost.co.kr",
+     "title": "동원F&B 고객 전화번호 5168개 유출 , 콜센터 대행업체 서버 해킹당해",
+     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455464"
+    },
+    {
+     "publisher": "www.sisafocus.co.kr",
+     "title": "동원F&B, 콜센터 업체 서버 해킹…고객 전화번호 5168개 유출",
+     "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369592"
+    },
+    {
+     "publisher": "www.socialvalue.kr",
+     "title": "동원F&B, 콜센터 대행업체 해킹으로 고객 전화번호 5168개 유출",
+     "url": "https://www.socialvalue.kr/news/view/1065604257559414"
+    },
+    {
+     "publisher": "view.asiae.co.kr",
+     "title": "동원F&B 고객 전화번호 5168개 유출 …콜센터 대행사 해킹",
+     "url": "https://view.asiae.co.kr/article/2026122818175050673"
+    }
+   ],
+   "target_text": "동원F&B 고객. 동원F&B는 대상 고객에게 문자메시지 등으로 개별 안내할 예정이다. (기사 기재)",
+   "title": "동원F&B 콜센터 대행업체 서버 해킹으로 고객 전화번호 5168개 유출",
+   "updated_at": "2026-12-28T11:01:04Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
    "confirmed_text": "한국수산회는 12월 23일 서버 점검 과정에서 수산식품 수출지원 플랫폼의 외부 침입 정황을 확인했고, 개인정보 유출 가능성을 안내했다. 개인정보가 실제로 유출됐는지는 확인되지 않았다. (기사 기재)",
    "events": [
     {
@@ -151,6 +392,65 @@
    "target_text": "수산식품 수출지원 플랫폼 이용자가 대상이다. 유출 의심 기간은 11월 26일부터 12월 23일까지 28일간이다. (기사 기재)",
    "title": "한국수산회 수산식품 수출지원 플랫폼 외부 침입 정황, 개인정보 유출 가능성 안내",
    "updated_at": "2026-12-28T03:42:51Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "교보증권은 12월 25일 홈페이지 비로그인 웹 서비스에 외부 IP의 비정상 접근이 발생한 것을 인지하고, 자체 조사에서 일부 고객의 개인·신용정보 유출을 확인했다고 밝혔다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-25",
+     "date_text": "12.25",
+     "label": "홈페이지 비로그인 웹 서비스에 외부 IP의 비정상 접근 발생"
+    },
+    {
+     "date_iso": "2026-12-28",
+     "date_text": "12.28",
+     "label": "교보증권, 개인정보 유출 사실 공개 및 사과"
+    }
+   ],
+   "investigating": false,
+   "leaked_items_short": "ID·전화번호, 일부 고객명·주소·이메일 등",
+   "leaked_items_text": "공통 유출 항목은 아이디(ID)와 전화번호이며, 일부 고객은 고객명, 암호화된 고유식별번호, 계좌명, 주소, 이메일 등이 함께 포함됐다. (기사 기재)",
+   "notices": [],
+   "org_name": "교보증권",
+   "reported_date": "2026-12-28",
+   "response_text": "교보증권은 관련 서버 접근 차단, 해당 서비스 일시 중단, 취약점 점검과 긴급 보안 조치를 시행했다. 대상 고객에게 문자와 이메일로 통지했으며, 이상거래 탐지·모니터링을 강화하고 전담 피해 신고센터를 운영하고 있다. (기사 기재)",
+   "scale_short": "857명",
+   "scale_text": "고객 857명 (기사 기재)",
+   "sector": "finance",
+   "sector_tags": [],
+   "slug": "2026-12-28-x4e6fd7e2",
+   "sources": [
+    {
+     "publisher": "www.paxetv.com",
+     "title": "교보증권도 홈페이지 해킹…고객·임직원 992명 정보 노출",
+     "url": "http://www.paxetv.com/news/articleView.html?idxno=290467"
+    },
+    {
+     "publisher": "www.ajunews.com",
+     "title": "교보증권도 뚫렸다…고객·임직원 992명 개인정보 유출",
+     "url": "https://www.ajunews.com/view/20261228180137947"
+    },
+    {
+     "publisher": "www.mdtoday.co.kr",
+     "title": "교보증권도 뚫렸다…고객 857명 개인정보 유출",
+     "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633983"
+    },
+    {
+     "publisher": "www.youthdaily.co.kr",
+     "title": "교보증권도 해킹 사고…고객·임직원 992명 개인정보 유출",
+     "url": "https://www.youthdaily.co.kr/news/article.html?no=231742"
+    },
+    {
+     "publisher": "www.dt.co.kr",
+     "title": "교보증권도 뚫렸다…고객·임직원 992명 개인정보 유출",
+     "url": "https://www.dt.co.kr/article/12102825"
+    }
+   ],
+   "target_text": "유출 대상은 교보증권 고객 총 857명이다. (기사 기재)",
+   "title": "교보증권 홈페이지 비정상 접근으로 고객 857명 개인정보 유출",
+   "updated_at": "2026-12-28T11:01:04Z"
   },
   {
    "category": "misconfig",
@@ -205,6 +505,148 @@
    "target_text": "더프롭의 소품 대여 고객(담당자)과 회사에서 근무한 사람이 대상이다. (기사 기재)",
    "title": "더프롭 렌탈 관리 시스템 비인가 접근으로 고객·근무자 정보 유출",
    "updated_at": "2026-12-28T03:42:51Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "프렌들리AI는 지난 22일 외부 사이버 공격에 따른 보안사고 발생 사실을 확인했다. 공격자는 지난 17일 외부 오픈소스 소프트웨어의 취약점을 악용해 운영 시스템에 침입한 뒤 고객 정보를 복사해 외부로 전송한 것으로 확인됐다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-17",
+     "date_text": "12.17",
+     "label": "공격자, 오픈소스 취약점 악용해 운영 시스템 침입"
+    },
+    {
+     "date_iso": "2026-12-22",
+     "date_text": "12.22",
+     "label": "프렌들리AI, 보안사고 발생 사실 확인"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이메일, 이름, API 키 생성 일시, 토큰 사용량 등",
+   "leaked_items_text": "이메일 주소, 이름, 서비스 이용 고객의 API 키 생성 일시, AI 토큰 사용량, GPU 대여 시작 일시 등이 유출됐다. 회사 측 설명에 따르면 비밀번호, API 키, 고객이 업로드한 모델은 유출되지 않았으며, 결제 카드·은행 계좌 정보와 AI 요청·응답 내용은 저장하지 않는다. (기사 기재)",
+   "notices": [],
+   "org_name": "프렌들리AI",
+   "reported_date": "2026-12-28",
+   "response_text": "프렌들리AI는 접근 차단 등 대응조치를 하고 개인정보보호위원회에 신고한 뒤 고객에게 유출 사실을 안내하고 사과했다. 회사는 조사를 계속하고 있으며 추가 보안 조치를 시행하고 있다고 밝혔다. (기사 기재)",
+   "scale_short": "규모 미공개",
+   "scale_text": "구체적인 피해 규모는 공개되지 않았다. (기사 기재)",
+   "sector": "it",
+   "sector_tags": [],
+   "slug": "2026-12-28-x3fa0e026",
+   "sources": [
+    {
+     "publisher": "www.aitimes.com",
+     "title": "프렌들리AI도 해킹 피해...고객 정보 유출 , 긴급 차단 조치",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218923"
+    }
+   ],
+   "target_text": "생성형 AI 추론·학습·배포 통합 플랫폼 '프렌들리 스위트(Friendli Suite)' 고객 (기사 기재)",
+   "title": "프렌들리AI, 외부 해킹으로 '프렌들리 스위트' 고객정보 유출",
+   "updated_at": "2026-12-28T11:01:05Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "한국결제네트웍스의 가맹점 중계 시스템 스마트RPA에 2026년 12월 12일 오전 6시 58분경부터 13일 오후 5시 27분까지 외부의 비인가 접근이 있었고, 일부 개인정보 및 개인신용정보가 유출됐다. 회사는 19일 오전 0시 16분경 이를 인지했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-12",
+     "date_text": "12.12",
+     "label": "외부 비인가 접근 발생"
+    },
+    {
+     "date_iso": "2026-12-13",
+     "date_text": "12.13",
+     "label": "오후 5시 27분까지 비인가 접근 지속"
+    },
+    {
+     "date_iso": "2026-12-19",
+     "date_text": "12.19",
+     "label": "회사 인지, 해당 웹 서비스 중단 및 차단"
+    },
+    {
+     "date_iso": "2026-12-21",
+     "date_text": "12.21",
+     "label": "홈페이지에 침해 및 개인정보 유출 안내 게시"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "카드번호·유효기간 포함 거래내역",
+   "leaked_items_text": "카드번호와 유효기간을 포함한 거래내역이 유출됐다. 회사는 2026년 거래 데이터는 마스킹 및 해시 처리가 적용된 정보이며, 2014년 데이터는 카드 유효기간이 경과해 사용할 수 없는 정보라고 설명했다. (기사 기재)",
+   "notices": [],
+   "org_name": "한국결제네트웍스",
+   "reported_date": "2026-12-28",
+   "response_text": "회사는 인지 후 해당 웹 서비스를 중단하고 차단 조치를 했으며, 21일 홈페이지에 안내문을 게시했다. 관계기관 신고 및 정밀조사를 진행하면서 보안 모니터링과 접근통제를 강화하고 있고, 이용자에게 카드 이용내역 확인 등을 당부했다. (기사 기재)",
+   "scale_short": "거래정보 35만4537건",
+   "scale_text": "거래정보 총 35만4537건으로, 2026년 1~3월 및 8월 거래 데이터 27만5751건과 2014년 거래 데이터 7만8786건이다. (기사 기재)",
+   "sector": "finance",
+   "sector_tags": [],
+   "slug": "2026-12-28-x2dc4f7c3",
+   "sources": [
+    {
+     "publisher": "www.dailysecu.com",
+     "title": "한국결제네트웍스 해킹…카드번호·유효기간 포함 거래정보 35만4537건 유출",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210544"
+    }
+   ],
+   "target_text": "가맹점 중계 시스템 스마트RPA에서 처리한 2026년 1~3월 및 8월 거래 데이터와 2014년 거래 데이터가 대상이다. 실제 영향을 받은 카드 이용자 및 가맹점 수는 공개되지 않았다. (기사 기재)",
+   "title": "한국결제네트웍스 스마트RPA 해킹, 거래정보 35만4537건 유출",
+   "updated_at": "2026-12-28T11:01:05Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "대한의사협회는 해커가 12월 24일 오후 협회 홈페이지에 침입해 관리자 계정을 무단 생성한 뒤 회원정보를 내려받은 사실을 확인했다. 협회는 12월 27일 홈페이지 구축업체의 연락으로 이를 인지했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-24",
+     "date_text": "12.24",
+     "label": "해커가 홈페이지에 침입해 관리자 계정 생성 후 회원정보 다운로드"
+    },
+    {
+     "date_iso": "2026-12-27",
+     "date_text": "12.27",
+     "label": "홈페이지 구축업체 연락으로 협회가 피해 인지"
+    },
+    {
+     "date_iso": "2026-12-27",
+     "date_text": "12.27",
+     "label": "한국인터넷진흥원·개인정보보호위원회에 유출 신고"
+    },
+    {
+     "date_iso": "2026-12-28",
+     "date_text": "12.28",
+     "label": "회원에게 문자 등으로 유출 사실 안내 및 사과"
+    }
+   ],
+   "investigating": false,
+   "leaked_items_short": "회원 인적사항, 면허·학력, 근무정보, 회비·징계 여부",
+   "leaked_items_text": "성명, 면허번호, 성별, 생년월일, 휴대전화, 자택전화, 이메일, 자택주소, 의사 면허 취득일, 신고상태, 전문과목, 출신 의대, 학력, 소속 의사회, 직역·직책·직위, 근무처, 회비 납부 여부, 징계 여부 등이 유출됐다. 협회는 비밀번호는 유출되지 않았다고 설명했다. (기사 기재)",
+   "notices": [],
+   "org_name": "대한의사협회",
+   "reported_date": "2026-12-28",
+   "response_text": "협회는 해커가 생성한 계정과 접속을 차단하고, 승인 없는 관리자 계정 생성과 회원정보 다운로드를 막았다. 12월 27일 한국인터넷진흥원과 개인정보보호위원회에 신고했으며 수사기관에 수사를 의뢰할 방침이다. 12월 28일 회원에게 유출 사실을 알리고 사과했으며, 비밀번호 변경 권고, 사칭 전화·문자 주의, 피해 신고 및 구제 절차를 안내했다. (기사 기재)",
+   "scale_short": "피해 회원 수 미공개",
+   "scale_text": "피해 회원 수와 전체 유출 정보 규모는 공개된 문자 안내에 명시되지 않았다. (기사 기재)",
+   "sector": "medical",
+   "sector_tags": [],
+   "slug": "2026-12-28-x06938900",
+   "sources": [
+    {
+     "publisher": "www.bosa.co.kr",
+     "title": "잇단 개인정보 유출 사태…의협도?",
+     "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3019899"
+    },
+    {
+     "publisher": "www.joongang.co.kr",
+     "title": "[단독] 대한의사협회 개인정보 유출 …성명·면허번호·출신 의대 등 털...",
+     "url": "https://www.joongang.co.kr/article/25491388"
+    }
+   ],
+   "target_text": "대한의사협회 홈페이지에 등록된 의사 회원의 정보이며, 피해 회원 수는 문자 안내에 명시되지 않았다. (기사 기재)",
+   "title": "대한의사협회 홈페이지 해킹으로 회원정보 유출",
+   "updated_at": "2026-12-28T11:01:04Z"
   },
   {
    "category": "hacking",
