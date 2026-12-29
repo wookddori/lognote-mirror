@@ -2,6 +2,33 @@
  "items": [
   {
    "keywords": [
+    "세이브더칠드런"
+   ],
+   "org_name": "세이브더칠드런",
+   "sector": "education",
+   "slug": "2026-12-29-x7abae149",
+   "title": "세이브더칠드런 부모 교육 프로그램(PDEP) 홈페이지 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "오뚜기"
+   ],
+   "org_name": "오뚜기",
+   "sector": "industry",
+   "slug": "2026-12-29-x495b0ce6",
+   "title": "오뚜기, 콜센터 운영업체 매트릭스클라우드 서버 해킹으로 고객 개인정보 1621건 유출"
+  },
+  {
+   "keywords": [
+    "리테일테크"
+   ],
+   "org_name": "리테일테크",
+   "sector": "service",
+   "slug": "2026-12-29-x23fa4465",
+   "title": "리테일테크, 운영중단 시스템 2곳 데이터베이스 랜섬웨어 암호화"
+  },
+  {
+   "keywords": [
     "위라이드"
    ],
    "org_name": "위라이드",

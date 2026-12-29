@@ -1,0 +1,44 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "리테일테크는 12월 23일 오전 6시경 관리 중인 서버의 데이터베이스가 랜섬웨어로 암호화된 사실을 확인했으며, 암호화 발생 시점을 12월 22일로 추정하고 있다. 개인정보 외부 유출은 확인되지 않았고, 훼손·유출 가능성이 안내됐다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-22",
+   "date_text": "12.22",
+   "label": "데이터베이스 암호화 발생 추정"
+  },
+  {
+   "date_iso": "2026-12-23",
+   "date_text": "12.23",
+   "label": "랜섬웨어 암호화 사실 확인"
+  },
+  {
+   "date_iso": "2026-12-23",
+   "date_text": "12.23",
+   "label": "KISA 침해사고 신고 및 침해 서버 격리"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름, 휴대폰번호, 이메일, 주소 (훼손·유출 가능성)",
+ "leaked_items_text": "훼손·유출 가능성이 안내된 개인정보 항목은 이름, 휴대폰번호, 이메일, 주소 등 4종이다. (기사 기재)",
+ "notices": [],
+ "org_name": "리테일테크",
+ "reported_date": "2026-12-29",
+ "response_text": "리테일테크는 12월 23일 한국인터넷진흥원(KISA)에 침해사고를 신고하고 침해 서버를 격리해 접근을 차단했다. 현재 외부 전문업체와 사고 원인 및 외부 유출 여부를 조사 중이며, 유출 여부가 확정되면 추가 안내하겠다고 밝혔다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-29-x23fa4465",
+ "sources": [
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "리테일테크, 랜섬웨어 감염···이름·휴대전화·이메일·주소 노출 우...",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029836"
+  }
+ ],
+ "target_text": "운영중단으로 표기된 유지보수 요청관리 시스템(사용자 대상)과 내부 개발용 배송 및 B2BMall 관리 시스템(회원·직원 대상) 등 2곳이다. (기사 기재)",
+ "title": "리테일테크, 운영중단 시스템 2곳 데이터베이스 랜섬웨어 암호화",
+ "updated_at": "2026-12-29T04:52:35Z"
+}

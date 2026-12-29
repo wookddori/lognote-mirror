@@ -3,6 +3,158 @@
   {
    "category": "hacking",
    "confirmed_date": null,
+   "confirmed_text": "세이브더칠드런은 12월 1일 새벽 '긍정적으로 아이키우기(PDEP)' 홈페이지의 일부 파일에 외부에서 무단으로 접근해 전송한 정황을 발견했다. 12월 4일 최초 공지, 21일 추가 공지를 게시했다. 최초 침입 경로는 공개되지 않았다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-01",
+     "date_text": "12.1",
+     "label": "파일 무단 접근·전송 정황 발견"
+    },
+    {
+     "date_iso": "2026-12-04",
+     "date_text": "12.4",
+     "label": "최초 공지 게시"
+    },
+    {
+     "date_iso": "2026-12-21",
+     "date_text": "12.21",
+     "label": "추가 공지 게시 및 유출 항목 조회 안내"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "구체 항목 미공개(개인별 조회 제공)",
+   "leaked_items_text": "구체적인 개인정보 유출 항목은 공개되지 않았다. 이용자는 홈페이지 조회 페이지에서 본인의 유출 항목을 확인할 수 있다. (기사 기재)",
+   "notices": [],
+   "org_name": "세이브더칠드런",
+   "reported_date": "2026-12-29",
+   "response_text": "세이브더칠드런은 관계기관에 신고하고 외부 접근 경로 차단, 파일 접근권한 검증 강화 등의 보안 조치를 시행했다고 밝혔다. 2차 피해 예방을 위해 휴대전화 신규 개통 제한, 비대면 금융거래 안심차단 서비스 이용 등을 안내했다. (기사 기재)",
+   "scale_short": "피해 인원 미공개",
+   "scale_text": "전체 피해 인원은 공개되지 않았다. (기사 기재)",
+   "sector": "education",
+   "sector_tags": [],
+   "slug": "2026-12-29-x7abae149",
+   "sources": [
+    {
+     "publisher": "www.dailysecu.com",
+     "title": "세이브더칠드런 부모 교육 사이트 개인정보 유출…외부 무단 접근·파일 전송 정황 확인",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210574"
+    }
+   ],
+   "target_text": "부모 대상 양육 교육 프로그램과 전문강사 양성 과정을 운영하는 PDEP 홈페이지다. 부모와 아동 관련 개인정보의 유출 범위는 확인되지 않았다. (기사 기재)",
+   "title": "세이브더칠드런 부모 교육 프로그램(PDEP) 홈페이지 개인정보 유출",
+   "updated_at": "2026-12-29T04:52:34Z"
+  },
+  {
+   "category": "vendor",
+   "confirmed_date": null,
+   "confirmed_text": "콜센터 솔루션 운영업체 매트릭스클라우드의 서버에 12월 25일 오전 11시 36분쯤 외부의 불법 접근이 발생해 오뚜기·오뚜기라면 고객 개인정보가 유출됐다고 오뚜기가 29일 밝혔다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-25",
+     "date_text": "12.25",
+     "label": "매트릭스클라우드 서버에 외부 불법 접근 발생"
+    },
+    {
+     "date_iso": "2026-12-28",
+     "date_text": "12.28",
+     "label": "동원F&B, 동일 콜센터 운영업체 서버 해킹에 따른 유출 발표"
+    },
+    {
+     "date_iso": "2026-12-29",
+     "date_text": "12.29",
+     "label": "오뚜기, 고객 개인정보 1621건 유출 발표"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "전화번호, 통화 식별번호, 통화 날짜",
+   "leaked_items_text": "전화번호, 통화 식별번호, 통화 날짜 등 3개 항목이 유출됐다. 고객 이름, 주소, 상담 내용, 통화 녹음 음성은 유출되지 않은 것으로 파악됐다. (기사 기재)",
+   "notices": [],
+   "org_name": "오뚜기",
+   "reported_date": "2026-12-29",
+   "response_text": "매트릭스클라우드는 침입 경로 차단, 취약점 수정, 내부 데이터베이스 접속 비밀번호 변경 등의 조치를 했다. 매트릭스클라우드, 오뚜기, 오뚜기라면은 한국인터넷진흥원(KISA)에 신고를 마쳤다. 오뚜기는 피해 고객에게 문자메시지로 개별 통지하고 추가 유출 여부를 확인하며, 스미싱·사칭 전화 등 2차 피해 주의를 당부했다. (기사 기재)",
+   "scale_short": "1621건(오뚜기 1023건·오뚜기라면 598건)",
+   "scale_text": "총 1621건(오뚜기 1023건, 오뚜기라면 598건)이 유출됐다. (기사 기재)",
+   "sector": "industry",
+   "sector_tags": [],
+   "slug": "2026-12-29-x495b0ce6",
+   "sources": [
+    {
+     "publisher": "www.kdfnews.com",
+     "title": "\"고객 개인정보 1621건 유출 \"...오뚜기도 콜센터 운영업체 해킹 피해",
+     "url": "http://www.kdfnews.com/news/articleView.html?idxno=192855"
+    },
+    {
+     "publisher": "news.tvchosun.com",
+     "title": "오뚜기도 개인정보 유출 …외주 콜센터 서버 해킹에 1621건 털려",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/29/2026122990135.html"
+    },
+    {
+     "publisher": "www.slist.kr",
+     "title": "오뚜기, 콜센터 운영업체 서버 해킹에 개인정보 1621건 유출",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=793355"
+    },
+    {
+     "publisher": "www.ceoscoredaily.com",
+     "title": "오뚜기, 콜센터 운영 업체 해킹으로 개인정보 1621건 유출",
+     "url": "https://www.ceoscoredaily.com/page/view/2026122911274965991"
+    },
+    {
+     "publisher": "www.asiaa.co.kr",
+     "title": "오뚜기, 콜센터 위탁업체 해킹으로 고객 개인정보 유출",
+     "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=278044"
+    }
+   ],
+   "target_text": "오뚜기와 오뚜기라면의 고객이 대상이다. (기사 기재)",
+   "title": "오뚜기, 콜센터 운영업체 매트릭스클라우드 서버 해킹으로 고객 개인정보 1621건 유출",
+   "updated_at": "2026-12-29T04:52:35Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "리테일테크는 12월 23일 오전 6시경 관리 중인 서버의 데이터베이스가 랜섬웨어로 암호화된 사실을 확인했으며, 암호화 발생 시점을 12월 22일로 추정하고 있다. 개인정보 외부 유출은 확인되지 않았고, 훼손·유출 가능성이 안내됐다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-22",
+     "date_text": "12.22",
+     "label": "데이터베이스 암호화 발생 추정"
+    },
+    {
+     "date_iso": "2026-12-23",
+     "date_text": "12.23",
+     "label": "랜섬웨어 암호화 사실 확인"
+    },
+    {
+     "date_iso": "2026-12-23",
+     "date_text": "12.23",
+     "label": "KISA 침해사고 신고 및 침해 서버 격리"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름, 휴대폰번호, 이메일, 주소 (훼손·유출 가능성)",
+   "leaked_items_text": "훼손·유출 가능성이 안내된 개인정보 항목은 이름, 휴대폰번호, 이메일, 주소 등 4종이다. (기사 기재)",
+   "notices": [],
+   "org_name": "리테일테크",
+   "reported_date": "2026-12-29",
+   "response_text": "리테일테크는 12월 23일 한국인터넷진흥원(KISA)에 침해사고를 신고하고 침해 서버를 격리해 접근을 차단했다. 현재 외부 전문업체와 사고 원인 및 외부 유출 여부를 조사 중이며, 유출 여부가 확정되면 추가 안내하겠다고 밝혔다. (기사 기재)",
+   "scale_short": null,
+   "scale_text": null,
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-29-x23fa4465",
+   "sources": [
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "리테일테크, 랜섬웨어 감염···이름·휴대전화·이메일·주소 노출 우...",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029836"
+    }
+   ],
+   "target_text": "운영중단으로 표기된 유지보수 요청관리 시스템(사용자 대상)과 내부 개발용 배송 및 B2BMall 관리 시스템(회원·직원 대상) 등 2곳이다. (기사 기재)",
+   "title": "리테일테크, 운영중단 시스템 2곳 데이터베이스 랜섬웨어 암호화",
+   "updated_at": "2026-12-29T04:52:35Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
    "confirmed_text": "위라이드는 12월 4일 홈페이지 서버 점검 과정에서 허가받지 않은 파일이 설치된 사실을 확인했다. 가장 이른 설치 흔적은 올해 6월 무렵이며 일부 파일은 서버에서 실행된 흔적이 있다. 회원정보가 담긴 데이터를 외부로 내려받은 기록은 현재까지 확인되지 않았고, 회사는 유출 가능성을 배제할 수 없어 안내했다. (기사 기재)",
    "events": [
     {

@@ -1,0 +1,44 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "세이브더칠드런은 12월 1일 새벽 '긍정적으로 아이키우기(PDEP)' 홈페이지의 일부 파일에 외부에서 무단으로 접근해 전송한 정황을 발견했다. 12월 4일 최초 공지, 21일 추가 공지를 게시했다. 최초 침입 경로는 공개되지 않았다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-01",
+   "date_text": "12.1",
+   "label": "파일 무단 접근·전송 정황 발견"
+  },
+  {
+   "date_iso": "2026-12-04",
+   "date_text": "12.4",
+   "label": "최초 공지 게시"
+  },
+  {
+   "date_iso": "2026-12-21",
+   "date_text": "12.21",
+   "label": "추가 공지 게시 및 유출 항목 조회 안내"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "구체 항목 미공개(개인별 조회 제공)",
+ "leaked_items_text": "구체적인 개인정보 유출 항목은 공개되지 않았다. 이용자는 홈페이지 조회 페이지에서 본인의 유출 항목을 확인할 수 있다. (기사 기재)",
+ "notices": [],
+ "org_name": "세이브더칠드런",
+ "reported_date": "2026-12-29",
+ "response_text": "세이브더칠드런은 관계기관에 신고하고 외부 접근 경로 차단, 파일 접근권한 검증 강화 등의 보안 조치를 시행했다고 밝혔다. 2차 피해 예방을 위해 휴대전화 신규 개통 제한, 비대면 금융거래 안심차단 서비스 이용 등을 안내했다. (기사 기재)",
+ "scale_short": "피해 인원 미공개",
+ "scale_text": "전체 피해 인원은 공개되지 않았다. (기사 기재)",
+ "sector": "education",
+ "sector_tags": [],
+ "slug": "2026-12-29-x7abae149",
+ "sources": [
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "세이브더칠드런 부모 교육 사이트 개인정보 유출…외부 무단 접근·파일 전송 정황 확인",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210574"
+  }
+ ],
+ "target_text": "부모 대상 양육 교육 프로그램과 전문강사 양성 과정을 운영하는 PDEP 홈페이지다. 부모와 아동 관련 개인정보의 유출 범위는 확인되지 않았다. (기사 기재)",
+ "title": "세이브더칠드런 부모 교육 프로그램(PDEP) 홈페이지 개인정보 유출",
+ "updated_at": "2026-12-29T04:52:34Z"
+}
