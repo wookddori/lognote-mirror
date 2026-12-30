@@ -1,0 +1,64 @@
+{
+ "category": "vendor",
+ "confirmed_date": null,
+ "confirmed_text": "에이피알은 12월 26일 외부 고객상담 서비스 연동에 쓰이는 인증정보가 유출된 사실을 파악했고, 12월 24일 오후 1시 35분부터 2시 9분 사이 고객상담 시스템에 비정상 접근이 있었던 것으로 확인했다. 회사는 현재까지 고객 개인정보가 유출된 정황은 확인되지 않았다고 밝혔다. 매일경제를 인용한 보도는 이번 사고가 외부 고객상담 서비스 업체 매트릭스클라우드의 보안 사고와 연관된 것으로 전했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-24",
+   "date_text": "12.24",
+   "label": "고객상담 시스템에 비정상 접근(13:35~14:09)"
+  },
+  {
+   "date_iso": "2026-12-26",
+   "date_text": "12.26",
+   "label": "외부 고객상담 서비스 연동 인증정보 유출 파악"
+  },
+  {
+   "date_iso": "2026-12-29",
+   "date_text": "12.29",
+   "label": "6개 브랜드 홈페이지에 개인정보 유출 가능성 공지"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름·연락처·주소·상담 내용 등 11개 항목(유출 가능성)",
+ "leaked_items_text": "유출 가능성이 있는 항목은 이름, 전화번호, 이메일 주소, 생년월일, 성별, 주소, 우편번호, 쇼핑몰 아이디(ID), 회원 등급, 적립금, 상담 내용 등 11개다. 실제 유출 여부는 확인되지 않았다. (기사 기재)",
+ "notices": [],
+ "org_name": "에이피알",
+ "reported_date": "2026-12-29",
+ "response_text": "에이피알은 무단 접근을 차단하는 보안조치를 하고, 12월 29일 6개 브랜드 홈페이지에 유출 가능성을 공지했다. 관계기관과 사고 경위를 조사하며 접속 기록을 토대로 조회 여부와 범위를 확인 중이고, 실제 유출이 확인되면 추가 안내하겠다고 밝혔다. (기사 기재)",
+ "scale_short": "고객 수 미확정(6개 브랜드)",
+ "scale_text": "영향을 받은 고객 수는 확정되지 않았다. 공지 대상은 6개 브랜드다. (기사 기재)",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-29-xd90463ca",
+ "sources": [
+  {
+   "publisher": "www.newstopkorea.com",
+   "title": "에이피알, 메디큐브 등 6개 브랜드 고객 정보 유출 우려",
+   "url": "https://www.newstopkorea.com/ko-kr/articles/50044"
+  },
+  {
+   "publisher": "www.topstarnews.net",
+   "title": "에이피알 유출 조사",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16313027"
+  },
+  {
+   "publisher": "www.news1.kr",
+   "title": "에이피알 고객상담 시스템 비인가 접근…6개 브랜드 정보 유출 가능성",
+   "url": "https://www.news1.kr/industry/general-industry/6402228"
+  },
+  {
+   "publisher": "imnews.imbc.com",
+   "title": "메디큐브·에이프릴스킨 등 6개 브랜드서 고객 정보 유출 가능성",
+   "url": "https://imnews.imbc.com/news/2026/econo/article/10003985_36932.html"
+  },
+  {
+   "publisher": "www.etoday.co.kr",
+   "title": "에이피알, 고객상담 시스템 비인가 접근 확인…“실제 정보유출 여부 조...",
+   "url": "https://www.etoday.co.kr/news/view/2666553"
+  }
+ ],
+ "target_text": "메디큐브, 에이프릴스킨, 포맨트, 엔디와이(NDY), 글램디 바이오, 포토그레이 등 6개 브랜드의 고객이 공지 대상이다. (기사 기재)",
+ "title": "에이피알 고객상담 시스템 비인가 접근, 6개 브랜드 고객정보 유출 가능성 공지",
+ "updated_at": "2026-12-30T13:49:16Z"
+}

@@ -1,0 +1,74 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "한국교육학술정보원은 29일 홈페이지 공지를 통해 학술연구정보서비스(RISS)의 회원정보와 소셜로그인 정보 유출을 알렸다. 24일 0시 9분 외부 공격자가 홈페이지에 악성코드를 삽입했고, 24일 오후 9시 39분부터 25일 0시 18분까지 개인정보가 외부로 유출된 것으로 조사됐다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-24",
+   "date_text": "12.24",
+   "label": "외부 공격자가 RISS 홈페이지에 악성코드 삽입"
+  },
+  {
+   "date_iso": "2026-12-24",
+   "date_text": "12.24",
+   "label": "오후 9시 39분부터 25일 0시 18분까지 개인정보 외부 유출"
+  },
+  {
+   "date_iso": "2026-12-26",
+   "date_text": "12.26",
+   "label": "교육부 사이버안전센터가 침해 탐지"
+  },
+  {
+   "date_iso": "2026-12-27",
+   "date_text": "12.27",
+   "label": "한국교육학술정보원이 개인정보 유출 처음 인지"
+  },
+  {
+   "date_iso": "2026-12-29",
+   "date_text": "12.29",
+   "label": "홈페이지 공지를 통해 유출 사실 안내"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름·아이디·암호화 비밀번호·연락처·생년월일 등",
+ "leaked_items_text": "회원정보는 국문·영문 이름, 아이디, 일방향 암호화된 비밀번호, 주소, 전화번호, 이메일, 생년월일, 소속기관 관련 정보 등 18개 항목이며, 어린이회원의 보호자 이름과 이메일, 장애인 등록 여부도 해당한다. 소셜로그인 정보는 이름, 아이디, 이메일 등 3개 항목이다. 개인별로 유출 항목은 다르다. (기사 기재)",
+ "notices": [],
+ "org_name": "한국교육학술정보원",
+ "reported_date": "2026-12-29",
+ "response_text": "한국교육학술정보원은 악성코드를 삭제하고 공격에 사용된 IP와 악성코드 업로드 경로를 차단했으며 24시간 모니터링을 하고 있다. RISS 홈페이지에 유출 여부 조회 창구를 마련하고, 비밀번호 변경과 기관 사칭 전화·문자·이메일에 대한 주의를 당부했다. (기사 기재)",
+ "scale_short": "전체 규모 미공개",
+ "scale_text": "공지에는 전체 피해 인원이나 규모가 공개되지 않았다. (기사 기재)",
+ "sector": "education",
+ "sector_tags": [],
+ "slug": "2026-12-29-x8fb578c5",
+ "sources": [
+  {
+   "publisher": "news.sbs.co.kr",
+   "title": "학술연구정보서비스도 해킹 피해…회원 개인정보 유출",
+   "url": "https://news.sbs.co.kr/news/endPage.do?cooper=NAVER&news_id=N1008915073&plink=ORI"
+  },
+  {
+   "publisher": "www.nocutnews.co.kr",
+   "title": "논문 창고 'RISS' 이용자 55만명 해킹 피해…\"중국發 추정\"",
+   "url": "https://www.nocutnews.co.kr/news/6628515"
+  },
+  {
+   "publisher": "www.vegannews.co.kr",
+   "title": "학술연구정보서비스(RISS) 개인정보 유출",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=433001"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "한국교육학술정보원 RISS, 개인정보 유출 ···악성코드 삽입 확인",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029898"
+  },
+  {
+   "publisher": "www.boannews.com",
+   "title": "학술연구정보서비스, 회원 정보·소셜 로그인 정보 유출",
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148324"
+  }
+ ],
+ "target_text": "학술연구정보서비스(RISS) 회원과 소셜로그인 정보가 대상이며, 어린이회원의 보호자 정보도 포함된다. (기사 기재)",
+ "title": "한국교육학술정보원 학술연구정보서비스(RISS) 회원정보·소셜로그인 정보 유출",
+ "updated_at": "2026-12-30T13:49:17Z"
+}

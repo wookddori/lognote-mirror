@@ -1,0 +1,49 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "핫시즈너는 12월 10일부터 12일까지 운영 중인 웹서버에서 외부의 비정상적인 접근과 이상 파일 업로드 정황을 확인했으며, 분석 과정에서 회원 개인정보 유출 가능성이 확인됐다고 밝혔다. 회사는 IIS 웹서버 취약점을 악용한 외부 침입으로 악성 파일이 실행돼 정보 유출이 발생한 것으로 파악하고 있으며, 상세 경로와 유출 여부·범위를 조사 중이다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-10",
+   "date_text": "12.10",
+   "label": "웹서버 비정상 접근·이상 파일 업로드 정황 발생(12일까지)"
+  },
+  {
+   "date_iso": "2026-12-15",
+   "date_text": "12.15",
+   "label": "KISA 신고 및 전문 분석업체에 정밀 분석 의뢰"
+  },
+  {
+   "date_iso": "2026-12-23",
+   "date_text": "12.23",
+   "label": "회원 개인정보 유출 가능성 확인"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "성명·연락처·주민등록번호·계좌번호·비밀번호 등(가능성)",
+ "leaked_items_text": "유출 가능성이 안내된 항목은 성명, 아이디, 이메일, 전화번호, 주민등록번호, 계좌번호, 비밀번호, IP주소, 현금영수증 발행 정보 등 해당 서버 보관 항목이다. 일부 항목은 암호화돼 있으며 개인별로 유출 항목이 다를 수 있다. (기사 기재)",
+ "notices": [],
+ "org_name": "핫시즈너",
+ "reported_date": "2026-12-29",
+ "response_text": "핫시즈너는 12월 15일 한국인터넷진흥원(KISA)에 신고하고 전문 분석업체에 정밀 분석을 의뢰했다. 악성 파일 탐지 후 서버 추가 점검을 실시했으며, 계정 도용·추가 침해 예방 조치를 추진한다고 밝혔다. 이용자에게는 동일한 비밀번호를 쓰는 다른 웹사이트의 비밀번호 변경과 스미싱·보이스피싱 주의를 안내했다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-29-x78a049f6",
+ "sources": [
+  {
+   "publisher": "www.boannews.com",
+   "title": "‘엽떡’ 웹 서버 파일 업로드 공격 당했다... 개인정보 유출 가능성",
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148325"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "동대문엽기떡볶이, 개인정보 유출 우려···주민번호·계좌번호·비밀...",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029895"
+  }
+ ],
+ "target_text": "동대문엽기떡볶이 가맹본부 핫시즈너의 회원 (기사 기재)",
+ "title": "동대문엽기떡볶이 가맹본부 핫시즈너 웹서버 외부 침입, 회원 개인정보 유출 가능성",
+ "updated_at": "2026-12-30T13:49:17Z"
+}
